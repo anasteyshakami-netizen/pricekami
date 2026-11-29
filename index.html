@@ -265,6 +265,24 @@ a.nc:hover .arr svg{transform:rotate(45deg)}
 .mt-tl{transition:letter-spacing 1s cubic-bezier(.22,.8,.2,1)}
 .case.mt:hover .mt-tl{letter-spacing:.32em}
 @media(prefers-reduced-motion:reduce){.mt-lock{opacity:1;transform:none}}
+/* portmone card */
+.case.prtm .case-vis{background:#D50000}
+.prtm-x{position:relative;width:min(78%,520px);height:auto;overflow:visible;transition:transform 1.2s var(--ease)}
+.case.prtm:hover .prtm-x{transform:scale(1.04) rotate(-1.5deg)}
+.prtm-x .px-f{transform-box:fill-box;transform-origin:center;transform:rotate(var(--rot,0deg))}
+.prtm-x .px-o{fill:transparent;stroke:#fff;stroke-width:1.5;stroke-dasharray:1;stroke-dashoffset:1}
+.prtm-x .px-fi{opacity:0}
+.prtm-x .px-im{fill:#14151A;--to:.92}
+.prtm-x .px-bar{fill:#fff;--to:.6}
+.prtm-x .px-pl{fill:#fff;--to:1}
+.case.prtm.seen .px-o{animation:prtm-draw 1.5s var(--ease) calc(.12s*var(--i) + .1s) forwards}
+.case.prtm.seen .px-fi{animation:prtm-fo .7s ease calc(.12s*var(--i) + 1.1s) forwards}
+.case.prtm.seen .px-f{animation:prtm-flt 10s ease-in-out calc(var(--i)*-2s) infinite}
+@keyframes prtm-draw{to{stroke-dashoffset:0}}
+@keyframes prtm-fo{to{opacity:var(--to,1)}}
+@keyframes prtm-flt{50%{translate:0 -6px}}
+@media(prefers-reduced-motion:reduce){.prtm-x .px-o{animation:none!important;stroke-dashoffset:0}.prtm-x .px-fi{animation:none!important;opacity:var(--to,1)}.prtm-x .px-f{animation:none!important}}
+
 /* opening transition */
 #ov{position:fixed;z-index:30;background:var(--teal);border-radius:28px;display:none;place-items:center;overflow:hidden}
 #ov .cmark{width:min(40vw,300px)}
@@ -370,6 +388,19 @@ a.nc:hover .arr svg{transform:rotate(45deg)}
     <div class="go"><span>дивитися кейс</span><span class="arr">→</span></div>
    </div>
   </a>
+  
+<div style="height:16px"></div>
+  <a class="case prtm" id="prtmCard" href="cases/portmone/" aria-label="Відкрити кейс Portmone / SmartCity">
+   <div class="case-vis"><div class="pat"></div><svg class="prtm-x" viewBox="-6 -24 640 614" aria-hidden="true"><g class="px-f" style="--i:0;--rot:-3deg"><path class="px-o" pathLength="1" d="M36 50H204A16 16 0 0 1 220 66V234A16 16 0 0 1 204 250H36A16 16 0 0 1 20 234V66A16 16 0 0 1 36 50Z"/><g class="px-in"><rect class="px-fi px-im" x="34" y="64" width="172" height="108" rx="8"/><rect class="px-fi px-bar" x="34" y="188" width="120" height="8" rx="4"/><rect class="px-fi px-bar" x="34" y="204" width="80" height="8" rx="4"/><rect class="px-fi px-pl" x="34" y="224" width="70" height="16" rx="8"/></g></g><g class="px-f" style="--i:1;--rot:2deg"><path class="px-o" pathLength="1" d="M266 0H404A16 16 0 0 1 420 16V286A16 16 0 0 1 404 302H266A16 16 0 0 1 250 286V16A16 16 0 0 1 266 0Z"/><g class="px-in"><rect class="px-fi px-im" x="264" y="14" width="142" height="170" rx="8"/><rect class="px-fi px-bar" x="264" y="200" width="110" height="8" rx="4"/><rect class="px-fi px-bar" x="264" y="216" width="76" height="8" rx="4"/><rect class="px-fi px-pl" x="264" y="262" width="80" height="18" rx="9"/></g></g><g class="px-f" style="--i:2;--rot:-2deg"><path class="px-o" pathLength="1" d="M462 40H588A12 12 0 0 1 600 52V278A12 12 0 0 1 588 290H462A12 12 0 0 1 450 278V52A12 12 0 0 1 462 40Z"/><g class="px-in"><circle class="px-fi px-im" cx="468" cy="55" r="5"/><rect class="px-fi px-bar" x="482" y="51" width="50" height="8" rx="4"/><rect class="px-fi px-im" x="462" y="76" width="126" height="70" rx="6"/><rect class="px-fi px-bar" x="462" y="160" width="126" height="7" rx="3.5"/><rect class="px-fi px-bar" x="462" y="176" width="110" height="7" rx="3.5"/><rect class="px-fi px-bar" x="462" y="192" width="90" height="7" rx="3.5"/><rect class="px-fi px-pl" x="490" y="226" width="70" height="16" rx="8"/></g></g><g class="px-f" style="--i:3;--rot:1.5deg"><path class="px-o" pathLength="1" d="M34 330H336A14 14 0 0 1 350 344V426A14 14 0 0 1 336 440H34A14 14 0 0 1 20 426V344A14 14 0 0 1 34 330Z"/><g class="px-in"><rect class="px-fi px-bar" x="36" y="352" width="140" height="9" rx="4.5"/><rect class="px-fi px-bar" x="36" y="370" width="100" height="9" rx="4.5"/><rect class="px-fi px-pl" x="36" y="404" width="76" height="18" rx="9"/><rect class="px-fi px-im" x="200" y="344" width="136" height="82" rx="8"/></g></g><g class="px-f" style="--i:4;--rot:3deg"><path class="px-o" pathLength="1" d="M404 330H476A24 24 0 0 1 500 354V566A24 24 0 0 1 476 590H404A24 24 0 0 1 380 566V354A24 24 0 0 1 404 330Z"/><g class="px-in"><rect class="px-fi px-bar" x="420" y="342" width="40" height="6" rx="3"/><rect class="px-fi px-bar" x="394" y="362" width="92" height="8" rx="4"/><rect class="px-fi px-bar" x="394" y="378" width="64" height="8" rx="4"/><rect class="px-fi px-im" x="394" y="398" width="92" height="176" rx="10"/></g></g></svg></div>
+   <div class="case-info">
+    <span class="lab">Кейс · кампанії та комунікація</span>
+    <h3>Portmone / SmartCity</h3>
+    <p>Рекламні та SMM-кампанії для платіжного сервісу й міського застосунку: запуски в містах, соцмережі, банери, email і App Store.</p>
+    <div class="tg"><span>кампанії</span><span>SMM</span><span>email</span><span>App Store</span></div>
+    <div class="go"><span>дивитися кейс</span><span class="arr">→</span></div>
+   </div>
+  </a>
+  <script>{const c=document.getElementById('prtmCard');if(c){new IntersectionObserver((es,o)=>{if(es[0].isIntersecting){c.classList.add('seen');o.disconnect()}},{threshold:.4}).observe(c)}}</script>
   
 <div class="cats c4" style="padding-top:40px">
 <a class="nc " href="https://www.behance.net/nastyakaminska"><div class="nb"><span class="lab">behance</span><h3 class="ct">Портфоліо</h3><p class="d">Основні кейси: брендинг, айдентика, поліграфія — від ідеї до готового результату.</p><div class="cp"><small>behance.net/nastyakaminska</small></div></div><span class="arr" aria-hidden="true"><svg viewBox="0 0 16 16" width="14" height="14"><path d="M4 12L12 4M6 4h6v6" fill="none" stroke="currentColor" stroke-width="1.3"/></svg></span></a>
