@@ -517,6 +517,27 @@ const svt=$$('svg text.lb').map(e=>[e,e.textContent]);
 const SV={'Пост':{en:'Post',it:'Post'},'Банер':{en:'Banner',it:'Banner'}};
 const wrap=t=>t.split(/\s+/).map((w,i)=>`<span class="wd"><i style="transition-delay:${i*70}ms">${w}</i></span>`).join(' ');
 let split=false;
+const links=$$('a[href]').map(a=>[a,a.getAttribute('href')]);
+function siteRoot(){ // for local files: folder that contains index.html of the site
+ const p=location.pathname; const i=p.indexOf('/cases/'); return i>=0?p.slice(0,i+1):p.replace(/[^/]*$/,'');
+}
+function linkify(l){
+ const file=location.protocol==='file:';
+ links.forEach(([a,h])=>{
+  if(!h||/^(mailto:|tel:|javascript:|#)/i.test(h)) return;
+  let u; try{
+   if(file&&h.startsWith('/')&&!h.startsWith('//')) u=new URL(siteRoot()+h.slice(1)+'', location.href);
+   else u=new URL(h, location.href);
+  }catch(e){return}
+  const same=u.origin===location.origin||(file&&u.protocol==='file:')||/(^|\.)nastyakami\.work$/.test(u.hostname);
+  if(!same) return;
+  if(/\.(pdf|png|jpe?g|webp|zip)$/i.test(u.pathname)) return;
+  if(file&&u.protocol==='file:'&&u.pathname.endsWith('/')) u.pathname+='index.html';
+  if(l==='uk') u.searchParams.delete('lang'); else u.searchParams.set('lang',l);
+  const samePage=u.pathname===location.pathname&&u.hash;
+  a.setAttribute('href', samePage? u.hash : u.href);
+ });
+}
 function apply(l){
  window.__lang=l;
  const tt=D.t[l], aa=D.a[l];
@@ -535,6 +556,7 @@ function apply(l){
  if(eq&&fr){const nm={story:'Stories',post:'Пост',banner:'Банер',email:'Email-розсилка',store:'App Store'}; const k=fr.dataset.f; eq.textContent=(window.__fm&&window.__fm[k])||nm[k]||eq.textContent}
  const cur=document.getElementById('lngCur'); if(cur){cur.textContent=l==='uk'?'UA':l.toUpperCase(); cur.setAttribute('aria-label',(l==='en'?'Language: ':l==='it'?'Lingua: ':'Мова: ')+cur.textContent)}
  $$('.lng-menu button').forEach(b=>{b.hidden=b.dataset.l===l});
+ linkify(l);
 }
 let l=window.__lang||'uk';
 apply(l);
