@@ -1162,5 +1162,18 @@ render();
 if(!desk||RM){[el.out,el.grid].forEach(e=>{e.style.strokeDashoffset=0;e.style.fillOpacity=1});[el.people,el.dots,el.arcs].forEach(e=>e.style.opacity=1)}
 })();
 </script>
+<script>/*kami-tg*/(function(){var W='https://kami-notify.anasteyshakami.workers.dev/ping',
+RN={ua:{uk:'Україна',en:'Ukraine',it:'Ucraina'},it:{uk:'Італія',en:'Italy',it:'Italia'},intl:{uk:'International',en:'International',it:'Internazionale'}},
+CU={ua:'грн',it:'€',intl:'$'},
+PRE={uk:'Привіт! Пишу з сайту nastyakami.work',en:"Hi! I'm writing from nastyakami.work",it:'Ciao! Ti scrivo dal sito nastyakami.work'};
+function g(k){try{return localStorage.getItem(k)||''}catch(e){return''}}
+document.addEventListener('click',function(e){var a=e.target&&e.target.closest&&e.target.closest('a[href*="t.me/designkami"]');if(!a)return;
+var r=g('kamiRegion'),l=window.__lang||g('kamiLang')||'uk';if(!PRE[l])l='uk';
+var t=PRE[l]+(RN[r]?' ('+RN[r][l]+' · '+CU[r]+')':'');
+a.href='https://t.me/designkami?text='+encodeURIComponent(t);
+var b=(a.innerText||'').trim().split('\n')[0].slice(0,50)||'Telegram';
+var q=W+'?r='+encodeURIComponent(r)+'&l='+encodeURIComponent(l)+'&b='+encodeURIComponent(b)+'&p='+encodeURIComponent(location.pathname);
+try{if(!(navigator.sendBeacon&&navigator.sendBeacon(q)))fetch(q,{method:'POST',mode:'no-cors',keepalive:true})}catch(_){}
+},true)})();</script>
 </body>
 </html>
