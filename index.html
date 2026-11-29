@@ -621,7 +621,7 @@ html.rg-lock,html.rg-lock body{overflow:hidden}
 <script>
 (()=>{
 const OV={u3:200,u4:350,u5:200,u6:50,u7:250,u8:400,u9:520,u13:520,u10:560,u14:560,u11:680,u15:680,u12:810,u16:810,u18:12,'77':4,'79':3,'105':10,'413':50,'20':50};
-const K={it:1.5,intl:1};
+const K=1.5;
 const LANG={ua:'uk',it:'it',intl:'en'}, FROM={uk:'ua',it:'it',en:'intl'};
 const NAME={ua:{uk:'Україна',en:'Ukraine',it:'Ucraina'},it:{uk:'Італія',en:'Italy',it:'Italia'},intl:{uk:'International',en:'International',it:'Internazionale'}};
 const CH={uk:['Регіон','змінити'],en:['Region','change'],it:['Regione','cambia']};
@@ -638,11 +638,12 @@ function convText(t,r,ovr){
  let first=true;
  return t.replace(RE,(m,p,a,b,d1,d2)=>{
   let A,B=null;
-  if(a!==undefined){A=num(a); if(b!==undefined)B=num(b); A=r==='it'?A*K.it/50:A*K.intl/45; if(B!==null)B=r==='it'?B*K.it/50:B*K.intl/45}
-  else {const d=num(d1!==undefined?d1:d2); A=r==='it'?d*45/50*K.it:d*K.intl}
+  if(a!==undefined){A=num(a)*K/50; if(b!==undefined)B=num(b)*K/50}
+  else {const d=num(d1!==undefined?d1:d2); A=d*45/50*K}
   A=Math.ceil(A-1e-9); if(B!==null)B=Math.ceil(B-1e-9);
   if(ovr!==undefined&&first){A=ovr;B=null}
   first=false;
+  if(r==='intl'){A=Math.ceil(A*50/45-1e-9); if(B!==null)B=Math.ceil(B*50/45-1e-9)}
   const v=B!==null?A+'–'+B:''+A;
   return r==='it'?p+v+' €':p+'$'+v;
  });
@@ -652,7 +653,7 @@ function prices(){
  document.querySelectorAll('[data-t]').forEach(el=>{
   if(el.__rg&&el.innerHTML===el.__rg) return;
   const h=el.innerHTML; if(!/(UAH|грн|\$)/.test(h)) return;
-  const id=el.dataset.t; const o=region==='it'?OV[id]:undefined;
+  const id=el.dataset.t; const o=OV[id];
   const out=h.split(/(<[^>]+>)/).map(s=>s.startsWith('<')?s:convText(s,region,o)).join('');
   el.innerHTML=out; el.__rg=out;
  });
