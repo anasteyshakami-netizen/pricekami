@@ -997,13 +997,12 @@ addEventListener('keydown',e=>{if(e.key==='Escape'&&!lb.hidden)close()});
 })();
 </script>
 <script>/*kami-tg*/(function(){var W='https://kami-notify.anasteyshakami.workers.dev/ping',
-M={ua:{uk:'Привіт! Пишу з сайту nastyakami.work',en:"Hi! I'm writing from nastyakami.work",it:'Ciao! Ti scrivo dal sito nastyakami.work'},
-it:{uk:'Добрий день 👋 Я з сайту nastyakami.work',en:'Hello 👋 I found you on nastyakami.work',it:'Buongiorno 👋 Ho visto il tuo sito nastyakami.work'},
-intl:{uk:'Вітаю 🙂 Знайшов ваш сайт nastyakami.work',en:'Hey 🙂 I came across nastyakami.work',it:'Salve 🙂 Ho trovato nastyakami.work'}};
+H={uk:['Привіт','Пишу з сайту nastyakami.work'],en:['Hi',"I'm writing from nastyakami.work"],it:['Ciao','Ti scrivo dal sito nastyakami.work']},
+E={ua:'🤍',it:'✨',intl:'🩷'};
 function g(k){try{return localStorage.getItem(k)||''}catch(e){return''}}
 document.addEventListener('click',function(e){var a=e.target&&e.target.closest&&e.target.closest('a[href*="t.me/designkami"]');if(!a)return;
-var r=g('kamiRegion'),l=window.__lang||g('kamiLang')||'uk';if(!M.ua[l])l='uk';
-a.href='https://t.me/designkami?text='+encodeURIComponent((M[r]||M.ua)[l]);
+var r=g('kamiRegion'),l=window.__lang||g('kamiLang')||'uk';if(!H[l])l='uk';
+a.href='https://t.me/designkami?text='+encodeURIComponent(H[l][0]+' '+(E[r]||'🤍')+' '+H[l][1]);
 var b=(a.innerText||'').trim().split('\n')[0].slice(0,50)||'Telegram';
 var q=W+'?r='+encodeURIComponent(r)+'&l='+encodeURIComponent(l)+'&b='+encodeURIComponent(b)+'&p='+encodeURIComponent(location.pathname);
 try{if(!(navigator.sendBeacon&&navigator.sendBeacon(q)))fetch(q,{method:'POST',mode:'no-cors',keepalive:true})}catch(_){}
