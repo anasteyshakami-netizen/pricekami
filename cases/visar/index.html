@@ -541,7 +541,7 @@ function pack(i){
 document.getElementById('ptabs').addEventListener('click',e=>{const b=e.target.closest('button'); if(b) pack(+b.dataset.i)});
 /* truck: lazy 3D */
 const t3=document.getElementById('t3');
-new IntersectionObserver((es,o)=>{if(!es[0].isIntersecting)return; o.disconnect(); import('./js/truck.js').then(m=>m.mountTruck(t3)).catch(()=>{t3.querySelector('.ld').textContent=''})},{rootMargin:'400px'}).observe(t3);
+new IntersectionObserver((es,o)=>{if(!es[0].isIntersecting)return; o.disconnect(); import('./js/truck.js?v=3').then(m=>m.mountTruck(t3)).catch(()=>{t3.querySelector('.ld').textContent=''})},{rootMargin:'400px'}).observe(t3);
 /* brochure: 3-panel sheet, two-sided, folds and flips */
 const bro=document.getElementById('bro'), tri=document.getElementById('tri');
 const pB=document.getElementById('pB'), pC=document.getElementById('pC');
