@@ -54,7 +54,7 @@ a.nc:hover .arr{background:var(--ink);color:var(--bg)}
 .ph{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding-right:44px}
 .ph .ct{padding-right:0}
 section{padding-top:clamp(72px,9vw,128px)}
-.sh{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px;align-items:end;padding-bottom:12px}
+.sh{display:grid;grid-template-columns:minmax(min-content,1fr) minmax(0,1fr);gap:32px;align-items:end;padding-bottom:12px}
 h2{margin:0;font-weight:200;font-size:clamp(48px,8vw,112px);line-height:.92;letter-spacing:-.04em;text-transform:uppercase}
 .sh p{margin:0;color:var(--g);font-size:17px;line-height:1.6}
 .sub{padding-top:56px}
@@ -642,7 +642,7 @@ function convText(t,r,ovr){
   A=Math.ceil(A-1e-9); if(B!==null)B=Math.ceil(B-1e-9);
   if(ovr!==undefined&&first){A=ovr;B=null}
   first=false;
-  if(r==='intl'){A=Math.ceil(A*50/45-1e-9); if(B!==null)B=Math.ceil(B*50/45-1e-9)}
+  if(r==='intl'){const r5=x=>x>=120?Math.ceil(x/5-1e-9)*5:x; A=r5(Math.ceil(A*50/45-1e-9)); if(B!==null)B=r5(Math.ceil(B*50/45-1e-9))}
   const v=B!==null?A+'–'+B:''+A;
   return r==='it'?p+v+' €':p+'$'+v;
  });
