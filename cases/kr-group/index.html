@@ -1,0 +1,1104 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>KR Group — кейс логотипа та айдентики Instagram · KAMI</title>
+<meta content="Кейс: логотип, дескриптор і айдентика Instagram для KR Group — ремонт під ключ, дизайн-проєкти та меблі у Львові. Дизайн — nastyakami." name="description"/>
+<meta content="KR Group — кейс логотипа та айдентики Instagram · KAMI" property="og:title"/>
+<meta content="Літера K, у якій відчиняються двері й горить світло: знак і стрічка Instagram для ремонтної компанії." property="og:description"/>
+<link href="/fonts/fonts.css" rel="stylesheet"/><link href="/favicon.svg" rel="icon" type="image/svg+xml"/><link href="/favicon-32.png" rel="icon" sizes="32x32" type="image/png"/><link href="/apple-touch-icon.png" rel="apple-touch-icon"/><meta content="#141210" name="theme-color"/>
+<style>
+:root{color-scheme:dark;--bg:#0A0A0B;--ink:#F4F4F5;--g:#9B9BA1;--l:rgba(255,255,255,.1);--card:rgba(255,255,255,.035);
+--or:#E25901;--teal:#002F3E;--sage:#515B52;--mint:#F3F8EC;--ease:cubic-bezier(.22,.8,.2,1)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:300 16px/1.55 'Manrope',system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+body.lock{overflow:hidden}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%;height:auto}
+.w{max-width:1240px;margin:0 auto;padding:0 max(4vw,16px)}
+:focus-visible{outline:1px solid var(--ink);outline-offset:3px}
+
+/* preloader */
+#pre{position:fixed;inset:0;z-index:50;background:var(--teal);display:grid;place-items:center;transition:clip-path 1s var(--ease)}
+#pre.out{clip-path:inset(0 0 100% 0)}
+#pre .pm{width:min(30vw,170px)}
+#pre .pm .m-people,#pre .pm .m-dots,#pre .pm .m-arcs,#pre .pm .m-house,#pre .pm .m-person,#pre .pm .m-fill{display:none}
+#pre .pm .m-outline,#pre .pm .m-grid{fill:transparent;stroke:var(--mint);stroke-width:1.2;stroke-dasharray:1;stroke-dashoffset:1;animation:draw 1.3s var(--ease) forwards}
+#pre .pm .m-grid{animation-delay:.35s}
+#pre .num{position:absolute;left:max(4vw,16px);bottom:28px;font-weight:200;font-size:clamp(56px,10vw,140px);line-height:1;letter-spacing:-.04em;color:var(--mint)}
+#pre .cap{position:absolute;right:max(4vw,16px);bottom:40px;font-size:14px;color:rgba(243,248,236,.6);text-align:right}
+@keyframes draw{to{stroke-dashoffset:0}}
+
+/* header */
+header{position:fixed;top:0;left:0;right:0;z-index:20;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);background:rgba(10,10,11,.55);border-bottom:1px solid var(--l);transition:transform .4s var(--ease)}
+header.hide{transform:translateY(-100%)}
+header .w{display:flex;align-items:center;justify-content:space-between;gap:16px;height:64px}
+.logo{display:flex;align-items:center}
+.nav{display:flex;gap:26px;font-size:14px;color:var(--g)}
+.nav a:hover{color:var(--ink)}
+.pill{display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:0 18px;border:1px solid rgba(255,255,255,.35);border-radius:999px;font-size:15px;font-weight:400;white-space:nowrap;transition:background .25s,color .25s,border-color .25s}
+.pill:hover,.pill:focus-visible{background:var(--ink);color:var(--bg)}
+.pill.f{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.pill.o{background:var(--or);border-color:var(--or);color:#fff}
+.pill.o:hover{background:#fff;color:var(--or);border-color:#fff}
+.bar{position:fixed;top:0;left:0;height:2px;width:100%;transform-origin:0 50%;transform:scaleX(0);background:var(--or);z-index:21}
+
+/* type */
+.kick{font-size:14px;color:var(--g);letter-spacing:.02em}
+.kick b{font-weight:400;color:var(--or)}
+h1,h2,h3{margin:0;font-weight:200;letter-spacing:-.04em;text-transform:uppercase}
+h2{font-size:clamp(46px,8vw,112px);line-height:.92}
+.lead{font-size:clamp(22px,2.6vw,34px);line-height:1.3;font-weight:200;letter-spacing:-.015em;max-width:980px}
+.lead em{font-style:normal;color:var(--or)}
+.muted{color:var(--g)}
+section{position:relative}
+.pad{padding:clamp(96px,12vw,170px) 0}
+.sh{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:32px;align-items:end;margin-bottom:clamp(40px,5vw,72px)}
+.sh p{margin:0;color:var(--g);font-size:17px;line-height:1.6;max-width:460px}
+.num-t{font-size:13px;color:var(--g);display:flex;gap:10px;align-items:center;margin-bottom:22px}
+.num-t::before{content:"";width:28px;height:1px;background:currentColor;opacity:.6}
+
+/* reveal */
+[data-r]{opacity:0;transform:translateY(40px);transition:opacity 1s var(--ease),transform 1.1s var(--ease)}
+[data-r].in{opacity:1;transform:none}
+[data-r="fade"]{transform:none}
+[data-r="scale"]{transform:scale(.94)}
+.wd{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.08em;margin-bottom:-.08em}
+.wd>i{display:inline-block;font-style:normal;transform:translateY(105%);transition:transform 1s var(--ease)}
+.in .wd>i{transform:none}
+
+/* hero */
+.hero{min-height:100svh;display:flex;flex-direction:column;justify-content:flex-end;padding:110px 0 36px;overflow:hidden}
+.hero-glow{position:absolute;inset:0;background:radial-gradient(60% 55% at 78% 40%,rgba(226,89,1,.20),transparent 70%),radial-gradient(50% 60% at 15% 90%,rgba(0,47,62,.9),transparent 70%);pointer-events:none}
+.hero .hm{position:absolute;right:2vw;top:44%;width:min(40vw,600px);transform:translateY(-50%);pointer-events:none}
+.hero h1{position:relative;z-index:2;font-size:clamp(56px,8.8vw,150px);line-height:.86;letter-spacing:-.05em}
+.hero h1 span{display:block}
+.hero .tags{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 26px}
+.tag{padding:7px 15px;border:1px solid var(--l);border-radius:999px;font-size:13px;color:var(--g);background:var(--card)}
+.meta{position:relative;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:48px;padding-top:22px;border-top:1px solid var(--l)}
+.meta div{font-size:15px}
+.meta small{display:block;font-size:12px;color:var(--g);margin-bottom:6px;text-transform:uppercase;letter-spacing:.08em}
+.scroll-hint{position:absolute;right:max(4vw,16px);bottom:110px;font-size:12px;color:var(--g);writing-mode:vertical-rl;letter-spacing:.2em;text-transform:uppercase}
+.scroll-hint::after{content:"";display:inline-block;width:1px;height:60px;margin-top:12px;background:linear-gradient(var(--g),transparent);animation:hint 2s ease-in-out infinite}
+@keyframes hint{0%,100%{transform:scaleY(.3);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}}
+
+/* mark base */
+.mark{overflow:visible}
+.mark .m-fill{fill:transparent}
+.mark .m-people,.mark .m-dots path,.mark .m-arcs path,.mark .m-outline,.mark .m-grid,.mark .m-house path,.mark .m-person path{fill:currentColor}
+.hm{color:var(--ink)}
+.hm .m-house,.hm .m-person{display:none}
+.hm .m-outline,.hm .m-grid{fill:transparent;stroke:currentColor;stroke-width:.9;stroke-dasharray:1;stroke-dashoffset:1}
+.go .hm .m-outline{animation:draw 1.6s var(--ease) .1s forwards,fillin .8s ease 1.4s forwards}
+.go .hm .m-grid{animation:draw 1.6s var(--ease) .5s forwards,fillin .8s ease 1.8s forwards}
+@keyframes fillin{to{fill:currentColor;stroke-width:0}}
+.hm .m-fill{fill:#0c0b0b;opacity:0}
+.go .hm .m-fill{animation:fo .6s ease 1.9s forwards}
+@keyframes fo{to{opacity:1}}
+.hm .ring{transform-origin:143.5px 125px;opacity:0;transform:scale(.7) rotate(-30deg)}
+.go .hm .ring{animation:ringin 1.6s var(--ease) 1.9s forwards}
+@keyframes ringin{to{opacity:1;transform:none}}
+.hm .spin{transform-origin:143.5px 125px;animation:spin 60s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+
+/* about */
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:clamp(56px,7vw,96px)}
+.fact{border-top:1px solid var(--l);padding-top:18px}
+.fact b{display:block;font-weight:200;font-size:clamp(44px,5.5vw,76px);line-height:1;letter-spacing:-.04em}
+.fact span{display:block;color:var(--g);font-size:14px;margin-top:8px;max-width:220px}
+.partners{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:36px;color:var(--g);font-size:14px}
+
+/* challenge cards */
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--l);border-radius:24px;padding:30px;display:flex;flex-direction:column;gap:14px;min-height:300px;transition:border-color .3s,background .3s,transform .5s var(--ease)}
+.card:hover{border-color:rgba(255,255,255,.3);transform:translateY(-6px)}
+.card .ci{width:56px;height:56px;color:var(--or)}
+.card h3{font-size:30px;line-height:1.05;letter-spacing:-.02em;text-transform:none;font-weight:300}
+.card p{margin:auto 0 0;color:var(--g);font-size:15px}
+.answer{margin-top:clamp(48px,6vw,80px);display:grid;grid-template-columns:auto 1fr;gap:28px;align-items:start}
+.answer .lab{font-size:13px;color:var(--or);padding-top:12px;white-space:nowrap}
+
+/* build (sticky logo) */
+#build{height:640vh;background:var(--bg);color:var(--ink)}
+#build .stick{position:sticky;top:0;height:100svh;overflow:hidden;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);align-items:center}
+#build .bg-p{position:absolute;inset:0;background:#fff;opacity:.035;-webkit-mask:var(--el-flower-line) 0 0/70px 70px repeat,var(--el-flower-line) 60px 60px/70px 70px repeat;mask:var(--el-flower-line) 0 0/70px 70px repeat,var(--el-flower-line) 60px 60px/70px 70px repeat}
+.stage{position:relative;height:100%;display:grid;place-items:center}
+.stage .sm{width:min(42vw,560px);color:var(--ink)}
+.stage .sm .m-people,.stage .sm .m-dots,.stage .sm .m-arcs,.stage .sm .m-house,.stage .sm .m-person{opacity:0}
+.stage .sm .m-people,.stage .sm .m-dots,.stage .sm .m-arcs{transform-origin:143.5px 125px}
+.stage .sm .m-dots path,.stage .sm .m-arcs path,.stage .sm .m-people{fill:var(--ink)}
+.stage .sm .m-house path,.stage .sm .m-person path{fill:var(--ink)}
+.stage .sm .m-outline,.stage .sm .m-grid{stroke:var(--ink);stroke-width:.9;stroke-dasharray:1;stroke-dashoffset:1;fill:var(--ink);fill-opacity:0}
+.stage .sm .m-fill{fill:var(--bg)}
+.stage .eq{position:absolute;left:8%;bottom:9%;font-size:13px;color:rgba(243,248,236,.55);letter-spacing:.06em;text-transform:uppercase}
+.stage .eq b{color:var(--mint);font-weight:400}
+.steps{position:relative;padding:0 max(4vw,16px) 0 2vw;max-width:600px}
+.steps .head{margin-bottom:34px}
+.steps .head h2{font-size:clamp(40px,5.4vw,80px)}
+.steps ol{list-style:none;margin:0;padding:0;border-top:1px solid rgba(243,248,236,.15)}
+.steps li{border-bottom:1px solid rgba(243,248,236,.15);padding:14px 0;display:grid;grid-template-columns:44px 1fr;gap:6px 10px;color:rgba(243,248,236,.38);transition:color .4s}
+.steps li .n{font-size:13px;padding-top:6px}
+.steps li .t{font-size:clamp(20px,2vw,28px);font-weight:300;letter-spacing:-.01em;line-height:1.15}
+.steps li .d{grid-column:2;font-size:15px;line-height:1.5;max-height:0;overflow:hidden;opacity:0;transition:max-height .6s var(--ease),opacity .5s}
+.steps li.on{color:var(--mint)}
+.steps li.on .n{color:var(--ink)}
+.steps li.on .d{max-height:120px;opacity:.75}
+.prog{position:absolute;left:0;right:0;bottom:0;height:2px;background:rgba(243,248,236,.1)}
+.prog i{display:block;height:100%;width:100%;transform-origin:0 50%;transform:scaleX(0);background:var(--ink)}
+
+/* system */
+.light{background:var(--mint);color:#13201f}
+.light .muted,.light .sh p,.light .kick,.light .num-t{color:#5b6b66}
+.sys-img{border-radius:28px;overflow:hidden;background:#fff;box-shadow:0 40px 80px -40px rgba(0,47,62,.35)}
+.sys-img img{width:100%;transform:scale(1.12);transition:transform 1.6s var(--ease)}
+.sys-img.in img{transform:none}
+.sys-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:16px}
+.sys-grid figure{margin:0;border-radius:24px;overflow:hidden;background:#fff}
+.sys-grid figcaption{padding:16px 22px;font-size:14px;color:#5b6b66;border-top:1px solid #e6ebe3}
+
+/* colors */
+.swatches{display:flex;gap:12px;height:min(70vh,620px)}
+.sw{position:relative;flex:1;border-radius:26px;padding:26px;display:flex;flex-direction:column;justify-content:space-between;cursor:pointer;transition:flex 1s var(--ease);overflow:hidden;border:1px solid var(--l)}
+.sw:hover,.sw.act{flex:2.4}
+.sw .nm{font-size:clamp(22px,2.2vw,32px);font-weight:300;letter-spacing:-.02em;line-height:1.1}
+.sw .codes{font-size:13px;line-height:1.7;opacity:.8;white-space:nowrap}
+.sw .role{font-size:14px;opacity:.75;max-width:280px;margin-top:10px;transition:opacity .5s}
+.sw .copy{position:absolute;top:22px;right:22px;font-size:12px;padding:6px 12px;border-radius:999px;border:1px solid currentColor;opacity:0;transition:opacity .4s}
+.sw.act .copy{opacity:.6}
+.sw:not(.act) .role{opacity:0}
+.sw:not(.act) .nm{font-size:clamp(18px,1.6vw,22px)}
+.sw .nm{padding-right:110px}
+.sw:not(.act) .nm{padding-right:0}
+.sw.done .copy{opacity:1}
+.sw[data-c="or"]{background:var(--or);color:#fff}
+.sw[data-c="teal"]{background:var(--teal);color:var(--mint)}
+.sw[data-c="sage"]{background:var(--sage);color:var(--mint)}
+.sw[data-c="mint"]{background:var(--mint);color:var(--teal)}
+.ratio{display:flex;height:14px;border-radius:999px;overflow:hidden;margin-top:18px}
+.ratio i{display:block}
+
+/* type */
+.type-wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:center}
+.aa{font-family:'Instrument Sans',sans-serif;font-size:clamp(180px,26vw,400px);line-height:.8;letter-spacing:-.04em;color:var(--mint);font-variation-settings:"wght" 400,"wdth" 100}
+.aa span{color:var(--or)}
+.glyphs{font-family:'Instrument Sans',sans-serif;font-size:clamp(18px,1.7vw,24px);line-height:1.5;color:var(--g);word-break:break-all}
+.weights{display:grid;gap:4px;margin:28px 0;font-family:'Instrument Sans',sans-serif;font-size:clamp(26px,3vw,44px);line-height:1.15;letter-spacing:-.02em}
+.weights div{display:flex;justify-content:space-between;gap:16px;border-bottom:1px solid var(--l);padding:6px 0}
+.weights small{font-family:'Manrope';font-size:13px;color:var(--g);font-weight:300;letter-spacing:0;align-self:center}
+.font-pair{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:20px}
+.fp{border:1px solid var(--l);border-radius:20px;padding:20px;background:var(--card)}
+.fp b{display:block;font-weight:400;font-size:20px;margin-bottom:6px}
+.fp span{font-size:14px;color:var(--g)}
+
+/* elements */
+.el-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:clamp(24px,4vw,60px);align-items:center}
+.el-img{border-radius:28px;overflow:hidden;background:#fff}
+
+/* patterns */
+#patterns{overflow:hidden}
+.pt-tabs{display:flex;gap:8px;flex-wrap:wrap}
+.pt-tabs button{font:inherit;font-size:14px;color:var(--g);background:var(--card);border:1px solid var(--l);border-radius:999px;padding:9px 18px;cursor:pointer;transition:all .25s}
+.pt-tabs button[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.marq{display:flex;flex-direction:column;gap:14px;margin-top:36px;transform:rotate(-4deg) scale(1.08);transform-origin:center}
+.mrow{display:flex;gap:14px;width:max-content;animation:mq 60s linear infinite}
+.mrow.r{animation-direction:reverse;animation-duration:70s}
+.mrow img{width:clamp(180px,20vw,280px);aspect-ratio:1;object-fit:cover;border-radius:22px;background:#fff;transition:opacity .4s}
+@keyframes mq{to{transform:translateX(-50%)}}
+.pt-big{margin-top:70px;height:min(70vh,640px);border-radius:28px;background:#fff center/300px repeat;transition:background-image .6s;position:relative;overflow:hidden}
+.pt-big .pl{position:absolute;left:24px;bottom:24px;background:rgba(10,10,11,.75);backdrop-filter:blur(10px);border-radius:999px;padding:10px 18px;font-size:14px}
+
+/* voice */
+.values{list-style:none;margin:0;padding:0}
+.values li{display:grid;grid-template-columns:70px minmax(0,1.5fr) minmax(0,1fr);gap:20px;align-items:baseline;border-top:1px solid var(--l);padding:clamp(22px,3vw,40px) 0}
+.values li:last-child{border-bottom:1px solid var(--l)}
+.values .n{font-size:13px;color:var(--g)}
+.values .v{font-size:clamp(38px,5.4vw,84px);font-weight:200;letter-spacing:-.045em;line-height:.95;text-transform:uppercase;color:rgba(244,244,245,.18);transition:color .6s}
+.values .x{color:var(--g);font-size:16px;max-width:420px;opacity:.3;transition:opacity .6s}
+.values li.on .v{color:var(--ink)}
+.values li.on .x{opacity:1}
+.tone{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:clamp(56px,7vw,90px)}
+.tone div{border-radius:22px;padding:24px;background:var(--card);border:1px solid var(--l)}
+.tone b{display:block;font-weight:400;font-size:18px;margin-bottom:10px}
+.tone span{font-size:14px;color:var(--g)}
+
+/* print horizontal */
+#print{height:420vh;background:#111113}
+#print .stick{position:sticky;top:0;height:100svh;overflow:hidden;display:flex;flex-direction:column;justify-content:center}
+#print .ph{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:34px}
+.track{display:flex;gap:22px;padding:0 max(4vw,16px);width:max-content;will-change:transform}
+.track figure{margin:0;flex:none;width:clamp(240px,24vw,360px)}
+.track img{width:100%;border-radius:14px;box-shadow:0 30px 60px -30px rgba(0,0,0,.8)}
+.track figcaption{font-size:13px;color:var(--g);margin-top:12px}
+.track .intro{width:clamp(260px,26vw,380px);align-self:center;padding-right:30px}
+.track .intro p{font-size:18px;line-height:1.5;margin:0 0 18px}
+.print-all{margin-top:0;border-radius:28px;overflow:hidden;background:#1d1d1d}
+
+/* deck */
+.deck{position:relative;height:clamp(300px,52vw,700px);perspective:1600px}
+.deck img{position:absolute;left:50%;top:50%;width:min(78%,980px);border-radius:16px;box-shadow:0 40px 80px -30px rgba(0,0,0,.7);transform-origin:50% 100%;transition:transform 1.2s var(--ease)}
+.deck img:nth-child(1){transform:translate(-50%,-50%) translateY(0) rotate(0)}
+.deck img:nth-child(2){transform:translate(-50%,-50%) translateY(-14px) scale(.97)}
+.deck img:nth-child(3){transform:translate(-50%,-50%) translateY(-28px) scale(.94)}
+.deck img:nth-child(4){transform:translate(-50%,-50%) translateY(-42px) scale(.91)}
+.deck img:nth-child(5){transform:translate(-50%,-50%) translateY(-56px) scale(.88)}
+.deck.in img:nth-child(1){transform:translate(-50%,-50%) translate(-46%,8%) rotate(-9deg) scale(.56)}
+.deck.in img:nth-child(2){transform:translate(-50%,-50%) translate(-23%,-2%) rotate(-4deg) scale(.6)}
+.deck.in img:nth-child(3){transform:translate(-50%,-50%) translate(0,-7%) scale(.64)}
+.deck.in img:nth-child(4){transform:translate(-50%,-50%) translate(23%,-2%) rotate(4deg) scale(.6)}
+.deck.in img:nth-child(5){transform:translate(-50%,-50%) translate(46%,8%) rotate(9deg) scale(.56)}
+.deck img:hover{z-index:5}
+
+/* result */
+.result{background:var(--or);color:#fff;overflow:hidden}
+.result .lead{color:#fff;max-width:1100px}
+.result .rm{position:absolute;right:-10vw;bottom:-20vw;width:60vw;color:rgba(255,255,255,.12)}
+.result .rm .m-house,.result .rm .m-person{display:none}
+.result .rm .m-fill{fill:var(--or)}
+.credits{position:relative;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:56px;padding-top:22px;border-top:1px solid rgba(255,255,255,.35)}
+.credits small{display:block;font-size:12px;opacity:.75;text-transform:uppercase;letter-spacing:.08em;margin-bottom:6px}
+
+/* footer */
+footer{padding:clamp(90px,11vw,150px) 0 30px;overflow:hidden}
+.cta{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:32px;align-items:end}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+.bigmark{font-weight:200;font-size:clamp(70px,19.5vw,300px);line-height:.8;letter-spacing:-.06em;text-align:center;margin:clamp(60px,8vw,110px) 0 20px;color:transparent;-webkit-text-stroke:1px rgba(255,255,255,.18);white-space:nowrap}
+.foot{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:13px;color:var(--g);border-top:1px solid var(--l);padding-top:20px}
+.next{display:flex;justify-content:space-between;align-items:center;gap:20px;border:1px solid var(--l);border-radius:24px;padding:26px 30px;background:var(--card);margin-top:56px;transition:border-color .3s}
+.next:hover{border-color:rgba(255,255,255,.35)}
+.next b{font-weight:200;font-size:clamp(26px,3vw,40px);letter-spacing:-.02em}
+
+/* responsive */
+@media (max-width:980px){
+ .nav{display:none}
+ .sh,.type-wrap,.el-row{grid-template-columns:1fr}
+ .meta,.facts{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .cards,.tone,.credits{grid-template-columns:1fr}
+ .hero{justify-content:flex-start;padding-top:84px}
+ .hero .hm{position:relative;right:auto;top:auto;transform:none;width:min(68vw,320px);margin:0 auto 26px;opacity:1}
+ #print .ph{flex-direction:column;align-items:flex-start;gap:14px}
+ .bigmark{font-size:14.5vw}
+ #build{height:auto}
+ #build .stick{position:relative;height:auto;grid-template-columns:1fr;padding:100px 0 70px}
+ .stage{height:auto;padding:20px 0 30px}
+ .stage .sm{width:min(80vw,420px)}
+ .stage .eq{display:none}
+ .steps{padding:0 max(4vw,16px)}
+ .steps li .d{max-height:none;opacity:.7}
+ .steps li{color:rgba(243,248,236,.85)}
+ .prog{display:none}
+ .swatches{flex-direction:column;height:auto}
+ .sw{min-height:150px}
+ .sw:hover,.sw.act{flex:1}
+ .sw:not(.act) .role{opacity:.75}
+ .sw .copy{opacity:.6}
+ .values li{grid-template-columns:1fr;gap:8px}
+ .values .x{opacity:1}
+ .values .v{color:var(--ink)}
+ #print{height:auto}
+ #print .stick{position:relative;height:auto;padding:100px 0}
+ .track{overflow-x:auto;width:auto;scroll-snap-type:x mandatory;padding-bottom:16px;transform:none!important}
+ .track figure{scroll-snap-align:start;width:70vw}
+ .track .intro{width:78vw}
+ .deck{height:auto;display:grid;gap:14px}
+ .deck img,.deck.in img{position:relative;left:auto;top:auto;width:100%;transform:none!important}
+ .cta{grid-template-columns:1fr}
+ .answer{grid-template-columns:1fr;gap:10px}
+ .sys-grid{grid-template-columns:1fr}
+ .scroll-hint{display:none}
+}
+@media (prefers-reduced-motion:reduce){
+ *,*::before,*::after{animation:none!important;transition:none!important}
+ [data-r]{opacity:1;transform:none}
+ .wd>i{transform:none}
+}
+
+/* logo playground */
+.lp{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:16px}
+.lp-stage{position:relative;min-height:min(62vh,560px);border-radius:28px;display:grid;place-items:center;overflow:hidden;transition:background .6s var(--ease);--lpbg:#fff;--lpfg:#002F3E;background:var(--lpbg);color:var(--lpfg)}
+.lp-logo{position:relative;display:flex;align-items:center;justify-content:center;gap:.5em;font-size:clamp(20px,2.7vw,40px);transition:opacity .35s,transform .5s var(--ease)}
+.lp-logo.swap{opacity:0;transform:scale(.96)}
+.lp-logo.v{flex-direction:column;gap:.45em}
+.lp-logo svg{display:block;width:2.6em;height:auto;overflow:visible}
+.lp-logo.v svg{width:2.4em}
+.lp-logo.m svg{width:5.2em}
+.lp-logo.l svg{width:6.4em}
+.lp-logo .zone{position:absolute;inset:-.7em;border:1.5px dashed currentColor;border-radius:4px;opacity:0;transition:opacity .4s}
+.lp-stage.z .zone{opacity:.55}
+.wm{font-family:'Instrument Sans',sans-serif;font-weight:600;text-transform:uppercase;line-height:.84;letter-spacing:-.025em;display:flex;flex-direction:column;white-space:nowrap}
+.wm span:first-child{font-size:var(--l1,.64em)}
+.lp-logo.v .wm{align-items:center;text-align:center}
+.lp-note{position:absolute;left:22px;bottom:18px;font-size:13px;opacity:.6}
+.lp-ctrl{border:1px solid var(--l);border-radius:28px;padding:28px;background:var(--card);display:flex;flex-direction:column;gap:12px}
+.lab{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--g)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+.chips button,.pg-els button,.pg-cols button,.combos button{font:inherit;cursor:pointer;transition:all .25s}
+.chips button{font-size:14px;color:var(--g);background:transparent;border:1px solid var(--l);border-radius:999px;padding:10px 16px;min-height:44px}
+.chips button:hover{color:var(--ink);border-color:rgba(255,255,255,.35)}
+.chips button[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.combos{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px;margin-bottom:12px}
+.combos button{aspect-ratio:1;border-radius:16px;border:1px solid var(--l);padding:5px;background:transparent}
+.combos i{display:grid;place-items:center;width:100%;height:100%;border-radius:11px}
+.combos b{width:38%;aspect-ratio:1;border-radius:50%}
+.combos button[aria-pressed="true"]{border-color:var(--ink);box-shadow:0 0 0 1px var(--ink)}
+.tgl{display:flex;align-items:center;gap:10px;font-size:15px;cursor:pointer;min-height:44px}
+.tgl input{width:20px;height:20px;accent-color:var(--or)}
+.lp-desc{margin:auto 0 0;color:var(--g);font-size:15px;line-height:1.55;border-top:1px solid var(--l);padding-top:16px;min-height:4.5em}
+.sizes{margin-top:16px;border:1px solid var(--l);border-radius:28px;padding:28px;display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap}
+.sizes-row{display:flex;align-items:flex-end;gap:clamp(14px,3vw,40px);flex-wrap:wrap}
+.sizes-row figure{margin:0;display:flex;flex-direction:column;align-items:center;gap:10px;color:var(--ink)}
+.sizes-row svg{display:block;height:auto}
+.sizes-row figcaption{font-size:12px;color:var(--g)}
+.sizes p{margin:0;color:var(--g);font-size:15px;max-width:300px}
+
+/* directions */
+.dirs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.dir{position:relative;background:var(--c);color:var(--t);border-radius:26px;padding:22px;min-height:440px;display:flex;flex-direction:column;overflow:hidden;border:1px solid var(--b,transparent);transition:transform .6s var(--ease)}
+.dir:hover{transform:translateY(-8px)}
+.dir-top{display:flex;justify-content:space-between;font-size:13px;opacity:.75}
+.mk{display:block;background:currentColor;-webkit-mask:var(--m) center/contain no-repeat;mask:var(--m) center/contain no-repeat}
+.dir .mk{width:72%;aspect-ratio:1;margin:auto;transition:transform 1.2s var(--ease)}
+.dir:hover .mk{transform:scale(1.12)}
+.dir:hover .mk.spin6{transform:scale(1.12) rotate(60deg)}
+.dir .mk{animation:float 6s ease-in-out infinite}
+.dir:nth-child(2) .mk{animation-delay:-1.5s}.dir:nth-child(3) .mk{animation-delay:-3s}.dir:nth-child(4) .mk{animation-delay:-4.5s}
+@keyframes float{50%{translate:0 -10px}}
+.dir h3{font-size:24px;line-height:1.1;font-weight:400;letter-spacing:-.015em;text-transform:none;margin-bottom:8px}
+.dir p{margin:0;font-size:14px;line-height:1.5;opacity:.8}
+.kit{margin-top:clamp(56px,7vw,90px)}
+.kit-head{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:baseline;margin-bottom:18px}
+.light .lab{color:#5b6b66}
+.kit-grid{display:grid;grid-template-columns:repeat(11,minmax(0,1fr));gap:10px}
+.kit-grid div{aspect-ratio:1;border-radius:18px;background:#fff;display:grid;place-items:center;color:var(--teal);transition:background .4s,color .4s}
+.kit-grid .mk{width:64%;aspect-ratio:1;transition:transform .8s var(--ease)}
+.kit-grid div:hover{background:var(--teal);color:var(--mint)}
+.kit-grid div:hover .mk{transform:rotate(60deg) scale(1.08)}
+
+/* pattern generator */
+.pg{position:relative;border-radius:28px;overflow:hidden;border:1px solid var(--l)}
+.pg-canvas{position:relative;height:min(72vh,660px);background:var(--pbg,#F3F8EC);transition:background .6s}
+.pg-layer{position:absolute;inset:0;background:var(--pfg,#002F3E);transition:background .6s}
+.pg-bar{position:absolute;left:16px;right:16px;bottom:16px;display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center;justify-content:space-between;padding:12px 14px;border-radius:22px;background:rgba(10,10,11,.78);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.pg-els{display:flex;gap:6px;flex-wrap:wrap}
+.pg-els button{width:44px;height:44px;border-radius:12px;border:1px solid transparent;background:rgba(255,255,255,.06);color:var(--ink);display:grid;place-items:center;padding:0}
+.pg-els button .mk{width:26px;height:26px}
+.pg-els button[aria-pressed="true"]{border-color:var(--ink);background:rgba(255,255,255,.14)}
+.pg-cols{display:flex;gap:6px}
+.pg-cols button{width:44px;height:44px;border-radius:50%;border:2px solid transparent;padding:6px;background:transparent}
+.pg-cols button i{display:block;width:100%;height:100%;border-radius:50%;background:linear-gradient(135deg,var(--a) 50%,var(--b) 50%)}
+.pg-cols button[aria-pressed="true"]{border-color:var(--ink)}
+.pg-size{display:flex;align-items:center;gap:10px;font-size:13px;color:var(--g)}
+.pg-size input{width:140px;accent-color:var(--or)}
+.presets{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:14px}
+.presets button{font:inherit;text-align:left;cursor:pointer;border:1px solid var(--l);background:var(--card);color:var(--ink);border-radius:20px;padding:18px 20px;transition:border-color .25s,background .25s}
+.presets button:hover{border-color:rgba(255,255,255,.35)}
+.presets b{display:block;font-weight:400;font-size:18px}
+.presets span{font-size:13px;color:var(--g)}
+
+/* flying covers */
+#print{height:380vh;background:var(--bg)}
+.fly{position:relative;height:min(64vh,620px)}
+.fly img{position:absolute;left:50%;top:50%;width:clamp(130px,12.5vw,196px);border-radius:10px;box-shadow:0 40px 70px -30px rgba(0,0,0,.85);will-change:transform;transform:translate(-50%,-50%)}
+
+@media (max-width:980px){
+ .lp{grid-template-columns:1fr}
+ .lp-stage{min-height:340px}
+ .dirs{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .dir{min-height:340px}
+ .kit-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+ .presets{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .pg-bar{position:relative;left:auto;right:auto;bottom:auto;border-radius:0}
+ .pg-canvas{height:420px}
+ #print{height:auto}
+ #print .stick{position:relative;height:auto;padding:100px 0 40px}
+ .fly{height:auto;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;padding:0 max(4vw,16px)}
+ .fly img{position:relative;left:auto;top:auto;width:100%;transform:none!important}
+}
+@media (max-width:560px){
+ .dirs{grid-template-columns:1fr}
+ .combos{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+
+/* ===== KR GROUP overrides ===== */
+:root{--bg:#100F0D;--or:#BCAA95;--teal:#0D1F34;--mint:#F3EEE7;--sage:#292621;--gr:#292621;--cr:#F3EEE7;--sand:#EBE4DA;--tp:#BCAA95;--tpd:#8E7B66}
+#pre{background:var(--gr)}
+#pre .pm{width:min(22vw,128px)}
+.pk path,.pk .k-cord,.pk .k-shade{fill:transparent;stroke:var(--cr);stroke-width:5;stroke-dasharray:1;stroke-dashoffset:1;animation:draw 1.3s var(--ease) forwards}
+.pk .k-arm{animation-delay:.15s}.pk .k-leg{animation-delay:.3s}.pk .k-door path{animation-delay:.45s}.pk .k-lamp path{animation-delay:.6s}
+.pk .k-glow{display:none}
+#pre .num,#pre .cap{color:var(--cr)}
+.hero-glow{background:radial-gradient(55% 55% at 76% 42%,rgba(188,170,149,.16),transparent 70%),radial-gradient(50% 60% at 12% 92%,rgba(13,31,52,.85),transparent 70%)}
+.pill.o{background:var(--tp);border-color:var(--tp);color:var(--gr)}
+.pill.o:hover{background:#fff;color:var(--gr);border-color:#fff}
+
+/* mark */
+.kk{display:block;width:100%;height:auto;overflow:visible;color:currentColor}
+.kk path{fill:currentColor}
+.kk .k-glow{opacity:0}
+.kk .k-door,.kk .k-lamp,.kk .k-cord,.kk .k-shade{transform-box:fill-box}
+.kk .k-door{transform-origin:0 50%}
+.kk .k-lamp{transform-origin:50% 0}
+.kk .k-cord{transform-origin:50% 0}
+.hero .hm{width:min(28vw,400px);right:7vw;color:var(--cr)}
+.hk .k-stem,.hk .k-arm,.hk .k-leg,.hk .k-door path{fill:transparent;stroke:currentColor;stroke-width:3;stroke-dasharray:1;stroke-dashoffset:1}
+.hk .k-cord,.hk .k-shade{opacity:0}
+.go .hk .k-stem{animation:draw 1.4s var(--ease) .1s forwards,kfill .7s ease 1.2s forwards}
+.go .hk .k-arm{animation:draw 1.4s var(--ease) .35s forwards,kfill .7s ease 1.4s forwards}
+.go .hk .k-leg{animation:draw 1.4s var(--ease) .6s forwards,kfill .7s ease 1.6s forwards}
+.go .hk .k-door path{animation:draw 1s var(--ease) .9s forwards,kfill .6s ease 1.8s forwards}
+.hk .k-door{transform:scaleX(.08)}
+.go .hk .k-door{animation:dopen 1.4s var(--ease) 1.9s forwards}
+.go .hk .k-cord{animation:cord 1s var(--ease) 2.5s forwards}
+.go .hk .k-shade{animation:fo .5s ease 3.1s forwards}
+.go .hk .k-glow{animation:glow 1.6s ease 3.3s forwards}
+.go .hk .k-lamp{animation:swing 6s ease-in-out 3.4s infinite}
+@keyframes kfill{to{fill:currentColor;stroke-width:0}}
+@keyframes dopen{to{transform:none}}
+@keyframes cord{from{opacity:1;transform:scaleY(0)}to{opacity:1;transform:none}}
+@keyframes glow{to{opacity:1}}
+@keyframes swing{0%,100%{transform:rotate(0)}30%{transform:rotate(2.2deg)}70%{transform:rotate(-2.2deg)}}
+
+/* build */
+#build{height:560vh}
+#build .bg-g{position:absolute;inset:0;background-image:linear-gradient(rgba(243,238,231,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(243,238,231,.045) 1px,transparent 1px);background-size:64px 64px;background-position:center}
+.stage .sm{width:min(30vw,380px);color:var(--cr)}
+.stage .sm .kk path{fill:currentColor}
+.s-wm{display:block;width:100%;height:auto;margin-top:12%;fill:currentColor}
+.s-wm use{fill:currentColor}
+.sk .k-stem{stroke:currentColor;stroke-width:3;stroke-dasharray:1;stroke-dashoffset:1;fill-opacity:0}
+.sk .k-arm,.sk .k-leg,.sk .k-door,.sk .k-cord,.sk .k-shade{opacity:0}
+.s-wm{opacity:0}
+.stage .eq{color:rgba(243,238,231,.55)}
+.stage .eq b{color:var(--cr)}
+.steps li{color:rgba(243,238,231,.38)}
+.steps li.on{color:var(--cr)}
+.steps ol,.steps li{border-color:rgba(243,238,231,.15)}
+
+/* system */
+.lp-stage{--lpbg:#F3EEE7;--lpfg:#292621}
+.lp-logo svg.lk{width:auto;height:auto;fill:currentColor;overflow:visible}
+.lp-logo.v svg.lk{width:5.4em}
+.lp-logo.d svg.lk{width:9.2em}
+.lp-logo.m svg.lk{width:4.2em}
+.lp-logo.t svg.lk{width:10em}
+.sizes-row svg{fill:currentColor}
+
+/* colors */
+.swatches{height:min(64vh,560px)}
+.sw{border-color:rgba(255,255,255,.08)}
+.avoid{margin-top:44px;display:flex;align-items:center;gap:22px;flex-wrap:wrap}
+.av-row{display:flex;gap:10px}
+.av-row i{position:relative;width:48px;height:48px;border-radius:50%;opacity:.55;filter:saturate(.8)}
+.av-row i::after{content:"";position:absolute;left:-4px;right:-4px;top:50%;height:2px;background:var(--ink);transform:rotate(-45deg)}
+
+/* light (instagram) */
+.light{background:var(--sand);color:var(--gr)}
+.light .muted,.light .sh p,.light .kick,.light .num-t,.light .lab{color:#6f665b}
+.ig{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(28px,5vw,80px);align-items:center}
+.car{display:flex;flex-direction:column;align-items:center;gap:18px}
+.car-v{position:relative;width:min(100%,500px);aspect-ratio:4/5;outline:none;touch-action:pan-y;cursor:grab}
+.car-v:active{cursor:grabbing}
+.sl{position:absolute;inset:0;container-type:inline-size;background:var(--cr);border-radius:18px;overflow:hidden;box-shadow:0 40px 80px -40px rgba(41,38,33,.45);color:var(--gr);font-family:'Manrope',sans-serif;font-weight:400;transition:transform .9s var(--ease),opacity .6s;opacity:0;transform:translateX(18%) scale(.9);pointer-events:none}
+.sl.on{opacity:1;transform:none;pointer-events:auto;z-index:2}
+.sl.prev{opacity:.35;transform:translateX(-14%) scale(.86) rotate(-3deg)}
+.sl.next{opacity:.35;transform:translateX(14%) scale(.86) rotate(3deg)}
+.sl>*{position:absolute}
+.sl-logo{left:8.333cqw;top:7.407cqw;display:flex;align-items:center;gap:1.2cqw;color:var(--gr)}
+.sl-logo svg{height:3.741cqw;width:auto;fill:currentColor}
+.sl-logo svg.w{height:1.6cqw}
+.sl-cnt{left:83.8cqw;top:7.96cqw;font-size:1.85cqw;letter-spacing:.06em}
+.sl-tags{left:8.333cqw;top:114.5cqw;display:flex;gap:1.11cqw}
+.sl-tags span{height:4.63cqw;padding:0 2.6cqw;display:grid;place-items:center;border:1px solid rgba(41,38,33,.55);border-radius:999px;font-size:1.67cqw}
+.sl-go{left:80.5cqw;top:116cqw;font-size:1.67cqw;opacity:.75}
+.sl-ln.h{height:1px;background:rgba(41,38,33,.6)}
+.sl-st{font-size:2.4cqw;line-height:1;color:var(--tpd)}
+.sl-h{font-weight:300;letter-spacing:-.035em;line-height:.95;text-transform:uppercase;white-space:nowrap}
+.sl-h.acc{color:var(--tpd)}
+.sl-sub{font-size:2.9cqw;letter-spacing:.02em}
+.sl-ph{background:var(--sand);color:var(--tpd);border-radius:1.7cqw;overflow:hidden}
+.sl-ph svg{width:100%;height:100%;display:block}
+.sl-ph.circ{border-radius:50%}
+.sl-ph.wide{border-radius:0}
+.sl-ph.fade{-webkit-mask:linear-gradient(transparent,#000 45%);mask:linear-gradient(transparent,#000 45%)}
+.sl-list{margin:0;padding:0;list-style:none;display:grid;row-gap:var(--g);row-gap:0}
+.sl-list.c2{grid-template-columns:1fr 1fr;column-gap:3cqw}
+.sl-list li{display:grid;grid-template-columns:5.2cqw 1fr;gap:1cqw;align-items:start;padding:1.35cqw 0;border-top:1px solid rgba(41,38,33,.2);font-size:2.55cqw;line-height:1.25;min-height:var(--g)}
+.sl-list.c2 li{font-size:2.5cqw}
+.sl-list b{font-weight:500;color:var(--tpd);font-size:.8em;padding-top:.15em}
+.sl-price{display:grid;gap:1.4cqw;font-size:2.4cqw}
+.sl-price small{font-size:2.2cqw;opacity:.7}
+.sl-price div{display:flex;align-items:baseline;gap:2cqw;border-top:1px solid rgba(41,38,33,.2);padding-top:1.4cqw}
+.sl-price b{font-weight:500;font-size:4cqw;letter-spacing:-.02em;white-space:nowrap}
+.sl-pk{display:grid;grid-template-columns:repeat(3,1fr);gap:1.8cqw}
+.sl-pk div{border:1px solid rgba(41,38,33,.35);border-radius:1.8cqw;padding:2.6cqw;display:flex;flex-direction:column;gap:1.2cqw;min-height:36cqw}
+.sl-pk b{font-weight:400;font-size:4.3cqw;letter-spacing:-.03em}
+.sl-pk i{font-style:normal;text-transform:uppercase;letter-spacing:.06em;font-size:2cqw;color:var(--tpd)}
+.sl-pk span{font-size:2.1cqw;line-height:1.35;margin-top:auto;opacity:.8}
+.sl-p{font-size:2.5cqw;line-height:1.35;color:#5d564d}
+.sl-c{left:8.333cqw;width:83.33cqw;text-align:center;font-size:2.4cqw;letter-spacing:.02em}
+.sl-c.big{font-size:10cqw;font-weight:300;letter-spacing:-.04em;line-height:1}
+.sl-btn{background:var(--gr);color:var(--cr);border-radius:999px;display:grid;place-items:center;font-size:2.3cqw}
+.pin{width:4.4cqw;height:4.4cqw;border-radius:50%;background:var(--teal);color:var(--cr);font-style:normal;font-size:2cqw;display:grid;place-items:center;transform:translate(-50%,-50%) scale(0);transition:transform .5s var(--ease);box-shadow:0 0 0 1cqw rgba(13,31,52,.15)}
+.car.anno .sl.on .pin{transform:translate(-50%,-50%) scale(1)}
+.car-ui{display:flex;align-items:center;gap:14px}
+.car-b{width:44px;height:44px;border-radius:50%;border:1px solid rgba(41,38,33,.35);background:transparent;color:var(--gr);font:inherit;font-size:18px;cursor:pointer;transition:background .25s,color .25s}
+.car-b:hover{background:var(--gr);color:var(--cr)}
+.dots{display:flex;gap:6px}
+.dots button{width:8px;height:8px;padding:0;border-radius:999px;border:0;background:rgba(41,38,33,.25);cursor:pointer;transition:width .4s var(--ease),background .3s}
+.dots button[aria-current="true"]{width:26px;background:var(--gr)}
+.anat{display:flex;flex-direction:column;gap:16px}
+.legend{list-style:none;margin:6px 0 0;padding:0;border-top:1px solid rgba(41,38,33,.18)}
+.legend li{padding:14px 0;border-bottom:1px solid rgba(41,38,33,.18);font-size:16px;display:flex;gap:14px;align-items:baseline}
+.legend b{flex:none;width:26px;height:26px;border-radius:50%;background:var(--teal);color:var(--cr);font-size:12px;font-weight:500;display:inline-grid;place-items:center}
+.light .tgl input{accent-color:var(--teal)}
+
+/* reels */
+.reels{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.reel{margin:0}
+.rv{position:relative;aspect-ratio:9/16;border-radius:18px;overflow:hidden;background:var(--gr);container-type:inline-size;color:var(--cr);transition:clip-path .9s var(--ease),transform .6s var(--ease);clip-path:inset(0 0 0 0 round 18px)}
+.reel:nth-child(even){transform:translateY(40px)}
+.rv:hover{transform:translateY(-6px)}
+.rd{position:absolute;inset:0;width:100%;height:100%;color:rgba(188,170,149,.45);transform:scale(1.35);transition:transform 1.6s var(--ease)}
+.rv:hover .rd{transform:scale(1.45)}
+.rv::after{content:"";position:absolute;inset:0;background:linear-gradient(rgba(16,15,13,.2),rgba(16,15,13,.05) 40%,rgba(16,15,13,.85) 85%)}
+.rv>*:not(.rd){position:absolute;z-index:2}
+.rl{width:1px;background:rgba(243,238,231,.55);top:32.1cqw;height:113.5cqw}
+.rl.l{left:8.33cqw}.rl.r{left:91.85cqw}
+.rs{font-size:2.6cqw;line-height:1;color:var(--tp)}
+.rs.a{left:6.95cqw;top:30.9cqw}.rs.b{left:90.6cqw;top:144.4cqw}
+.rlogo{left:10.2cqw;top:33.6cqw;display:flex;align-items:center;gap:1.6cqw}
+.rlogo svg{height:4.4cqw;width:auto;fill:currentColor}
+.rlogo svg.w{height:1.9cqw}
+.rc{left:9.26cqw;bottom:33cqw;width:78cqw;display:flex;flex-direction:column;gap:2.4cqw}
+.rc small{font-size:3.6cqw;text-transform:uppercase;letter-spacing:.08em;color:var(--tp)}
+.rc b{font-weight:500;font-size:7cqw;line-height:1.08;letter-spacing:-.02em;text-transform:uppercase}
+.safe{inset:16.6% 0 16.6% 0;border-top:1px dashed rgba(243,238,231,.5);border-bottom:1px dashed rgba(243,238,231,.5);opacity:0;transition:opacity .4s}
+.rv:hover .safe{opacity:1}
+.reels.crop .rv{clip-path:inset(16.6% 0 16.6% 0 round 18px)}
+.reels.crop .safe{opacity:0}
+
+/* highlights */
+.hls{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:clamp(14px,2.4vw,36px);max-width:980px;margin:0 auto}
+.hc{margin:0;padding:6px;border-radius:50%;border:1px solid rgba(188,170,149,.45);transition:transform .6s var(--ease),border-color .4s}
+.hc:hover{transform:translateY(-8px);border-color:var(--tp)}
+.hcv{position:relative;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 30% 25%,#3a362f,var(--gr) 70%);color:var(--cr);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4%;container-type:inline-size;text-align:center}
+.hring{position:absolute;inset:7%;border-radius:50%;border:1px dashed rgba(243,238,231,.22);transition:transform 1.4s var(--ease)}
+.hc:hover .hring{transform:rotate(90deg)}
+.hcv b{font-weight:400;font-size:9.5cqw;letter-spacing:.04em;line-height:1.1;max-width:84%}
+.hcv small{font-size:7.5cqw;letter-spacing:.18em;opacity:.7}
+.hcv .ico{width:30cqw;height:30cqw;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.hc.i .hcv b{font-size:7.6cqw}
+
+/* result */
+.result{background:var(--tp);color:var(--gr)}
+.result .lead{color:var(--gr)}
+.result .rm{color:rgba(41,38,33,.1);width:min(46vw,620px);right:-4vw;bottom:-14vw}
+.credits{border-top-color:rgba(41,38,33,.3)}
+.credits a{text-decoration:underline;text-underline-offset:3px}
+
+@media (max-width:980px){
+ .hero .hm{width:min(46vw,240px);right:auto}
+ .stage .sm{width:min(52vw,260px)}
+ .sk .k-stem{stroke-dashoffset:0;fill-opacity:1}
+ .sk .k-arm,.sk .k-leg,.sk .k-door,.sk .k-cord,.sk .k-shade,.s-wm{opacity:1}
+ .ig{grid-template-columns:1fr}
+ .reels{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .reel:nth-child(even){transform:none}
+ .hls{grid-template-columns:repeat(5,minmax(0,1fr))}
+ .avoid{gap:14px}
+}
+@media (max-width:560px){.hls{grid-template-columns:repeat(4,minmax(0,1fr))}.legend li{font-size:15px}}
+@media (prefers-reduced-motion:reduce){
+ .hk .k-stem,.hk .k-arm,.hk .k-leg,.hk .k-door path{fill:currentColor;stroke-width:0}
+ .hk .k-door{transform:none}.hk .k-cord,.hk .k-shade,.hk .k-glow{opacity:1}
+ .pk path{stroke-dashoffset:0}
+}
+</style>
+<script>
+(()=>{
+const J={"скопійовано ": {"en": "copied ", "it": "copiato "}, "копіювати": {"en": "copy", "it": "copia"}, "Основна версія: знак над назвою. Вивіска на фасаді, аватар, обкладинки презентацій дизайн-проєктів.": {"en": "Primary version: the mark above the name. Facade sign, avatar, design presentation covers.", "it": "Versione principale: il marchio sopra il nome. Insegna, avatar, copertine delle presentazioni."}, "вивіска · аватар · презентація": {"en": "sign · avatar · presentation", "it": "insegna · avatar · presentazione"}, "З дескриптором «Створюємо простір для життя». Для знайомства з брендом: банери, комерційні пропозиції, мерч.": {"en": "With the descriptor “We create space for living”. For introducing the brand: banners, proposals, merch.", "it": "Con il descrittore «Creiamo spazi per vivere». Per presentare il brand: banner, proposte, merch."}, "банер · КП · мерч": {"en": "banner · proposal · merch", "it": "banner · proposta · merch"}, "Знак без тексту. Аватар, водяний знак на фото об’єктів, авто, робочий одяг.": {"en": "The mark alone. Avatar, watermark on project photos, the car, workwear.", "it": "Solo il marchio. Avatar, filigrana sulle foto, auto, abiti da lavoro."}, "аватар · водяний знак · одяг": {"en": "avatar · watermark · workwear", "it": "avatar · filigrana · abiti"}, "Шрифтова версія з дескриптором. Документи, кошториси, штамп креслення, підпис в email.": {"en": "Wordmark with descriptor. Documents, estimates, drawing title block, email signature.", "it": "Logotipo con descrittore. Documenti, preventivi, cartiglio, firma email."}, "документи · креслення · email": {"en": "documents · drawings · email", "it": "documenti · disegni · email"}, "<b>літера K</b>": {"en": "<b>letter K</b>", "it": "<b>lettera K</b>"}, "K + <b>креслення</b>": {"en": "K + <b>drawing</b>", "it": "K + <b>disegno</b>"}, "K + креслення + <b>двері</b>": {"en": "K + drawing + <b>door</b>", "it": "K + disegno + <b>porta</b>"}, "двері + <b>світло</b> = дім": {"en": "door + <b>light</b> = home", "it": "porta + <b>luce</b> = casa"}, "= <b>KR GROUP</b>": {"en": "= <b>KR GROUP</b>", "it": "= <b>KR GROUP</b>"}};
+let l='uk';
+try{const q=new URLSearchParams(location.search).get('lang'); const s=localStorage.getItem('kamiLang'); l=(q||s||'uk').toLowerCase(); if(l==='ua')l='uk';}catch(e){}
+if(!['uk','en','it'].includes(l)) l='uk';
+window.__lang=l;
+const t=k=>{const e=J[k]; return (window.__lang!=='uk'&&e&&e[window.__lang])||k};
+window.__t=t; window.__J=J;
+class LS extends String{constructor(k){super(k);this.k=k} toString(){return t(this.k)} valueOf(){return t(this.k)} [Symbol.toPrimitive](){return t(this.k)}}
+window.__L=k=>new LS(k);
+document.documentElement.lang=l;
+})();
+</script>
+<style>
+/* language switcher: circle that expands left into a pill */
+.lng{position:relative;flex:none;width:var(--d);height:var(--d);--d:40px}
+.lng-pill{position:absolute;top:0;right:0;height:var(--d);width:var(--d);display:flex;align-items:center;justify-content:flex-end;overflow:hidden;border-radius:999px;
+ background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.45);
+ backdrop-filter:blur(14px) saturate(1.3);-webkit-backdrop-filter:blur(14px) saturate(1.3);
+ transition:width .55s cubic-bezier(.22,.8,.2,1),background .3s,border-color .3s}
+.lng.open .lng-pill{width:calc(var(--d)*3 + 12px);background:rgba(14,14,16,.72);border-color:rgba(255,255,255,.6)}
+.lng button{flex:none;height:100%;min-width:calc(var(--d) - 2px);padding:0;border:0;background:transparent;cursor:pointer;
+ font:500 12px/1 'Manrope',system-ui,sans-serif;letter-spacing:.06em;color:#fff;transition:color .25s,opacity .35s}
+.lng-menu{display:flex;align-items:center;height:100%;flex:none}
+.lng-menu button{position:relative;min-width:calc(var(--d) + 4px);color:rgba(255,255,255,.6);opacity:0;transition:opacity .25s,color .25s}
+.lng-menu button[hidden]{display:none}
+.lng-menu button::after{content:"";position:absolute;right:0;top:32%;bottom:32%;width:1px;background:rgba(255,255,255,.28)}
+.lng.open .lng-menu button{opacity:1;transition:opacity .35s .15s,color .25s}
+.lng-menu button:hover,.lng-menu button:focus-visible{color:#fff}
+.lng-cur{position:relative}
+.lng.open .lng-cur{font-weight:700}
+.lng-pill:hover{border-color:#fff}
+.lng button:focus-visible{outline:none;text-decoration:underline;text-underline-offset:4px}
+@media (max-width:420px){header .btns .pill:not(.f){display:none}}
+@media (min-width:1700px){.lng{--d:48px}.lng button{font-size:14px}}
+@media (prefers-reduced-motion:reduce){.lng-pill{transition:none}}
+</style></head>
+<body class="lock">
+<svg aria-hidden="true" width="0" height="0" style="position:absolute"><defs>
+<radialGradient id="kglow"><stop offset="0" stop-color="#FFE3A8" stop-opacity=".55"/><stop offset=".6" stop-color="#FFE3A8" stop-opacity=".12"/><stop offset="1" stop-color="#FFE3A8" stop-opacity="0"/></radialGradient>
+<symbol id="sym-k" viewBox="0 0 780 928"><path d="M0 0H252V283L92 376V928H0Z"/><path d="M252 283L550 0H780L370 416Z"/><path d="M370 418L780 928H370Z"/><path d="M115 388L200 436V896L115 928Z"/><path d="M272 358h7v204h-7Z"/><path d="M225 620A53 53 0 0 1 331 620Z"/></symbol>
+<symbol id="sym-wm" viewBox="0 0 780 104.27"><path transform="scale(0.144820) translate(-94 710)" d="M210 -165 203 -319 570 -700H716L411 -376L339 -297ZM94 0V-700H224V0ZM582 0 314 -319 400 -414 734 0ZM813 0V-700H1100Q1240 -700 1319.5 -634.0Q1399 -568 1399 -451Q1399 -374 1363.0 -318.5Q1327 -263 1260.5 -233.5Q1194 -204 1101 -204H885L943 -263V0ZM1271 0 1094 -254H1233L1411 0ZM943 -249 885 -311H1095Q1181 -311 1224.5 -348.0Q1268 -385 1268 -451Q1268 -518 1224.5 -554.0Q1181 -590 1095 -590H885L943 -654ZM2127 10Q2045 10 1976.5 -16.5Q1908 -43 1857.0 -91.5Q1806 -140 1778.0 -206.0Q1750 -272 1750 -350Q1750 -428 1778.0 -494.0Q1806 -560 1857.5 -608.5Q1909 -657 1978.0 -683.5Q2047 -710 2129 -710Q2218 -710 2289.5 -681.0Q2361 -652 2410 -596L2328 -516Q2287 -557 2239.5 -576.5Q2192 -596 2135 -596Q2080 -596 2033.0 -578.0Q1986 -560 1952.0 -527.0Q1918 -494 1899.5 -449.0Q1881 -404 1881 -350Q1881 -297 1899.5 -252.0Q1918 -207 1952.0 -173.5Q1986 -140 2032.0 -122.0Q2078 -104 2134 -104Q2186 -104 2234.5 -120.5Q2283 -137 2327 -176L2401 -79Q2346 -35 2273.5 -12.5Q2201 10 2127 10ZM2401 -79 2278 -96V-358H2401ZM2562 0V-700H2849Q2989 -700 3068.5 -634.0Q3148 -568 3148 -451Q3148 -374 3112.0 -318.5Q3076 -263 3009.5 -233.5Q2943 -204 2850 -204H2634L2692 -263V0ZM3020 0 2843 -254H2982L3160 0ZM2692 -249 2634 -311H2844Q2930 -311 2973.5 -348.0Q3017 -385 3017 -451Q3017 -518 2973.5 -554.0Q2930 -590 2844 -590H2634L2692 -654ZM3611 10Q3529 10 3460.0 -17.0Q3391 -44 3340.0 -92.5Q3289 -141 3261.0 -206.5Q3233 -272 3233 -350Q3233 -428 3261.0 -493.5Q3289 -559 3340.0 -607.5Q3391 -656 3460.0 -683.0Q3529 -710 3610 -710Q3692 -710 3760.5 -683.0Q3829 -656 3880.0 -607.5Q3931 -559 3959.0 -493.5Q3987 -428 3987 -350Q3987 -272 3959.0 -206.0Q3931 -140 3880.0 -92.0Q3829 -44 3760.5 -17.0Q3692 10 3611 10ZM3610 -104Q3663 -104 3708.0 -122.0Q3753 -140 3786.0 -173.5Q3819 -207 3837.5 -251.5Q3856 -296 3856 -350Q3856 -404 3837.5 -448.5Q3819 -493 3786.0 -526.5Q3753 -560 3708.0 -578.0Q3663 -596 3610 -596Q3557 -596 3512.5 -578.0Q3468 -560 3434.5 -526.5Q3401 -493 3382.5 -448.5Q3364 -404 3364 -350Q3364 -297 3382.5 -252.0Q3401 -207 3434.0 -173.5Q3467 -140 3512.0 -122.0Q3557 -104 3610 -104ZM4416 10Q4272 10 4190.5 -71.0Q4109 -152 4109 -305V-700H4239V-310Q4239 -202 4285.5 -153.0Q4332 -104 4417 -104Q4502 -104 4548.0 -153.0Q4594 -202 4594 -310V-700H4722V-305Q4722 -152 4640.5 -71.0Q4559 10 4416 10ZM4894 0V-700H5182Q5275 -700 5341.5 -670.0Q5408 -640 5444.0 -584.0Q5480 -528 5480 -451Q5480 -374 5444.0 -318.0Q5408 -262 5341.5 -232.0Q5275 -202 5182 -202H4966L5024 -263V0ZM5024 -249 4966 -312H5176Q5262 -312 5305.5 -348.5Q5349 -385 5349 -451Q5349 -518 5305.5 -554.0Q5262 -590 5176 -590H4966L5024 -654Z"/></symbol>
+<symbol id="sym-ds" viewBox="0 0 600 22.06"><path transform="scale(0.0256158) translate(-52 708)" d="M422 8Q342 8 274.5 -18.5Q207 -45 157.5 -93.5Q108 -142 80.0 -207.0Q52 -272 52 -350Q52 -428 80.0 -493.0Q108 -558 158.0 -606.5Q208 -655 275.5 -681.5Q343 -708 423 -708Q504 -708 572.5 -680.5Q641 -653 689 -599L624 -536Q584 -578 534.0 -598.5Q484 -619 427 -619Q368 -619 317.5 -599.0Q267 -579 230.0 -543.0Q193 -507 172.5 -457.5Q152 -408 152 -350Q152 -292 172.5 -242.5Q193 -193 230.0 -157.0Q267 -121 317.5 -101.0Q368 -81 427 -81Q484 -81 534.0 -101.5Q584 -122 624 -165L689 -102Q641 -48 572.5 -20.0Q504 8 422 8ZM1150 0V-639L1175 -613H911V-700H1488V-613H1224L1248 -639V0ZM1790 0V-700H2091Q2205 -700 2270.0 -654.0Q2335 -608 2335 -520Q2335 -434 2273.0 -388.5Q2211 -343 2110 -343L2128 -373Q2245 -373 2307.5 -326.5Q2370 -280 2370 -191Q2370 -101 2304.5 -50.5Q2239 0 2110 0ZM1889 -79H2108Q2188 -79 2228.5 -108.5Q2269 -138 2269 -199Q2269 -260 2228.5 -288.0Q2188 -316 2108 -316H1889ZM1889 -392H2084Q2157 -392 2195.5 -421.0Q2234 -450 2234 -506Q2234 -563 2195.5 -592.0Q2157 -621 2084 -621H1889ZM3032 8Q2952 8 2883.5 -19.0Q2815 -46 2765.0 -94.5Q2715 -143 2687.0 -208.0Q2659 -273 2659 -350Q2659 -427 2687.0 -492.0Q2715 -557 2765.0 -605.5Q2815 -654 2883.0 -681.0Q2951 -708 3032 -708Q3112 -708 3179.5 -681.5Q3247 -655 3297.5 -606.5Q3348 -558 3375.5 -493.0Q3403 -428 3403 -350Q3403 -272 3375.5 -207.0Q3348 -142 3297.5 -93.5Q3247 -45 3179.5 -18.5Q3112 8 3032 8ZM3032 -81Q3090 -81 3139.5 -101.0Q3189 -121 3225.5 -157.5Q3262 -194 3282.5 -243.0Q3303 -292 3303 -350Q3303 -408 3282.5 -457.0Q3262 -506 3225.5 -542.5Q3189 -579 3139.5 -599.0Q3090 -619 3032 -619Q2973 -619 2923.5 -599.0Q2874 -579 2837.0 -542.5Q2800 -506 2779.5 -457.0Q2759 -408 2759 -350Q2759 -292 2779.5 -243.0Q2800 -194 2837.0 -157.5Q2874 -121 2923.5 -101.0Q2973 -81 3032 -81ZM3745 0V-700H4018Q4110 -700 4175.0 -671.0Q4240 -642 4275.0 -587.0Q4310 -532 4310 -456Q4310 -380 4275.0 -325.5Q4240 -271 4175.0 -241.5Q4110 -212 4018 -212H3800L3845 -259V0ZM3845 -249 3800 -299H4015Q4111 -299 4160.5 -340.0Q4210 -381 4210 -456Q4210 -531 4160.5 -572.0Q4111 -613 4015 -613H3800L3845 -663ZM5219 8Q5143 8 5078.0 -18.5Q5013 -45 4965.0 -93.5Q4917 -142 4890.5 -207.0Q4864 -272 4864 -350Q4864 -428 4890.5 -493.0Q4917 -558 4965.0 -606.5Q5013 -655 5078.0 -681.5Q5143 -708 5219 -708Q5295 -708 5360.5 -681.5Q5426 -655 5474.0 -606.5Q5522 -558 5548.5 -493.0Q5575 -428 5575 -350Q5575 -272 5548.5 -207.0Q5522 -142 5474.0 -93.5Q5426 -45 5360.5 -18.5Q5295 8 5219 8ZM4639 0V-700H4738V-400H4919V-310H4738V0ZM5219 -82Q5274 -82 5320.5 -101.5Q5367 -121 5401.5 -157.0Q5436 -193 5455.5 -242.0Q5475 -291 5475 -350Q5475 -409 5455.5 -458.0Q5436 -507 5401.5 -543.0Q5367 -579 5320.5 -598.5Q5274 -618 5220 -618Q5166 -618 5119.5 -598.5Q5073 -579 5038.5 -543.0Q5004 -507 4984.5 -458.0Q4965 -409 4965 -350Q4965 -291 4984.5 -242.0Q5004 -193 5038.5 -157.0Q5073 -121 5119.5 -101.5Q5166 -82 5219 -82ZM6215 8Q6139 8 6074.5 -18.5Q6010 -45 5962.5 -93.5Q5915 -142 5888.5 -207.0Q5862 -272 5862 -350Q5862 -428 5888.5 -493.0Q5915 -558 5962.5 -606.5Q6010 -655 6074.5 -681.5Q6139 -708 6215 -708Q6299 -708 6369.5 -680.0Q6440 -652 6487 -598L6425 -535Q6383 -578 6331.5 -598.0Q6280 -618 6220 -618Q6165 -618 6117.5 -598.0Q6070 -578 6035.5 -542.5Q6001 -507 5982.0 -457.5Q5963 -408 5963 -350Q5963 -292 5982.0 -242.5Q6001 -193 6035.5 -157.5Q6070 -122 6117.5 -102.0Q6165 -82 6220 -82Q6280 -82 6331.5 -102.0Q6383 -122 6425 -165L6487 -102Q6440 -48 6369.5 -20.0Q6299 8 6215 8ZM5929 -303V-385H6304V-303ZM6806 0V-700H6888L7202 -171H7158L7468 -700H7550L7551 0H7455L7454 -549H7477L7201 -85H7155L6877 -549H6902V0ZM8264 8Q8184 8 8115.5 -19.0Q8047 -46 7997.0 -94.5Q7947 -143 7919.0 -208.0Q7891 -273 7891 -350Q7891 -427 7919.0 -492.0Q7947 -557 7997.0 -605.5Q8047 -654 8115.0 -681.0Q8183 -708 8264 -708Q8344 -708 8411.5 -681.5Q8479 -655 8529.5 -606.5Q8580 -558 8607.5 -493.0Q8635 -428 8635 -350Q8635 -272 8607.5 -207.0Q8580 -142 8529.5 -93.5Q8479 -45 8411.5 -18.5Q8344 8 8264 8ZM8264 -81Q8322 -81 8371.5 -101.0Q8421 -121 8457.5 -157.5Q8494 -194 8514.5 -243.0Q8535 -292 8535 -350Q8535 -408 8514.5 -457.0Q8494 -506 8457.5 -542.5Q8421 -579 8371.5 -599.0Q8322 -619 8264 -619Q8205 -619 8155.5 -599.0Q8106 -579 8069.0 -542.5Q8032 -506 8011.5 -457.0Q7991 -408 7991 -350Q7991 -292 8011.5 -243.0Q8032 -194 8069.0 -157.5Q8106 -121 8155.5 -101.0Q8205 -81 8264 -81ZM9426 0V-700H10029V0H9931V-639L9955 -613H9500L9525 -639V0ZM10427 0V-700H10700Q10792 -700 10857.0 -671.0Q10922 -642 10957.0 -587.0Q10992 -532 10992 -456Q10992 -380 10957.0 -325.5Q10922 -271 10857.0 -241.5Q10792 -212 10700 -212H10482L10527 -259V0ZM10527 -249 10482 -299H10697Q10793 -299 10842.5 -340.0Q10892 -381 10892 -456Q10892 -531 10842.5 -572.0Q10793 -613 10697 -613H10482L10527 -663ZM11636 8Q11556 8 11487.5 -19.0Q11419 -46 11369.0 -94.5Q11319 -143 11291.0 -208.0Q11263 -273 11263 -350Q11263 -427 11291.0 -492.0Q11319 -557 11369.0 -605.5Q11419 -654 11487.0 -681.0Q11555 -708 11636 -708Q11716 -708 11783.5 -681.5Q11851 -655 11901.5 -606.5Q11952 -558 11979.5 -493.0Q12007 -428 12007 -350Q12007 -272 11979.5 -207.0Q11952 -142 11901.5 -93.5Q11851 -45 11783.5 -18.5Q11716 8 11636 8ZM11636 -81Q11694 -81 11743.5 -101.0Q11793 -121 11829.5 -157.5Q11866 -194 11886.5 -243.0Q11907 -292 11907 -350Q11907 -408 11886.5 -457.0Q11866 -506 11829.5 -542.5Q11793 -579 11743.5 -599.0Q11694 -619 11636 -619Q11577 -619 11527.5 -599.0Q11478 -579 11441.0 -542.5Q11404 -506 11383.5 -457.0Q11363 -408 11363 -350Q11363 -292 11383.5 -243.0Q11404 -194 11441.0 -157.5Q11478 -121 11527.5 -101.0Q11577 -81 11636 -81ZM12662 8Q12582 8 12514.5 -18.5Q12447 -45 12397.5 -93.5Q12348 -142 12320.0 -207.0Q12292 -272 12292 -350Q12292 -428 12320.0 -493.0Q12348 -558 12398.0 -606.5Q12448 -655 12515.5 -681.5Q12583 -708 12663 -708Q12744 -708 12812.5 -680.5Q12881 -653 12929 -599L12864 -536Q12824 -578 12774.0 -598.5Q12724 -619 12667 -619Q12608 -619 12557.5 -599.0Q12507 -579 12470.0 -543.0Q12433 -507 12412.5 -457.5Q12392 -408 12392 -350Q12392 -292 12412.5 -242.5Q12433 -193 12470.0 -157.0Q12507 -121 12557.5 -101.0Q12608 -81 12667 -81Q12724 -81 12774.0 -101.5Q12824 -122 12864 -165L12929 -102Q12881 -48 12812.5 -20.0Q12744 8 12662 8ZM13390 0V-639L13415 -613H13151V-700H13728V-613H13464L13488 -639V0ZM14030 0V-700H14129V0ZM14527 0V-700H14800Q14892 -700 14957.0 -671.0Q15022 -642 15057.0 -587.0Q15092 -532 15092 -456Q15092 -380 15057.0 -325.5Q15022 -271 14957.0 -241.5Q14892 -212 14800 -212H14582L14627 -259V0ZM14627 -249 14582 -299H14797Q14893 -299 14942.5 -340.0Q14992 -381 14992 -456Q14992 -531 14942.5 -572.0Q14893 -613 14797 -613H14582L14627 -663ZM15907 -69 15799 -87Q15838 -84 15863.5 -113.5Q15889 -143 15903.5 -196.5Q15918 -250 15925.0 -321.5Q15932 -393 15935 -475L15942 -700H16434V-47H16335V-613H16028L16023 -466Q16020 -392 16013.5 -324.0Q16007 -256 15995.0 -201.5Q15983 -147 15961.5 -112.0Q15940 -77 15907 -69ZM15774 153 15775 -87H16537V153H16444V0H15868L15867 153ZM16821 8Q16806 8 16791.0 6.0Q16776 4 16758 0L16765 -89Q16781 -85 16797 -85Q16841 -85 16867.0 -120.0Q16893 -155 16905.5 -226.0Q16918 -297 16922 -405L16933 -700H17426V0H17328V-639L17352 -613H16997L17019 -640L17011 -408Q17008 -304 16997.0 -226.0Q16986 -148 16964.0 -96.0Q16942 -44 16907.5 -18.0Q16873 8 16821 8ZM18239 0V-228L18265 -204H18046Q17961 -204 17899.5 -233.0Q17838 -262 17805.5 -316.5Q17773 -371 17773 -448Q17773 -528 17808.0 -584.5Q17843 -641 17907.0 -670.5Q17971 -700 18056 -700H18337V0ZM17773 0 17946 -248H18048L17879 0ZM18239 -260V-642L18265 -613H18060Q17970 -613 17922.0 -571.5Q17874 -530 17874 -449Q17874 -372 17919.5 -330.0Q17965 -288 18054 -288H18265ZM19968 0 19749 -345 19833 -395 20085 0ZM19094 0 19345 -395 19430 -345 19211 0ZM19341 -339 19111 -700H19218L19432 -353ZM19365 -308V-396H19571V-308ZM19541 0V-700H19639V0ZM19609 -308V-396H19814V-308ZM19839 -339 19746 -353 19961 -700H20068ZM20393 0V-700H20492V-160L20906 -700H20998V0H20900V-539L20485 0ZM21539 0V-639L21564 -613H21300V-700H21877V-613H21613L21637 -639V0ZM22322 0V-639L22347 -613H22083V-700H22660V-613H22396L22420 -639V0ZM23377 0V-228L23403 -204H23184Q23099 -204 23037.5 -233.0Q22976 -262 22943.5 -316.5Q22911 -371 22911 -448Q22911 -528 22946.0 -584.5Q22981 -641 23045.0 -670.5Q23109 -700 23194 -700H23475V0ZM22911 0 23084 -248H23186L23017 0ZM23377 -260V-642L23403 -613H23198Q23108 -613 23060.0 -571.5Q23012 -530 23012 -449Q23012 -372 23057.5 -330.0Q23103 -288 23192 -288H23403Z"/></symbol>
+</defs></svg>
+<div aria-hidden="true" id="pre">
+<div class="pm"><svg aria-hidden="true" class="kk pk" id="pre-k" viewBox="-20 -20 820 968">
+<ellipse class="k-glow" cx="278" cy="700" rx="150" ry="210" fill="url(#kglow)"/><path class="k-stem" pathLength="1" d="M0 0H252V283L92 376V928H0Z"/><path class="k-arm" pathLength="1" d="M252 283L550 0H780L370 416Z"/><path class="k-leg" pathLength="1" d="M370 418L780 928H370Z"/>
+<g class="k-door"><path pathLength="1" d="M115 388L200 436V896L115 928Z"/></g>
+<g class="k-lamp"><path class="k-cord" d="M272 358h7v204h-7Z"/><path class="k-shade" d="M225 620A53 53 0 0 1 331 620Z"/></g>
+</svg></div>
+<div class="num"><span id="pn">0</span>%</div>
+<div class="cap">KR Group<br/>айдентика</div>
+</div>
+<div class="bar" id="bar"></div>
+<header id="hdr"><div class="w"><a aria-label="KAMI — на головну" class="logo" data-tl="1" href="/"><svg aria-label="KAMI" fill="currentColor" height="22" role="img" viewbox="0 0 115 34" width="74"><path d="M20.1087 0L6.89764 14.3772H5.34273V0H0V34H5.34273V19.8663H6.89764L20.1087 34H27.1035L11.5121 17.0492L27.1035 0H20.1087Z"></path><path d="M64.6778 14.4287L57.7378 16.8479L50.8059 0H43.8122L29.9209 34H36.0399L47.4068 5.53709L52.5952 18.6418L46.3332 20.8267L47.9968 25.5955L54.4554 23.3431L58.6754 34H64.7955L59.6632 21.5264L66.3413 19.1975L64.6778 14.4287Z"></path><path d="M86.5063 21.6144L74.9462 0H68.6328V34H73.9755V8.64577L84.7102 28.7064H88.3528L99.0382 8.64577V34H104.381V0H98.0664L86.5063 21.6144Z"></path><path d="M114.823 0H109.48V34H114.823V0Z"></path></svg></a>
+<nav aria-label="Розділи кейсу" class="nav" data-tl="2"><a data-t="1" href="#about">проєкт</a><a data-t="2" href="#build">знак</a><a data-t="3" href="#colors">кольори</a><a data-t="4" href="#insta">instagram</a></nav>
+<div class="btns"><div class="lng" id="lng"><div class="lng-pill"><div aria-label="Мова / Language" class="lng-menu" id="lngMenu" role="menu"><button data-l="uk" lang="uk" role="menuitem" type="button">UA</button><button data-l="en" lang="en" role="menuitem" type="button">EN</button><button data-l="it" lang="it" role="menuitem" type="button">IT</button></div><button aria-controls="lngMenu" aria-expanded="false" aria-haspopup="true" class="lng-cur" id="lngCur" type="button">UA</button></div></div><a class="pill" data-t="6" href="/#works">← роботи</a><a class="pill f" data-t="7" href="https://t.me/designkami">зв’язатися</a></div>
+</div></header>
+<main>
+<section class="hero" id="top">
+<div class="hero-glow"></div>
+<div class="hm"><svg aria-hidden="true" class="kk hk" id="h-k" viewBox="-20 -20 820 968">
+<ellipse class="k-glow" cx="278" cy="700" rx="150" ry="210" fill="url(#kglow)"/><path class="k-stem" pathLength="1" d="M0 0H252V283L92 376V928H0Z"/><path class="k-arm" pathLength="1" d="M252 283L550 0H780L370 416Z"/><path class="k-leg" pathLength="1" d="M370 418L780 928H370Z"/>
+<g class="k-door"><path pathLength="1" d="M115 388L200 436V896L115 928Z"/></g>
+<g class="k-lamp"><path class="k-cord" d="M272 358h7v204h-7Z"/><path class="k-shade" d="M225 620A53 53 0 0 1 331 620Z"/></g>
+</svg></div>
+<div class="w" style="position:relative">
+<div class="tags" data-r=""><span class="tag" data-t="8">логотип</span><span class="tag" data-t="9">дескриптор</span><span class="tag" data-t="10">айдентика Instagram</span><span class="tag" data-t="11">Reels</span><span class="tag" data-t="12">сторіс і хайлайти</span></div>
+<h1 data-r="fade"><span data-words="">KR</span><span data-words="" style="color:var(--or)">Group</span></h1>
+<div class="meta" data-r="">
+<div><small data-t="13">Клієнт</small>KR Group</div>
+<div data-t="14"><small>Сфера</small>Ремонт під ключ, дизайн інтер’єру, меблі</div>
+<div data-t="15"><small>Що зроблено</small>Логотип, дескриптор, айдентика Instagram</div>
+<div><small data-t="16">Дизайн</small>nastyakami</div>
+</div>
+</div>
+<div class="scroll-hint" data-t="17">гортайте</div>
+</section>
+
+<section class="pad" id="about"><div class="w">
+<div class="num-t" data-t="18">01 · Про проєкт</div>
+<p class="lead" data-r="" data-t="19">KR Group веде ремонт під ключ у Львові та на 20 км довкола: від дизайн-проєкту й підбору матеріалів до будівництва, авторського нагляду та меблів. Клієнт отримує <em>одного відповідального партнера</em> замість десятка підрядників.</p>
+<div class="facts">
+<div class="fact" data-r=""><b data-count="3">0</b><span data-t="20">напрями: ремонт, дизайн-проєкт, меблі</span></div>
+<div class="fact" data-r=""><b data-count="20">0</b><span data-t="21">км навколо Львова, де працює команда</span></div>
+<div class="fact" data-r=""><b data-count="110">0</b><span data-t="22">макетів для Instagram: пости, каруселі, Reels, сторіс</span></div>
+<div class="fact" data-r=""><b data-count="10">0</b><span data-t="23">обкладинок хайлайтів з об’єктами</span></div>
+</div>
+</div></section>
+
+<section class="pad" style="padding-top:0"><div class="w">
+<div class="sh">
+<div><div class="num-t" data-t="24">02 · Бриф</div><h2 data-r=""><span data-t="25" data-words="">Не глянець</span> <span data-t="26" data-words="">і не креслярське</span> <span data-t="27" data-words="">бюро</span></h2></div>
+<p data-r="" data-t="28">Бренд уже працював, але не мав обличчя. У брифі команда обрала характер: сучасний, преміальний, елегантний, стриманий, експертний. І так само чітко назвала, чого не хоче.</p>
+</div>
+<div class="cards">
+<div class="card" data-r=""><svg class="ci" fill="none" stroke="currentColor" stroke-width="1.4" viewBox="0 0 56 56"><path d="M28 6l4.5 13.5L46 24l-13.5 4.5L28 42l-4.5-13.5L10 24l13.5-4.5z"/><path d="M8 50L48 10"/></svg><h3 data-t="29">Не гламурна студія</h3><p data-t="30">Інші показують, як красиво може бути. KR Group показує, як краса стає реальним результатом.</p></div>
+<div class="card" data-r=""><svg class="ci" fill="none" stroke="currentColor" stroke-width="1.4" viewBox="0 0 56 56"><rect x="8" y="8" width="40" height="40"/><path d="M8 20h40M8 32h40M20 8v40M32 8v40"/><path d="M6 50L50 6"/></svg><h3 data-t="31">Не холодне бюро</h3><p data-t="32">Експертність без сухості: клієнт має відчувати турботу, прозорий бюджет і дотримання термінів.</p></div>
+<div class="card" data-r=""><svg class="ci" fill="none" stroke="currentColor" stroke-width="1.4" viewBox="0 0 56 56"><path d="M8 28L28 10l20 18M14 23v23h28V23"/><path d="M6 50L50 6"/></svg><h3 data-t="33">Без кліше</h3><p data-t="34">Жодних силуетів будинків, дахів і молотків. Жодного неону, надміру золота й блискучих градієнтів.</p></div>
+</div>
+<div class="answer" data-r=""><span class="lab" data-t="35">Рішення →</span><p class="lead" data-t="36" style="margin:0">Стильована літера K, побудована на чітких лініях креслення, усередині якої <em>відчиняються двері й горить світло</em>: ремонт, що вже став домом.</p></div>
+</div></section>
+
+<section aria-label="Як збирається знак" data-tl="3" id="build">
+<div class="stick">
+<div class="bg-g"></div>
+<div class="stage">
+<div class="sm"><svg aria-hidden="true" class="kk sk" id="s-k" viewBox="-20 -20 820 968">
+<ellipse class="k-glow" cx="278" cy="700" rx="150" ry="210" fill="url(#kglow)"/><path class="k-stem" pathLength="1" d="M0 0H252V283L92 376V928H0Z"/><path class="k-arm" pathLength="1" d="M252 283L550 0H780L370 416Z"/><path class="k-leg" pathLength="1" d="M370 418L780 928H370Z"/>
+<g class="k-door"><path pathLength="1" d="M115 388L200 436V896L115 928Z"/></g>
+<g class="k-lamp"><path class="k-cord" d="M272 358h7v204h-7Z"/><path class="k-shade" d="M225 620A53 53 0 0 1 331 620Z"/></g>
+</svg><svg class="s-wm" viewBox="0 0 780 104.27" aria-hidden="true"><use href="#sym-wm"/></svg></div>
+<div class="eq" id="eq"><b data-t="37">літера K</b></div>
+</div>
+<div class="steps">
+<div class="head"><div class="num-t" data-t="38" style="color:rgba(243,238,231,.6)">03 · Знак</div><h2 data-t="39">Як будується знак</h2></div>
+<ol id="steps">
+<li class="on"><span class="n">01</span><span class="t" data-t="40">Літера K</span><span class="d" data-t="41">Основа — стильована K, як просили в брифі: чиста геометрія, жодного декору.</span></li>
+<li><span class="n">02</span><span class="t" data-t="42">Креслення</span><span class="d" data-t="43">Діагоналі зустрічаються, як площини на архітектурному кресленні: точні кути, порядок, планування.</span></li>
+<li><span class="n">03</span><span class="t" data-t="44">Двері</span><span class="d" data-t="45">У тілі літери відчиняються двері: запрошення в простір, який команда створює для клієнта.</span></li>
+<li><span class="n">04</span><span class="t" data-t="46">Світло</span><span class="d" data-t="47">Підвісна лампа показує, що всередині вже живуть. Ремонт перетворюється на дім.</span></li>
+<li><span class="n">05</span><span class="t" data-t="48">KR GROUP</span><span class="d" data-t="49">Стримана геометрична назва, що читається на фасаді офісу, в Instagram і в штампі креслення.</span></li>
+</ol>
+</div>
+<div class="prog"><i id="prog"></i></div>
+</div>
+</section>
+
+<section class="pad" id="system"><div class="w">
+<div class="sh">
+<div><div class="num-t" data-t="52">04 · Система логотипа</div><h2 data-r=""><span data-t="53" data-words="">Від фасаду</span> <span data-t="54" data-words="">до креслення</span></h2></div>
+<p data-r="" data-t="55">Логотип мав однаково впевнено працювати на вивісці, в Instagram, у презентаціях дизайн-проєктів, кресленнях, документах, на авто й робочому одязі. Оберіть версію та поєднання кольорів.</p>
+</div>
+<div class="lp" data-r="">
+<div class="lp-stage" id="lpStage"><div class="lp-logo" id="lpLogo"></div><span class="lp-note" id="lpNote"></span></div>
+<div class="lp-ctrl">
+<div class="lab" data-t="56">Версія</div>
+<div aria-label="Версія логотипа" class="chips" data-tl="4" id="lpVer" role="group">
+<button aria-pressed="true" data-t="57" data-v="v" type="button">Основний</button>
+<button aria-pressed="false" data-t="58" data-v="d" type="button">З дескриптором</button>
+<button aria-pressed="false" data-t="59" data-v="m" type="button">Знак</button>
+<button aria-pressed="false" data-t="60" data-v="t" type="button">Шрифтовий</button>
+</div>
+<div class="lab" data-t="62">Поєднання кольорів</div>
+<div aria-label="Поєднання кольорів" class="combos" data-tl="5" id="lpCol" role="group">
+<button aria-label="Графіт на кремовому" data-tl="6" aria-pressed="true" data-bg="#F3EEE7" data-fg="#292621" type="button"><i style="background:#F3EEE7"><b style="background:#292621"></b></i></button>
+<button aria-label="Кремовий на графіті" data-tl="7" aria-pressed="false" data-bg="#292621" data-fg="#F3EEE7" type="button"><i style="background:#292621"><b style="background:#F3EEE7"></b></i></button>
+<button aria-label="Синій на кремовому" data-tl="8" aria-pressed="false" data-bg="#F3EEE7" data-fg="#0D1F34" type="button"><i style="background:#F3EEE7"><b style="background:#0D1F34"></b></i></button>
+<button aria-label="Кремовий на синьому" data-tl="9" aria-pressed="false" data-bg="#0D1F34" data-fg="#F3EEE7" type="button"><i style="background:#0D1F34"><b style="background:#F3EEE7"></b></i></button>
+<button aria-label="Графіт на піщаному" data-tl="10" aria-pressed="false" data-bg="#EBE4DA" data-fg="#292621" type="button"><i style="background:#EBE4DA"><b style="background:#292621"></b></i></button>
+<button aria-label="Графіт на таупі" data-tl="11" aria-pressed="false" data-bg="#BCAA95" data-fg="#292621" type="button"><i style="background:#BCAA95"><b style="background:#292621"></b></i></button>
+</div>
+<label class="tgl"><input id="lpZone" type="checkbox"/> <span data-t="63">Показати захисну зону</span></label>
+<p class="lp-desc" id="lpDesc"></p>
+</div>
+</div>
+<div class="sizes" data-r=""><div class="sizes-row" id="sizesRow"></div>
+<p data-t="64">Знак лишається впізнаваним навіть у 16 px: аватар, favicon, водяний знак на фото об’єктів.</p></div>
+</div></section>
+
+<section class="pad" id="colors"><div class="w">
+<div class="sh">
+<div><div class="num-t" data-t="65">05 · Кольори</div><h2 data-r="" style="font-size:clamp(44px,6.4vw,96px)"><span data-t="66" data-words="">Тепла</span> <span data-t="67" data-words="">стриманість</span></h2></div>
+<p data-r="" data-t="68">Палітра натуральних матеріалів: графіт, кремовий, пісок і тауп, як камінь, штукатурка й дерево в інтер’єрі. Глибокий синій додає експертності. Натисніть на колір, щоб скопіювати HEX.</p>
+</div>
+<div class="swatches" data-r="">
+<div aria-label="Графіт, скопіювати HEX" class="sw act" data-tl="12" data-hex="#292621" role="button" style="background:#292621;color:#F3EEE7" tabindex="0"><span class="copy" data-t="69">копіювати</span><div><div class="nm" data-t="70">Графіт</div><div class="role" data-t="71">Основний колір знака й тексту: впевненість і точність.</div></div><div class="codes">HEX #292621<br/>RGB 41 38 33</div></div>
+<div aria-label="Кремовий, скопіювати HEX" class="sw" data-tl="13" data-hex="#F3EEE7" role="button" style="background:#F3EEE7;color:#292621" tabindex="0"><span class="copy" data-t="72">копіювати</span><div><div class="nm" data-t="73">Кремовий</div><div class="role" data-t="74">Світлий фон айдентики: повітря, чистота, спокій.</div></div><div class="codes">HEX #F3EEE7<br/>RGB 243 238 231</div></div>
+<div aria-label="Пісочний, скопіювати HEX" class="sw" data-tl="14" data-hex="#EBE4DA" role="button" style="background:#EBE4DA;color:#292621" tabindex="0"><span class="copy" data-t="75">копіювати</span><div><div class="nm" data-t="76">Пісочний</div><div class="role" data-t="77">Другий світлий тон для карток, плашок і сторіс.</div></div><div class="codes">HEX #EBE4DA<br/>RGB 235 228 218</div></div>
+<div aria-label="Тауп, скопіювати HEX" class="sw" data-tl="15" data-hex="#BCAA95" role="button" style="background:#BCAA95;color:#292621" tabindex="0"><span class="copy" data-t="78">копіювати</span><div><div class="nm" data-t="79">Тауп</div><div class="role" data-t="80">Акцент замість золота: тепло дерева й натурального каменю.</div></div><div class="codes">HEX #BCAA95<br/>RGB 188 170 149</div></div>
+<div aria-label="Глибокий синій, скопіювати HEX" class="sw" data-tl="16" data-hex="#0D1F34" role="button" style="background:#0D1F34;color:#F3EEE7" tabindex="0"><span class="copy" data-t="81">копіювати</span><div><div class="nm" data-t="82">Глибокий синій</div><div class="role" data-t="83">Експертність і довіра: документи, кошториси, креслення.</div></div><div class="codes">HEX #0D1F34<br/>RGB 13 31 52</div></div>
+</div>
+<div aria-hidden="true" class="ratio" data-r=""><i style="flex:4;background:#F3EEE7"></i><i style="flex:3;background:#292621"></i><i style="flex:1.6;background:#EBE4DA"></i><i style="flex:1;background:#BCAA95"></i><i style="flex:.8;background:#0D1F34"></i></div>
+<div class="avoid" data-r=""><span class="lab" data-t="84">З брифу: кольори, яких бренд не бачить</span>
+<div class="av-row"><i style="background:#39FF14"></i><i style="background:#FF1493"></i><i style="background:#8F00FF"></i><i style="background:#E10600"></i><i style="background:linear-gradient(135deg,#8a6a1f,#f6d77a,#9c7a24)"></i></div></div>
+</div></section>
+
+<svg aria-hidden="true" width="0" height="0" style="position:absolute"><defs>
+<symbol id="d-room" viewBox="0 0 400 300"><g fill="none" stroke="currentColor" stroke-width="1.2"><path d="M120 70H280V205H120Z"/><path d="M0 0L120 70M400 0L280 70M0 300L120 205M400 300L280 205"/><path d="M30 60L95 98V170L30 190Z"/><path d="M62 79V180M30 125L95 134"/><path d="M200 0V52M184 62A16 16 0 0 1 216 62Z"/><path d="M150 205V180H250V205M150 180V168H250V180M160 205V214M240 205V214"/><path d="M296 214H360V232M296 214V240"/><path d="M120 120H138V175H120"/></g></symbol>
+<symbol id="d-kitchen" viewBox="0 0 400 300"><g fill="none" stroke="currentColor" stroke-width="1.2"><path d="M110 60H290V210H110Z"/><path d="M0 0L110 60M400 0L290 60M0 300L110 210M400 300L290 210"/><path d="M110 75H290V115H110M170 75V115M230 75V115"/><path d="M110 160H290M110 172H290V210M150 172V210M200 172V210M250 172V210"/><path d="M182 115L190 135H210L218 115"/><path d="M60 255H140M80 255V300M120 255V300M60 245H140"/><path d="M200 0V40M188 48A12 12 0 0 1 212 48Z"/></g></symbol>
+<symbol id="d-bath" viewBox="0 0 400 300"><g fill="none" stroke="currentColor" stroke-width="1.2"><path d="M100 50H300V220H100Z"/><path d="M0 0L100 50M400 0L300 50M0 300L100 220M400 300L300 220"/><path d="M100 90H300M100 130H300M100 170H300M150 50V220M200 50V220M250 50V220" opacity=".45"/><circle cx="200" cy="105" r="42"/><path d="M140 168H260V200H140ZM185 168V158H215V168M200 158V150"/><path d="M320 120V250M320 120A22 22 0 0 1 342 142"/></g></symbol>
+</defs></svg>
+<section class="pad light" id="insta"><div class="w">
+<div class="sh">
+<div><div class="num-t" data-t="85">06 · Instagram</div><h2 data-r=""><span data-t="86" data-words="">Стрічка</span> <span data-t="87" data-words="">як креслення</span></h2></div>
+<p data-r="" data-t="88">Для @krgroup.ua я зібрала систему шаблонів: каруселі послуг і розборів об’єктів, обкладинки Reels, серії сторіс і хайлайти. Знак у кутку, лічильник аркушів, тонкі лінії з зірочками-вузлами й теги напрямів тримають стрічку цілісною, хоч би що знімала команда.</p>
+</div>
+<div class="ig" data-r="">
+<div class="car">
+<div class="car-v" id="carV" tabindex="0" aria-roledescription="carousel" aria-label="Карусель «Послуги»" data-tl="18"><div class="sl on" data-i="0" aria-roledescription="slide" aria-label="1 / 8"><div class="sl-logo"><svg viewBox="0 0 780 928" aria-hidden="true"><use href="#sym-k"/></svg><svg viewBox="0 0 780 104.27" aria-hidden="true" class="w"><use href="#sym-wm"/></svg></div><span class="sl-cnt">01 / 08</span><span class="sl-go">Гортайте →</span><span class="sl-ln h" style="top:48.148cqw;left:10.185cqw;width:81.481cqw"></span><span class="sl-st" style="left:7.130cqw;top:46.944cqw">✦</span><div class="sl-h" style="left:7.778cqw;top:19.444cqw;font-size:15.556cqw">Послуги</div><div class="sl-h acc" style="left:8.519cqw;top:36.296cqw;font-size:9.630cqw">KR Group</div><div class="sl-sub" style="left:8.889cqw;top:51.852cqw;width:64.815cqw">Ремонт • Дизайн-проєкт • Меблі</div><div class="sl-ph " style="left:8.333cqw;top:61.111cqw;width:83.333cqw;height:48.148cqw"><svg preserveAspectRatio="xMidYMid slice" viewBox="0 0 400 300"><use href="#d-room"/></svg></div><i class="pin" style="left:5.556cqw;top:5.556cqw">1</i><i class="pin" style="left:92.593cqw;top:6.111cqw">2</i><i class="pin" style="left:4.815cqw;top:45.370cqw">3</i><i class="pin" style="left:61.852cqw;top:53.519cqw">4</i></div><div class="sl" data-i="1" aria-roledescription="slide" aria-label="2 / 8"><div class="sl-logo"><svg viewBox="0 0 780 928" aria-hidden="true"><use href="#sym-k"/></svg><svg viewBox="0 0 780 104.27" aria-hidden="true" class="w"><use href="#sym-wm"/></svg></div><span class="sl-cnt">02 / 08</span><div class="sl-tags"><span>Ремонт</span><span>Дизайн-проєкт</span><span>Меблі</span></div><span class="sl-go">Гортайте →</span><div class="sl-ph tall" style="left:73.148cqw;top:15.741cqw;width:18.519cqw;height:37.037cqw"><svg preserveAspectRatio="xMidYMid slice" viewBox="0 0 400 300"><use href="#d-kitchen"/></svg></div><div class="sl-h" style="left:8.333cqw;top:15.741cqw;font-size:9.630cqw">Ремонт</div><ol class="sl-list c1" style="left:8.333cqw;top:29.630cqw;width:62.037cqw;--g:6.111cqw"><li><b>01</b><span>Демонтажні та підготовчі роботи</span></li><li><b>02</b><span>Монтаж перегородок і гіпсокартонних конструкцій</span></li><li><b>03</b><span>Електромонтажні та сантехнічні роботи</span></li><li><b>04</b><span>Штукатурення та шпаклювання</span></li><li><b>05</b><span>Укладання плитки й підлогових покриттів</span></li><li><b>06</b><span>Фарбування та поклейка шпалер</span></li><li><b>07</b><span>Монтаж дверей, плінтусів і стельових конструкцій</span></li></ol><div class="sl-price" style="left:8.333cqw;top:83.333cqw;width:83.333cqw"><small>Комплексний ремонт:</small><div><b>від $500/м²</b><span>роботи, чорнові та чистові матеріали</span></div><div><b>від $750/м²</b><span>ремонт із меблями</span></div></div></div><div class="sl" data-i="2" aria-roledescription="slide" aria-label="3 / 8"><div class="sl-logo"><svg viewBox="0 0 780 928" aria-hidden="true"><use href="#sym-k"/></svg><svg viewBox="0 0 780 104.27" aria-hidden="true" class="w"><use href="#sym-wm"/></svg></div><span class="sl-cnt">03 / 08</span><div class="sl-h" style="left:8.333cqw;top:16.667cqw;font-size:9.630cqw">Дизайн-проєкт</div><div class="sl-pk" style="left:8.333cqw;top:29.630cqw;width:83.333cqw"><div><b>$15/м²</b><i>Технічний</i><span>Планувальні рішення, технічні креслення</span></div><div><b>$18/м²</b><i>Комфорт</i><span>Усе з технічного пакета та 3D-схеми меблів</span></div><div><b>$25/м²</b><i>Повний</i><span>Усе з пакета «Комфорт» і концепція інтер’єру</span></div></div><div class="sl-p" style="left:8.333cqw;top:70.370cqw;width:83.333cqw">Орієнтовний термін розробки — 1–2 місяці</div><div class="sl-ph wide fade" style="left:0.000cqw;top:78.704cqw;width:100.000cqw;height:46.296cqw"><svg preserveAspectRatio="xMidYMid slice" viewBox="0 0 400 300"><use href="#d-room"/></svg></div></div><div class="sl" data-i="3" aria-roledescription="slide" aria-label="4 / 8"><div class="sl-logo"><svg viewBox="0 0 780 928" aria-hidden="true"><use href="#sym-k"/></svg><svg viewBox="0 0 780 104.27" aria-hidden="true" class="w"><use href="#sym-wm"/></svg></div><span class="sl-cnt">04 / 08</span><div class="sl-tags"><span>Ремонт</span><span>Дизайн-проєкт</span><span>Меблі</span></div><span class="sl-go">Гортайте →</span><div class="sl-ph sq" style="left:59.259cqw;top:13.889cqw;width:32.407cqw;height:32.407cqw"><svg preserveAspectRatio="xMidYMid slice" viewBox="0 0 400 300"><use href="#d-kitchen"/></svg></div><div class="sl-h" style="left:8.333cqw;top:18.519cqw;font-size:9.630cqw">Меблі</div><ol class="sl-list c2" style="left:8.333cqw;top:51.852cqw;width:83.333cqw;--g:10.185cqw"><li><b>01</b><span>Кухні, шафи та гардеробні</span></li><li><b>02</b><span>Меблі для ванних кімнат</span></li><li><b>03</b><span>Меблі для спалень, віталень і дитячих</span></li><li><b>04</b><span>Офісні меблі</span></li><li><b>05</b><span>Меблі з натурального дерева</span></li><li><b>06</b><span>Дерев’яні сходи та двері</span></li></ol><div class="sl-p" style="left:8.333cqw;top:92.593cqw;width:75.926cqw">Власне виробництво у Львові. Меблі можна замовити окремо від ремонту.</div></div><div class="sl" data-i="4" aria-roledescription="slide" aria-label="5 / 8"><div class="sl-logo"><svg viewBox="0 0 780 928" aria-hidden="true"><use href="#sym-k"/></svg><svg viewBox="0 0 780 104.27" aria-hidden="true" class="w"><use href="#sym-wm"/></svg></div><span class="sl-cnt">05 / 08</span><div class="sl-tags"><span>Ремонт</span><span>Дизайн-проєкт</span><span>Меблі</span></div><span class="sl-go">Гортайте →</span><div class="sl-h" style="left:8.333cqw;top:18.519cqw;font-size:9.630cqw">Комплектація</div><ol class="sl-list c2" style="left:8.333cqw;top:35.185cqw;width:83.333cqw;--g:12.037cqw"><li><b>01</b><span>Підбір оздоблювальних матеріалів і сантехніки</span></li><li><b>02</b><span>Підбір дверей, меблів, фурнітури та декору</span></li><li><b>03</b><span>Формування специфікацій</span></li><li><b>04</b><span>Розрахунок кількості матеріалів</span></li><li><b>05</b><span>Підготовка переліків закупівель</span></li><li><b>06</b><span>Організація замовлень і координація постачання</span></li></ol><div class="sl-ph circ" style="left:64.815cqw;top:81.481cqw;width:26.852cqw;height:26.852cqw"><svg preserveAspectRatio="xMidYMid slice" viewBox="0 0 400 300"><use href="#d-bath"/></svg></div><div class="sl-p" style="left:8.333cqw;top:88.889cqw;width:50.000cqw">Вибір матеріалів і бюджет попередньо погоджуємо з вами.</div></div><div class="sl" data-i="5" aria-roledescription="slide" aria-label="6 / 8"><div class="sl-logo"><svg viewBox="0 0 780 928" aria-hidden="true"><use href="#sym-k"/></svg><svg viewBox="0 0 780 104.27" aria-hidden="true" class="w"><use href="#sym-wm"/></svg></div><span class="sl-cnt">06 / 08</span><div class="sl-tags"><span>Ремонт</span><span>Дизайн-проєкт</span><span>Меблі</span></div><span class="sl-go">Гортайте →</span><div class="sl-ph " style="left:8.333cqw;top:14.815cqw;width:83.333cqw;height:24.074cqw"><svg preserveAspectRatio="xMidYMid slice" viewBox="0 0 400 300"><use href="#d-bath"/></svg></div><div class="sl-h" style="left:8.333cqw;top:42.593cqw;font-size:8.148cqw">Авторський нагляд</div><ol class="sl-list c1" style="left:8.333cqw;top:54.630cqw;width:83.333cqw;--g:7.778cqw"><li><b>01</b><span>Перевірка відповідності робіт дизайн-проєкту</span></li><li><b>02</b><span>Консультації щодо реалізації проєктних рішень</span></li><li><b>03</b><span>Узгодження технічних питань із ремонтною бригадою</span></li><li><b>04</b><span>Перевірка відповідності матеріалів проєкту</span></li><li><b>05</b><span>Погодження змін у процесі ремонту</span></li><li><b>06</b><span>Виїзди на об’єкт за умовами договору</span></li></ol></div><div class="sl" data-i="6" aria-roledescription="slide" aria-label="7 / 8"><div class="sl-logo"><svg viewBox="0 0 780 928" aria-hidden="true"><use href="#sym-k"/></svg><svg viewBox="0 0 780 104.27" aria-hidden="true" class="w"><use href="#sym-wm"/></svg></div><span class="sl-cnt">07 / 08</span><div class="sl-tags"><span>Ремонт</span><span>Дизайн-проєкт</span><span>Меблі</span></div><span class="sl-go">Гортайте →</span><div class="sl-h" style="left:8.333cqw;top:18.519cqw;font-size:9.630cqw">Будівництво</div><ol class="sl-list c2" style="left:8.333cqw;top:35.185cqw;width:83.333cqw;--g:10.741cqw"><li><b>01</b><span>Загальнобудівельні роботи</span></li><li><b>02</b><span>Зведення та демонтаж перегородок</span></li><li><b>03</b><span>Перепланування приміщень</span></li><li><b>04</b><span>Монтаж гіпсокартонних конструкцій</span></li><li><b>05</b><span>Підготовка об’єктів до ремонту</span></li><li><b>06</b><span>Реконструкція окремих частин приміщень</span></li><li><b>07</b><span>Роботи з облаштування фасадів</span></li></ol><div class="sl-ph " style="left:51.389cqw;top:80.556cqw;width:40.278cqw;height:30.556cqw"><svg preserveAspectRatio="xMidYMid slice" viewBox="0 0 400 300"><use href="#d-room"/></svg></div></div><div class="sl" data-i="7" aria-roledescription="slide" aria-label="8 / 8"><div class="sl-logo"><svg viewBox="0 0 780 928" aria-hidden="true"><use href="#sym-k"/></svg><svg viewBox="0 0 780 104.27" aria-hidden="true" class="w"><use href="#sym-wm"/></svg></div><span class="sl-cnt">08 / 08</span><div class="sl-tags"><span>Ремонт</span><span>Дизайн-проєкт</span><span>Меблі</span></div><div class="sl-ph " style="left:8.333cqw;top:14.815cqw;width:83.333cqw;height:38.889cqw"><svg preserveAspectRatio="xMidYMid slice" viewBox="0 0 400 300"><use href="#d-kitchen"/></svg></div><div class="sl-c" style="top:60.185cqw">Квартири • Будинки • Комерційні приміщення</div><div class="sl-c big" style="top:64.815cqw">Львів + 20 км</div><div class="sl-c" style="top:79.630cqw">Попередній розрахунок вартості ремонту</div><div class="sl-btn" style="left:29.630cqw;top:93.519cqw;width:40.741cqw;height:6.481cqw">Залиште заявку в direct.</div></div></div>
+<div class="car-ui"><button type="button" class="car-b" id="carP" aria-label="Попередній слайд" data-tl="19">←</button><div class="dots" id="carD"></div><button type="button" class="car-b" id="carN" aria-label="Наступний слайд" data-tl="20">→</button></div>
+</div>
+<div class="anat">
+<div class="lab" data-t="110">Карусель «Послуги» · 8 слайдів</div>
+<p class="muted" data-t="111" style="margin:0">Гортайте слайди: кожен повторює ту саму сітку, тож команда сама збирає нові каруселі без дизайнера. Місце під фото тут показане лінійним малюнком.</p>
+<ol class="legend">
+<li data-t="98"><b>1</b> Знак і назва в кутку кожного слайда</li>
+<li data-t="99"><b>2</b> Лічильник слайдів, як нумерація аркушів креслення</li>
+<li data-t="100"><b>3</b> Тонка лінія з зірочкою-вузлом: сітка креслення</li>
+<li data-t="101"><b>4</b> Три напрями: на обкладинці підзаголовком, далі — тегами внизу кожного слайда</li>
+</ol>
+<label class="tgl"><input id="slGrid" type="checkbox" checked/> <span data-t="102">Показати розмітку на обкладинці</span></label>
+</div>
+</div>
+</div></section>
+
+<section class="pad" id="reels"><div class="w">
+<div class="sh">
+<div><div class="num-t" data-t="103">07 · Reels</div><h2 data-r=""><span data-t="104" data-words="">Обкладинки</span> <span data-t="104b" data-words="">Reels</span></h2></div>
+<p data-r="" data-t="105">Один шаблон на будь-який кадр: знак угорі, рамка з двох ліній і зірочок, рубрика й заголовок унизу. Увімкніть сітку, щоб побачити, що лишається в профілі після обрізання до 4:5.</p>
+</div>
+<div class="reels" id="reelsBox" data-r=""><figure class="reel"><div class="rv"><svg class="rd" preserveAspectRatio="xMidYMid slice" viewBox="0 0 400 300" aria-hidden="true"><use href="#d-bath"/></svg>
+<span class="rl l"></span><span class="rl r"></span><span class="rs a">✦</span><span class="rs b">✦</span>
+<div class="rlogo"><svg viewBox="0 0 780 928" aria-hidden="true"><use href="#sym-k"/></svg><svg viewBox="0 0 780 104.27" aria-hidden="true" class="w"><use href="#sym-wm"/></svg></div>
+<div class="rc"><small>Порада дизайнера</small><b>Матова чи глянцева плитка?</b></div><i class="safe"></i></div></figure><figure class="reel"><div class="rv"><svg class="rd" preserveAspectRatio="xMidYMid slice" viewBox="0 0 400 300" aria-hidden="true"><use href="#d-bath"/></svg>
+<span class="rl l"></span><span class="rl r"></span><span class="rs a">✦</span><span class="rs b">✦</span>
+<div class="rlogo"><svg viewBox="0 0 780 928" aria-hidden="true"><use href="#sym-k"/></svg><svg viewBox="0 0 780 104.27" aria-hidden="true" class="w"><use href="#sym-wm"/></svg></div>
+<div class="rc"><small>Топ кольорів</small><b>Сантехніка 2026</b></div><i class="safe"></i></div></figure><figure class="reel"><div class="rv"><svg class="rd" preserveAspectRatio="xMidYMid slice" viewBox="0 0 400 300" aria-hidden="true"><use href="#d-room"/></svg>
+<span class="rl l"></span><span class="rl r"></span><span class="rs a">✦</span><span class="rs b">✦</span>
+<div class="rlogo"><svg viewBox="0 0 780 928" aria-hidden="true"><use href="#sym-k"/></svg><svg viewBox="0 0 780 104.27" aria-hidden="true" class="w"><use href="#sym-wm"/></svg></div>
+<div class="rc"><small>Стан робіт</small><b>ЖК Софіївка</b></div><i class="safe"></i></div></figure><figure class="reel"><div class="rv"><svg class="rd" preserveAspectRatio="xMidYMid slice" viewBox="0 0 400 300" aria-hidden="true"><use href="#d-kitchen"/></svg>
+<span class="rl l"></span><span class="rl r"></span><span class="rs a">✦</span><span class="rs b">✦</span>
+<div class="rlogo"><svg viewBox="0 0 780 928" aria-hidden="true"><use href="#sym-k"/></svg><svg viewBox="0 0 780 104.27" aria-hidden="true" class="w"><use href="#sym-wm"/></svg></div>
+<div class="rc"><small>Знайомство</small><b>KR Group — компанія повного циклу</b></div><i class="safe"></i></div></figure></div>
+<label class="tgl" style="margin-top:18px"><input id="rlCrop" type="checkbox"/> <span data-t="112">Показати, як обкладинка виглядає в сітці профілю</span></label>
+</div></section>
+
+<section class="pad" id="hl" style="padding-top:0"><div class="w">
+<div class="sh">
+<div><div class="num-t" data-t="106">08 · Хайлайти</div><h2 data-r=""><span data-t="107" data-words="">Кожен об’єкт</span> <span data-t="108" data-words="">на своїй полиці</span></h2></div>
+<p data-r="" data-t="109">Хайлайти працюють як каталог: спершу вартість, дизайн-проєкт, меблі й види робіт, далі житлові комплекси, де команда вже зробила ремонт. Тонкий гротеск, кільце й мінімум деталей.</p>
+</div>
+<div class="hls" data-r=""><figure class="hc i"><div class="hcv"><span class="hring"></span><svg viewBox="0 0 56 56" class="ico" aria-hidden="true"><rect x="14" y="6" width="28" height="44" rx="5"/><rect x="19" y="11" width="18" height="9" rx="1.5"/><path d="M20 27h0M28 27h0M36 27h0M20 34h0M28 34h0M36 34h0M20 41h0M28 41h0M36 41h0"/></svg><b>ВАРТІСТЬ</b></div></figure><figure class="hc i"><div class="hcv"><span class="hring"></span><svg viewBox="0 0 56 56" class="ico" aria-hidden="true"><path d="M10 46L40 16l6 6-30 30H10z"/><path d="M34 22l6 6"/><path d="M8 10h22M8 10v8M14 10v4M20 10v4M26 10v4"/></svg><b>ДИЗАЙН-ПРОЄКТ</b></div></figure><figure class="hc i"><div class="hcv"><span class="hring"></span><svg viewBox="0 0 56 56" class="ico" aria-hidden="true"><path d="M16 8h24v22H16zM12 30h32v6H12zM16 36v14M40 36v14"/></svg><b>МЕБЛІ</b></div></figure><figure class="hc i"><div class="hcv"><span class="hring"></span><svg viewBox="0 0 56 56" class="ico" aria-hidden="true"><rect x="10" y="8" width="30" height="12" rx="3"/><path d="M40 14h6v12H26v8M23 34h6v16h-6z"/></svg><b>ВИДИ РОБІТ</b></div></figure><figure class="hc"><div class="hcv"><span class="hring"></span><small>ЖК</small><b>CONTINENTAL</b></div></figure><figure class="hc"><div class="hcv"><span class="hring"></span><small>ЖК</small><b>СВОЇ</b></div></figure><figure class="hc"><div class="hcv"><span class="hring"></span><b>РЯСНЕ</b></div></figure><figure class="hc"><div class="hcv"><span class="hring"></span><small>ЖК</small><b>INFINITY</b></div></figure><figure class="hc"><div class="hcv"><span class="hring"></span><small>ЖК</small><b>СОФІЇВКА</b></div></figure><figure class="hc"><div class="hcv"><span class="hring"></span><small>ЖК</small><b>ШОКОЛАД</b></div></figure></div>
+</div></section>
+
+
+<section class="pad result" id="result">
+<div class="rm"><svg aria-hidden="true" class="kk rk" id="r-k" viewBox="-20 -20 820 968">
+<ellipse class="k-glow" cx="278" cy="700" rx="150" ry="210" fill="url(#kglow)"/><path class="k-stem" pathLength="1" d="M0 0H252V283L92 376V928H0Z"/><path class="k-arm" pathLength="1" d="M252 283L550 0H780L370 416Z"/><path class="k-leg" pathLength="1" d="M370 418L780 928H370Z"/>
+<g class="k-door"><path pathLength="1" d="M115 388L200 436V896L115 928Z"/></g>
+<g class="k-lamp"><path class="k-cord" d="M272 358h7v204h-7Z"/><path class="k-shade" d="M225 620A53 53 0 0 1 331 620Z"/></g>
+</svg></div>
+<div class="w" style="position:relative">
+<div class="num-t" data-t="135" style="color:rgba(41,38,33,.75)">09 · Результат</div>
+<p class="lead" data-r="" data-t="136">KR Group отримали знак, який пояснює суть компанії без слів, і систему Instagram, у якій команда сама випускає контент: від обкладинки Reels до каруселі з розбором об’єкта, без втрати впізнаваності.</p>
+<div class="credits" data-r="">
+<div data-t="137"><small>Обсяг</small>Логотип, дескриптор, айдентика Instagram: каруселі, Reels, сторіс, хайлайти</div>
+<div><small data-t="138">Клієнт</small>KR Group · <a href="https://www.instagram.com/krgroup.ua/" rel="noopener" target="_blank">@krgroup.ua</a></div>
+<div><small data-t="139">Дизайн</small>nastyakami</div>
+</div>
+</div>
+</section>
+</main>
+<footer><div class="w">
+<div class="cta">
+<h2 data-r="" data-t="140">Хочете бренд<br/>з характером?</h2>
+<div class="btns" data-r=""><a class="pill o" href="https://t.me/designkami">telegram · @designkami</a><a class="pill" href="https://instagram.com/nastyakami.design">instagram</a><a class="pill" data-t="141" href="/#brand">ціни на брендинг</a></div>
+</div>
+<a class="next" href="/#works"><span class="kick" data-t="142">Більше робіт</span><b data-t="143">Усі кейси →</b></a>
+</div>
+<div aria-hidden="true" class="bigmark">NASTYAKAMI</div>
+<div class="w"><div class="foot"><span data-t="144">© 2026 · Анастасія Камінська · KAMI</span><a data-t="145" href="#top">↑ нагору</a></div></div>
+</footer>
+<script>(()=>{
+const D={"t": {"en": {"1": "project", "2": "mark", "3": "colours", "4": "instagram", "6": "← work", "7": "contact", "85": "06 · Instagram", "86": "A feed that", "87": "reads like a drawing", "88": "For @krgroup.ua I built a template system: service carousels and project breakdowns, Reels covers, story series and highlights. The corner mark, the sheet counter, thin lines with star nodes and service tags keep the feed whole, whatever the team shoots.", "110": "“Services” carousel · 8 slides", "111": "Swipe through: every slide repeats the same grid, so the team can assemble new carousels without a designer. Photo areas are shown here as line drawings.", "98": "<b>1</b> Mark and name in the corner of every slide", "99": "<b>2</b> Slide counter, like sheet numbers on a drawing", "100": "<b>3</b> A thin line with a star node: the drawing grid", "101": "<b>4</b> The three services: a subtitle on the cover, then tags at the bottom of every slide", "102": "Show annotations on the cover", "103": "07 · Reels", "104": "Reels", "104b": "covers", "105": "One template for any shot: the mark at the top, a frame of two lines and stars, a rubric and headline at the bottom. Turn on the grid view to see what stays visible in the profile after the 4:5 crop.", "112": "Show how the cover looks in the profile grid", "106": "08 · Highlights", "107": "Every project", "108": "on its own shelf", "109": "Highlights work as a catalogue: first prices, design project, furniture and types of work, then the residential complexes the team has already renovated. A thin sans, a ring and minimal detail.", "pc": "identity", "8": "logo", "9": "descriptor", "10": "Instagram identity", "12": "stories & highlights", "13": "Client", "14": "<small>Field</small>Turnkey renovation, interior design, furniture", "15": "<small>Scope</small>Logo, descriptor, Instagram identity", "16": "Design", "17": "scroll", "18": "01 · About", "19": "KR Group delivers turnkey renovations in Lviv and up to 20 km around it: from the design project and material selection to construction, supervision and furniture. The client gets <em>one accountable partner</em> instead of a dozen contractors.", "20": "services: renovation, design project, furniture", "21": "km around Lviv where the team works", "22": "Instagram layouts: posts, carousels, Reels, stories", "23": "highlight covers for the projects", "24": "02 · Brief", "25": "Not glossy,", "26": "not a drafting", "27": "office", "28": "The company was already running but had no face. In the brief the team chose its character: modern, premium, elegant, restrained, expert. And named just as clearly what it did not want.", "29": "Not a glamour studio", "30": "Others show how beautiful it could be. KR Group shows how beauty becomes a real result.", "31": "Not a cold office", "32": "Expertise without dryness: clients should feel care, a transparent budget and deadlines kept.", "33": "No clichés", "34": "No house silhouettes, roofs or hammers. No neon, no excess gold, no shiny gradients.", "35": "Solution →", "36": "A stylised letter K built on the clean lines of a technical drawing, where <em>a door opens and a light is on</em> inside: a renovation that has already become a home.", "37": "letter K", "38": "03 · Mark", "39": "How the mark is built", "40": "Letter K", "41": "The base is a stylised K, as the brief asked: pure geometry, no decoration.", "42": "Drawing", "43": "The diagonals meet like planes on an architectural drawing: precise angles, order, planning.", "44": "Door", "45": "A door opens inside the letter: an invitation into the space the team creates for the client.", "46": "Light", "47": "A pendant lamp shows someone already lives inside. The renovation turns into a home.", "49": "A restrained geometric name that reads on the office facade, on Instagram and in a drawing’s title block.", "52": "04 · Logo system", "53": "From facade", "54": "to drawing", "55": "The logo had to work equally well on the sign, on Instagram, in design presentations, drawings, documents, on the car and on workwear. Pick a version and a colour pair.", "56": "Version", "57": "Primary", "58": "With descriptor", "59": "Mark", "60": "Wordmark", "62": "Colour pair", "63": "Show clear space", "64": "The mark stays recognisable even at 16 px: avatar, favicon, watermark on project photos.", "65": "05 · Colours", "66": "Warm", "67": "restraint", "68": "A palette of natural materials: graphite, cream, sand and taupe, like stone, plaster and wood in an interior. Deep navy adds expertise. Click a colour to copy its HEX.", "70": "Graphite", "71": "Main colour for the mark and text: confidence and precision.", "73": "Cream", "74": "The light identity background: air, cleanliness, calm.", "76": "Sand", "77": "A second light tone for cards, labels and stories.", "79": "Taupe", "80": "An accent instead of gold: the warmth of wood and natural stone.", "82": "Deep navy", "83": "Expertise and trust: documents, estimates, drawings.", "84": "From the brief: colours the brand rejects", "135": "09 · Result", "136": "KR Group got a mark that explains the company without words, and an Instagram system the team runs on its own: from a Reels cover to a project-breakdown carousel, without losing recognisability.", "137": "<small>Scope</small>Logo, descriptor, Instagram identity: carousels, Reels, stories, highlights", "138": "Client", "139": "Design", "140": "Want a brand<br/>with character?", "141": "branding prices", "142": "More work", "143": "All case studies →", "144": "© 2026 · Anastasiia Kaminska · KAMI", "145": "↑ top", "69": "copy", "72": "copy", "75": "copy", "78": "copy", "81": "copy"}, "it": {"1": "progetto", "2": "marchio", "3": "colori", "4": "instagram", "6": "← lavori", "7": "contatti", "85": "06 · Instagram", "86": "Un feed che", "87": "sembra un progetto", "88": "Per @krgroup.ua ho creato un sistema di template: caroselli dei servizi e analisi dei cantieri, copertine Reels, serie di storie e highlight. Il marchio nell’angolo, il contatore delle tavole, linee sottili con nodi a stella e i tag dei servizi tengono il feed coerente, qualunque cosa giri il team.", "110": "Carosello «Servizi» · 8 slide", "111": "Scorri le slide: ognuna ripete la stessa griglia, così il team crea nuovi caroselli senza designer. Le aree foto qui sono mostrate come disegni al tratto.", "98": "<b>1</b> Marchio e nome nell’angolo di ogni slide", "99": "<b>2</b> Contatore delle slide, come la numerazione delle tavole", "100": "<b>3</b> Linea sottile con nodo a stella: la griglia del disegno", "101": "<b>4</b> I tre servizi: sottotitolo in copertina, poi tag in fondo a ogni slide", "102": "Mostra annotazioni sulla copertina", "103": "07 · Reels", "104": "Copertine", "104b": "Reels", "105": "Un template per ogni inquadratura: marchio in alto, cornice di due linee e stelle, rubrica e titolo in basso. Attiva la vista griglia per vedere cosa resta nel profilo dopo il taglio 4:5.", "112": "Mostra come appare la copertina nella griglia del profilo", "106": "08 · Highlight", "107": "Ogni cantiere", "108": "al suo posto", "109": "Gli highlight funzionano come un catalogo: prima prezzi, progetto, arredi e tipi di lavori, poi i complessi residenziali già ristrutturati dal team. Un grottesco sottile, un anello e pochi dettagli.", "pc": "identità", "8": "logo", "9": "descrittore", "10": "identità Instagram", "12": "storie e highlight", "13": "Cliente", "14": "<small>Settore</small>Ristrutturazioni chiavi in mano, interior design, arredi", "15": "<small>Lavoro</small>Logo, descrittore, identità Instagram", "16": "Design", "17": "scorri", "18": "01 · Il progetto", "19": "KR Group realizza ristrutturazioni chiavi in mano a Leopoli e nel raggio di 20 km: dal progetto e dalla scelta dei materiali fino ai lavori, alla direzione artistica e agli arredi. Il cliente ha <em>un unico partner responsabile</em> invece di dieci fornitori.", "20": "servizi: ristrutturazione, progetto, arredi", "21": "km intorno a Leopoli in cui lavora il team", "22": "layout Instagram: post, caroselli, Reels, storie", "23": "copertine degli highlight per i cantieri", "24": "02 · Brief", "25": "Né patinato", "26": "né studio", "27": "tecnico", "28": "L’azienda lavorava già, ma non aveva un volto. Nel brief il team ha scelto il carattere: moderno, premium, elegante, sobrio, esperto. E ha detto con altrettanta chiarezza cosa non voleva.", "29": "Non uno studio glamour", "30": "Gli altri mostrano quanto potrebbe essere bello. KR Group mostra come la bellezza diventa un risultato reale.", "31": "Non un ufficio freddo", "32": "Competenza senza freddezza: il cliente deve sentire cura, budget trasparente e scadenze rispettate.", "33": "Niente cliché", "34": "Niente sagome di case, tetti o martelli. Niente neon, troppo oro o gradienti lucidi.", "35": "Soluzione →", "36": "Una lettera K stilizzata, costruita sulle linee nette di un disegno tecnico, dentro cui <em>si apre una porta e si accende una luce</em>: una ristrutturazione che è già diventata casa.", "37": "lettera K", "38": "03 · Marchio", "39": "Come nasce il marchio", "40": "Lettera K", "41": "La base è una K stilizzata, come chiedeva il brief: geometria pura, nessuna decorazione.", "42": "Disegno tecnico", "43": "Le diagonali si incontrano come piani in un disegno architettonico: angoli precisi, ordine, progetto.", "44": "Porta", "45": "Dentro la lettera si apre una porta: un invito nello spazio che il team crea per il cliente.", "46": "Luce", "47": "Una lampada a sospensione dice che dentro qualcuno vive già. La ristrutturazione diventa casa.", "49": "Un nome geometrico e sobrio, leggibile sulla facciata, su Instagram e nel cartiglio di un disegno.", "52": "04 · Sistema del logo", "53": "Dalla facciata", "54": "al disegno", "55": "Il logo doveva funzionare bene sull’insegna, su Instagram, nelle presentazioni, nei disegni, nei documenti, sull’auto e sugli abiti da lavoro. Scegli una versione e una coppia di colori.", "56": "Versione", "57": "Principale", "58": "Con descrittore", "59": "Marchio", "60": "Logotipo", "62": "Abbinamento colori", "63": "Mostra area di rispetto", "64": "Il marchio resta riconoscibile anche a 16 px: avatar, favicon, filigrana sulle foto dei cantieri.", "65": "05 · Colori", "66": "Sobrietà", "67": "calda", "68": "Una palette di materiali naturali: grafite, crema, sabbia e tortora, come pietra, intonaco e legno in un interno. Il blu profondo aggiunge competenza. Clicca un colore per copiare l’HEX.", "70": "Grafite", "71": "Colore principale del marchio e dei testi: sicurezza e precisione.", "73": "Crema", "74": "Lo sfondo chiaro dell’identità: aria, pulizia, calma.", "76": "Sabbia", "77": "Secondo tono chiaro per schede, etichette e storie.", "79": "Tortora", "80": "Un accento al posto dell’oro: il calore del legno e della pietra.", "82": "Blu profondo", "83": "Competenza e fiducia: documenti, preventivi, disegni.", "84": "Dal brief: i colori che il brand rifiuta", "135": "09 · Risultato", "136": "KR Group ha ottenuto un marchio che racconta l’azienda senza parole e un sistema Instagram che il team gestisce da solo: dalla copertina Reels al carosello di analisi del cantiere, senza perdere riconoscibilità.", "137": "<small>Lavoro</small>Logo, descrittore, identità Instagram: caroselli, Reels, storie, highlight", "138": "Cliente", "139": "Design", "140": "Vuoi un brand<br/>con carattere?", "141": "prezzi branding", "142": "Altri lavori", "143": "Tutti i casi →", "144": "© 2026 · Anastasiia Kaminska · KAMI", "145": "↑ su", "69": "copia", "72": "copia", "75": "copia", "78": "copia", "81": "copia"}}, "a": {"en": {"1": "KAMI — home", "2": "Case sections", "3": "How the mark is built", "4": "Logo version", "5": "Colour pair", "6": "Graphite on cream", "7": "Cream on graphite", "8": "Navy on cream", "9": "Cream on navy", "10": "Graphite on sand", "11": "Graphite on taupe", "12": "Graphite, copy HEX", "13": "Cream, copy HEX", "14": "Sand, copy HEX", "15": "Taupe, copy HEX", "16": "Deep navy, copy HEX", "17": "Reels covers", "18": "“Services” carousel", "19": "Previous slide", "20": "Next slide"}, "it": {"1": "KAMI — home", "2": "Sezioni del caso", "3": "Come nasce il marchio", "4": "Versione del logo", "5": "Abbinamento colori", "6": "Grafite su crema", "7": "Crema su grafite", "8": "Blu su crema", "9": "Crema su blu", "10": "Grafite su sabbia", "11": "Grafite su tortora", "12": "Grafite, copia HEX", "13": "Crema, copia HEX", "14": "Sabbia, copia HEX", "15": "Tortora, copia HEX", "16": "Blu profondo, copia HEX", "17": "Copertine Reels", "18": "Carosello «Servizi»", "19": "Slide precedente", "20": "Slide successiva"}}, "m": {"en": {"title": "KR Group — logo & Instagram identity case study · KAMI", "desc": "Case study: logo, descriptor and Instagram identity for KR Group, a turnkey renovation company in Lviv. Design — nastyakami."}, "it": {"title": "KR Group — caso studio logo e identità Instagram · KAMI", "desc": "Caso studio: logo, descrittore e identità Instagram per KR Group, ristrutturazioni chiavi in mano a Leopoli. Design — nastyakami."}}};
+const $$=(s)=>[...document.querySelectorAll(s)];
+const els=$$('[data-t]'), ael=$$('[data-ta]'), lel=$$('[data-tl]');
+const ua={t:new Map(),a:new Map(),l:new Map(),title:document.title,desc:''};
+const md=document.querySelector('meta[name="description"]'); if(md) ua.desc=md.content;
+els.forEach(e=>ua.t.set(e,e.hasAttribute('data-words')?e.textContent.trim():e.innerHTML));
+ael.forEach(e=>ua.a.set(e,e.alt));
+lel.forEach(e=>ua.l.set(e,e.getAttribute('aria-label')));
+const svt=$$('svg text.lb').map(e=>[e,e.textContent]);
+const SV={'Пост':{en:'Post',it:'Post'},'Банер':{en:'Banner',it:'Banner'}};
+const wrap=t=>t.split(/\s+/).map((w,i)=>`<span class="wd"><i style="transition-delay:${i*70}ms">${w}</i></span>`).join(' ');
+let split=false;
+const links=$$('a[href]').map(a=>[a,a.getAttribute('href')]);
+function siteRoot(){ // for local files: folder that contains index.html of the site
+ const p=location.pathname; const i=p.indexOf('/cases/'); return i>=0?p.slice(0,i+1):p.replace(/[^/]*$/,'');
+}
+function linkify(l){
+ const file=location.protocol==='file:';
+ links.forEach(([a,h])=>{
+  if(!h||/^(mailto:|tel:|javascript:|#)/i.test(h)) return;
+  let u; try{
+   if(file&&h.startsWith('/')&&!h.startsWith('//')) u=new URL(siteRoot()+h.slice(1)+'', location.href);
+   else u=new URL(h, location.href);
+  }catch(e){return}
+  const same=u.origin===location.origin||(file&&u.protocol==='file:')||/(^|\.)nastyakami\.work$/.test(u.hostname);
+  if(!same) return;
+  if(/\.(pdf|png|jpe?g|webp|zip)$/i.test(u.pathname)) return;
+  if(file&&u.protocol==='file:'&&u.pathname.endsWith('/')) u.pathname+='index.html';
+  if(l==='uk') u.searchParams.delete('lang'); else u.searchParams.set('lang',l);
+  const samePage=u.pathname===location.pathname&&u.hash;
+  a.setAttribute('href', samePage? u.hash : u.href);
+ });
+}
+function apply(l){
+ window.__lang=l;
+ const tt=D.t[l], aa=D.a[l];
+ els.forEach(e=>{
+  const v=tt?tt[e.dataset.t]:ua.t.get(e);
+  if(e.hasAttribute('data-words')) e.innerHTML=split?wrap(v):v; else e.innerHTML=v;
+ });
+ ael.forEach(e=>{e.alt=aa?aa[e.dataset.ta]:ua.a.get(e)});
+ lel.forEach(e=>{e.setAttribute('aria-label',aa?aa[e.dataset.tl]:ua.l.get(e))});
+ document.documentElement.lang=l;
+ document.title=D.m[l]&&D.m[l].title?D.m[l].title:ua.title;
+ if(md) md.content=D.m[l]&&D.m[l].desc?D.m[l].desc:ua.desc;
+ window.__fm=D.fm&&D.fm[l]||null;
+ svt.forEach(([e,o])=>{e.textContent=(SV[o]&&SV[o][l])||o});
+ const eq=document.getElementById('eqName'), fr=document.getElementById('frame');
+ if(eq&&fr){const nm={story:'Stories',post:'Пост',banner:'Банер',email:'Email-розсилка',store:'App Store'}; const k=fr.dataset.f; eq.textContent=(window.__fm&&window.__fm[k])||nm[k]||eq.textContent}
+ const cur=document.getElementById('lngCur'); if(cur){cur.textContent=l==='uk'?'UA':l.toUpperCase(); cur.setAttribute('aria-label',(l==='en'?'Language: ':l==='it'?'Lingua: ':'Мова: ')+cur.textContent)}
+ $$('.lng-menu button').forEach(b=>{b.hidden=b.dataset.l===l});
+ linkify(l);
+}
+let l=window.__lang||'uk';
+apply(l);
+addEventListener('DOMContentLoaded',()=>{split=true});
+const box=document.getElementById('lng'), cur=document.getElementById('lngCur');
+function openM(o){if(!box)return; box.classList.toggle('open',o); cur.setAttribute('aria-expanded',o?'true':'false')}
+function rerender(){
+ ['#lpVer','#teaBtns','#jarSet'].forEach(s=>{const b=document.querySelector(s+' button[aria-pressed="true"]'); if(b) b.click()});
+ dispatchEvent(new Event('scroll'));
+ const J=window.__J||{}, rev={}; for(const k in J){rev[k]=k; for(const x in J[k]) rev[J[k][x]]=k}
+ const w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT); let n;
+ while((n=w.nextNode())){const v=n.nodeValue.trim(); if(v&&rev[v]!==undefined){const r=window.__t(rev[v]); if(r!==v) n.nodeValue=n.nodeValue.replace(v,r)}}
+}
+document.addEventListener('click',e=>{
+ if(!box) return;
+ if(e.target.closest('#lngCur')){openM(!box.classList.contains('open'));return}
+ const b=e.target.closest('.lng-menu button');
+ if(b){const n=b.dataset.l; openM(false); if(n===l) return; l=n; split=true; apply(l); rerender();
+  try{localStorage.setItem('kamiLang',l); const u=new URL(location.href); if(l==='uk')u.searchParams.delete('lang'); else u.searchParams.set('lang',l); history.replaceState(null,'',u)}catch(err){}
+  cur.focus({preventScroll:true}); return}
+ if(!e.target.closest('#lng')) openM(false);
+});
+const hdr=document.getElementById('hdr')||document.querySelector('header');
+addEventListener('scroll',()=>{if(box&&box.classList.contains('open')&&hdr&&hdr.classList.contains('hide'))openM(false)},{passive:true});
+addEventListener('keydown',e=>{if(e.key==='Escape'&&box&&box.classList.contains('open')){openM(false);cur.focus({preventScroll:true})}});
+})();
+</script>
+<script>(()=>{
+const $=(s,c=document)=>c.querySelector(s), $$=(s,c=document)=>[...c.querySelectorAll(s)];
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const clamp=(v,a=0,b=1)=>Math.min(b,Math.max(a,v));
+const seg=(p,a,b)=>clamp((p-a)/(b-a));
+const ease=t=>1-Math.pow(1-t,3);
+
+/* split words */
+$$('[data-words]').forEach(el=>{
+ el.innerHTML=el.textContent.trim().split(/\s+/).map((w,i)=>`<span class="wd"><i style="transition-delay:${i*70}ms">${w}</i></span>`).join(' ');
+});
+
+/* preloader */
+const pre=$('#pre'), pn=$('#pn');
+const t0=performance.now();
+const tick=now=>{const k=clamp((now-t0)/1500); pn.textContent=Math.round(ease(k)*100); if(k<1) requestAnimationFrame(tick); else done()};
+const done=()=>{pre.classList.add('out');document.body.classList.remove('lock');document.body.classList.add('go');
+ $$('.hero [data-r]').forEach((e,i)=>setTimeout(()=>e.classList.add('in'),200+i*120));
+ setTimeout(()=>pre.remove(),1200)};
+RM?done():requestAnimationFrame(tick);
+
+/* reveal */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.15,rootMargin:'0px 0px -6% 0px'});
+$$('[data-r]').forEach(e=>{if(!e.closest('.hero'))io.observe(e)});
+
+/* counters */
+const cio=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;cio.unobserve(e.target);
+ const el=e.target,to=+el.dataset.count,s=performance.now(),plus=to>=100;
+ const st=now=>{const k=clamp((now-s)/1400);el.textContent=Math.round(ease(k)*to)+(k===1&&plus?'+':'');if(k<1)requestAnimationFrame(st)};
+ RM?el.textContent=to+(plus?'+':''):requestAnimationFrame(st);}),{threshold:.6});
+$$('[data-count]').forEach(e=>cio.observe(e));
+
+/* colors copy */
+$$('.sw').forEach(sw=>{
+ const act=()=>{$$('.sw').forEach(s=>s.classList.remove('act'));sw.classList.add('act')};
+ sw.addEventListener('mouseenter',act);
+ const copy=()=>{act();try{navigator.clipboard.writeText(sw.dataset.hex)}catch(e){}
+  const c=$('.copy',sw);c.textContent=__L('скопійовано ')+sw.dataset.hex;sw.classList.add('done');
+  setTimeout(()=>{c.textContent=__L('копіювати');sw.classList.remove('done')},1600)};
+ sw.addEventListener('click',copy);
+ sw.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();copy()}});
+});
+
+/* logo playground */
+const WH=104.27, DH=22.06;
+const K=(x,y,w,h)=>`<use href="#sym-k" x="${x}" y="${y}" width="${w}" height="${h}"/>`;
+const WM=(y)=>`<use href="#sym-wm" x="0" y="${y}" width="780" height="${WH}"/>`;
+const DS=(y)=>`<use href="#sym-ds" x="90" y="${y}" width="600" height="${DH}"/>`;
+const svg=(vb,inner)=>`<svg class="lk" viewBox="${vb}" aria-hidden="true">${inner}</svg>`;
+const dY=376+WH+46;
+const LOCK={
+ v:svg(`0 0 780 ${1010+WH}`,K(0,0,780,928)+WM(1010)),
+ d:svg(`0 0 780 ${dY+DH}`,K(261.5,0,257,306)+WM(376)+DS(dY)),
+ m:svg('0 0 780 928',K(0,0,780,928)),
+ t:svg(`0 0 780 ${WH+46+DH}`,WM(0)+DS(WH+46))
+};
+const VD={"v": ["Основна версія: знак над назвою. Вивіска на фасаді, аватар, обкладинки презентацій дизайн-проєктів.", "вивіска · аватар · презентація"], "d": ["З дескриптором «Створюємо простір для життя». Для знайомства з брендом: банери, комерційні пропозиції, мерч.", "банер · КП · мерч"], "m": ["Знак без тексту. Аватар, водяний знак на фото об’єктів, авто, робочий одяг.", "аватар · водяний знак · одяг"], "t": ["Шрифтова версія з дескриптором. Документи, кошториси, штамп креслення, підпис в email.", "документи · креслення · email"]};
+const lpStage=$('#lpStage'),lpLogo=$('#lpLogo'),lpDesc=$('#lpDesc'),lpNote=$('#lpNote');
+function setVer(v,anim=true){
+ const go=()=>{lpLogo.className='lp-logo '+v;lpLogo.innerHTML=LOCK[v]+'<span class="zone"></span>';lpDesc.textContent=__L(VD[v][0]);lpNote.textContent=__L(VD[v][1])};
+ $$('#lpVer button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.v===v));
+ if(anim&&!RM){lpLogo.classList.add('swap');setTimeout(go,230)}else go();
+}
+$$('#lpVer button').forEach(b=>b.addEventListener('click',()=>setVer(b.dataset.v)));
+$$('#lpCol button').forEach(b=>b.addEventListener('click',()=>{
+ lpStage.style.setProperty('--lpbg',b.dataset.bg);lpStage.style.setProperty('--lpfg',b.dataset.fg);
+ $$('#lpCol button').forEach(x=>x.setAttribute('aria-pressed',x===b))}));
+$('#lpZone').addEventListener('change',e=>lpStage.classList.toggle('z',e.target.checked));
+setVer('v',false);
+$('#sizesRow').innerHTML=[16,24,32,48,64,96,128].map(s=>`<figure><svg viewBox="0 0 780 928" width="${s}" aria-hidden="true"><use href="#sym-k"/></svg><figcaption>${s} px</figcaption></figure>`).join('');
+
+/* carousel */
+const car=$('.car'),cv=$('#carV'),sl=$$('#carV .sl'),dots=$('#carD');let ci=0;
+dots.innerHTML=sl.map((_,i)=>`<button type="button" aria-label="${i+1} / ${sl.length}"></button>`).join('');
+const db=$$('button',dots);
+function show(i){ci=(i+sl.length)%sl.length;
+ sl.forEach((s,k)=>{s.classList.toggle('on',k===ci);s.classList.toggle('prev',k===(ci-1+sl.length)%sl.length);s.classList.toggle('next',k===(ci+1)%sl.length);s.setAttribute('aria-hidden',k!==ci)});
+ db.forEach((b,k)=>b.setAttribute('aria-current',k===ci))}
+$('#carP').addEventListener('click',()=>show(ci-1));$('#carN').addEventListener('click',()=>show(ci+1));
+db.forEach((b,k)=>b.addEventListener('click',()=>show(k)));
+cv.addEventListener('keydown',e=>{if(e.key==='ArrowLeft')show(ci-1);if(e.key==='ArrowRight')show(ci+1)});
+let sx=null;cv.addEventListener('pointerdown',e=>{sx=e.clientX});
+addEventListener('pointerup',e=>{if(sx===null)return;const d=e.clientX-sx;sx=null;if(Math.abs(d)>40)show(ci+(d<0?1:-1))});
+show(0);
+const g=$('#slGrid');car.classList.toggle('anno',g.checked);
+g.addEventListener('change',()=>{car.classList.toggle('anno',g.checked);if(g.checked)show(0)});
+
+/* reels crop */
+const rc=$('#rlCrop'),rb=$('#reelsBox');rc.addEventListener('change',()=>rb.classList.toggle('crop',rc.checked));
+
+/* scroll-driven */
+const bar=$('#bar'),hdr=$('#hdr');
+const build=$('#build'),steps=$$('#steps li'),prog=$('#prog'),eq=$('#eq');
+const S=$('.stage .sm');const q=s=>S.querySelector(s);
+const el={stem:q('.k-stem'),arm:q('.k-arm'),leg:q('.k-leg'),door:q('.k-door'),cord:q('.k-cord'),shade:q('.k-shade'),glow:q('.k-glow'),wm:q('.s-wm')};
+const EQ=["<b>літера K</b>", "K + <b>креслення</b>", "K + креслення + <b>двері</b>", "двері + <b>світло</b> = дім", "= <b>KR GROUP</b>"];
+let lastY=0,desk=innerWidth>980;
+addEventListener('resize',()=>{desk=innerWidth>980});
+function secP(sec){const r=sec.getBoundingClientRect();return clamp(-r.top/(r.height-innerHeight))}
+function render(){
+ const y=scrollY,H=document.documentElement.scrollHeight-innerHeight;
+ bar.style.transform=`scaleX(${H>0?y/H:0})`;
+ hdr.classList.toggle('hide',y>lastY&&y>400);lastY=y;
+ if(!desk) return;
+ const p=secP(build);
+ prog.style.transform=`scaleX(${p})`;
+ const a=ease(seg(p,.02,.16));
+ el.stem.style.strokeDashoffset=1-a; el.stem.style.fillOpacity=seg(p,.12,.2);
+ const b=ease(seg(p,.2,.34));
+ el.arm.style.opacity=seg(p,.2,.26); el.arm.style.transform=`translate(${260*(1-b)}px,${-260*(1-b)}px)`;
+ el.leg.style.opacity=seg(p,.24,.3); el.leg.style.transform=`translate(${260*(1-b)}px,${260*(1-b)}px)`;
+ const d=ease(seg(p,.4,.54));
+ el.door.style.opacity=seg(p,.4,.44); el.door.style.transform=`scaleX(${.06+.94*d})`;
+ const c=ease(seg(p,.6,.7));
+ el.cord.style.opacity=c>0?1:0; el.cord.style.transform=`scaleY(${c})`;
+ const sh=ease(seg(p,.68,.74));
+ el.shade.style.opacity=sh; el.shade.style.transform=`translateY(${-40*(1-sh)}px)`;
+ el.glow.style.opacity=seg(p,.72,.8);
+ const w=ease(seg(p,.82,.94));
+ el.wm.style.opacity=w; el.wm.style.transform=`translateY(${30*(1-w)}px)`;
+ const idx=p<.18?0:p<.38?1:p<.58?2:p<.8?3:4;
+ steps.forEach((li,i)=>li.classList.toggle('on',i===idx));
+ if(eq.dataset.i!=idx){eq.dataset.i=idx;eq.innerHTML=__L(EQ[idx])}
+}
+let raf=0;
+addEventListener('scroll',()=>{if(!raf)raf=requestAnimationFrame(()=>{raf=0;render()})},{passive:true});
+render();
+if(!desk||RM){el.stem.style.strokeDashoffset=0;el.stem.style.fillOpacity=1;[el.arm,el.leg,el.door,el.cord,el.shade,el.glow,el.wm].forEach(e=>{e.style.opacity=1;e.style.transform='none'})}
+})();
+</script>
+<script>/*kami-tg*/(function(){var W='https://kami-notify.anasteyshakami.workers.dev/ping',
+H={uk:['Привіт','Пишу з сайту nastyakami.work'],en:['Hi',"I'm writing from nastyakami.work"],it:['Ciao','Ti scrivo dal sito nastyakami.work']},
+E={ua:'🤍',it:'✨',intl:'🩷'};
+function g(k){try{return localStorage.getItem(k)||''}catch(e){return''}}
+document.addEventListener('click',function(e){var a=e.target&&e.target.closest&&e.target.closest('a[href*="t.me/designkami"]');if(!a)return;
+var r=g('kamiRegion'),l=window.__lang||g('kamiLang')||'uk';if(!H[l])l='uk';
+a.href='https://t.me/designkami?text='+encodeURIComponent(H[l][0]+' '+(E[r]||'🤍')+' '+H[l][1]);
+var b=(a.innerText||'').trim().split('\n')[0].slice(0,50)||'Telegram';
+var q=W+'?r='+encodeURIComponent(r)+'&l='+encodeURIComponent(l)+'&b='+encodeURIComponent(b)+'&p='+encodeURIComponent(location.pathname);
+try{if(!(navigator.sendBeacon&&navigator.sendBeacon(q)))fetch(q,{method:'POST',mode:'no-cors',keepalive:true})}catch(_){}
+},true)})();</script>
+</body>
+</html>
