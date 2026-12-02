@@ -642,7 +642,7 @@ function convText(t,r,ovr){
   A=Math.ceil(A-1e-9); if(B!==null)B=Math.ceil(B-1e-9);
   if(ovr!==undefined&&first){A=ovr;B=null}
   first=false;
-  if(r==='intl'){const r5=x=>x>=120?Math.ceil(x/5-1e-9)*5:x; A=r5(Math.ceil(A*50/45-1e-9)); if(B!==null)B=r5(Math.ceil(B*50/45-1e-9))}
+  if(r==='intl'){const r5=x=>x>=50?Math.ceil(x/5-1e-9)*5:x; A=r5(Math.ceil(A*50/45-1e-9)); if(B!==null)B=r5(Math.ceil(B*50/45-1e-9))}
   const v=B!==null?A+'–'+B:''+A;
   return r==='it'?p+v+' €':p+'$'+v;
  });
