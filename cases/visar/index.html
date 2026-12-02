@@ -229,7 +229,7 @@ section{position:relative}
 .t3 .rb{position:absolute;left:18px;top:16px;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.7);padding:6px 12px;border:1px solid rgba(255,255,255,.2);border-radius:999px;background:rgba(0,0,0,.35);z-index:1}
 .t3 .ld{position:absolute;inset:0;display:grid;place-items:center;color:var(--g);font-size:13px;pointer-events:none;transition:opacity .6s}
 .t3.ready .ld{opacity:0}
-.flat{margin:16px 0 0;border-radius:24px;border:1px solid var(--l);padding:clamp(16px,3vw,40px);background:repeating-linear-gradient(0deg,rgba(255,255,255,.03) 0 1px,transparent 1px 40px),repeating-linear-gradient(90deg,rgba(255,255,255,.03) 0 1px,transparent 1px 40px),#121214}
+.flat{margin:0;border-radius:24px;border:1px solid var(--l);padding:clamp(16px,3vw,40px);background:repeating-linear-gradient(0deg,rgba(255,255,255,.03) 0 1px,transparent 1px 40px),repeating-linear-gradient(90deg,rgba(255,255,255,.03) 0 1px,transparent 1px 40px),#121214}
 .flat img{width:100%;height:auto;box-shadow:0 24px 50px rgba(0,0,0,.55)}
 .flat figcaption,.tph figcaption{font-size:13px;color:var(--g);margin-top:12px}
 .tph{columns:2;column-gap:16px;margin-top:16px}
@@ -450,7 +450,7 @@ window.__lang=l; document.documentElement.lang=l;})();
 <div class="w">
 <div class="num-t" data-t="68">06 · Обклейка Cybertruck</div>
 <div class="sh"><h2 data-r="" data-t="69">Cybertruck</h2><p data-r="" data-t="70">Tesla Cybertruck для KS Renovation Group — компанії з преміального ремонту та столярних робіт. Машина мала стати рекламою, яка їздить містом: чорний мат, золоті діагоналі будмайданчика й геральдична лілія — знак компанії.</p></div>
-<div class="t3" data-r="scale" id="t3"><span class="rb">3D</span><div class="ld" data-t="113">завантаження 3D…</div><span class="hint" data-t="107">потягніть, щоб покрутити</span></div>
+
 <figure class="flat" data-r=""><img alt="Розгортка борту Cybertruck KS Renovation" data-ta="10" height="287" loading="lazy" src="img/ks-flat.webp" width="1184"/><figcaption data-t="74">Розгортка борту: діагоналі ведуть погляд до логотипа, а QR-коди стоять там, де їх зручно сканувати з тротуару.</figcaption></figure>
 <div class="tph">
 <figure data-r=""><img alt="Рендер обклеєного Cybertruck" data-ta="11" height="556" loading="lazy" src="img/ks-render.webp" width="1083"/><figcaption data-t="75">Рендер для погодження з клієнтом</figcaption></figure>
@@ -551,9 +551,6 @@ function pack(i){
  document.getElementById('pdims').textContent=i?'CrystalGuard · 1590 × 185 × 127 mm':'Protective Film · PPF';
 }
 document.getElementById('ptabs').addEventListener('click',e=>{const b=e.target.closest('button'); if(b) pack(+b.dataset.i)});
-/* truck: lazy 3D */
-const t3=document.getElementById('t3');
-new IntersectionObserver((es,o)=>{if(!es[0].isIntersecting)return; o.disconnect(); import('./js/truck.js?v=3').then(m=>m.mountTruck(t3)).catch(()=>{t3.querySelector('.ld').textContent=''})},{rootMargin:'400px'}).observe(t3);
 /* brochure: Portmone-style fold */
 (function(){var w=document.getElementById('flyer');var f=w.querySelector('.fold'),st=w.querySelector('.fold-stage'),bs=w.querySelectorAll('[data-go]'),cur=0,tg=0,busy=0;
 var P={'0>2':[1,2],'2>0':[1,0],'2>3':[1,0,3],'3>0':[0],'0>3':[3],'3>2':[0,1,2]};
