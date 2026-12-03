@@ -320,6 +320,20 @@ a.nc:hover .arr svg{transform:rotate(45deg)}
 .vs-lock{position:absolute;left:24px;bottom:20px;display:flex;align-items:baseline;gap:10px;font-size:13px;letter-spacing:.3em;color:#fff}
 .vs-lock i{font-style:normal;color:#E8197F;letter-spacing:0}
 .vs-lock b{font-weight:700;letter-spacing:.02em;background:linear-gradient(90deg,#5A7BFF,#9B4BFF 50%,#F0663A);-webkit-background-clip:text;background-clip:text;color:transparent}
+
+#intro{position:fixed;inset:0;z-index:100;display:grid;place-items:center;background:#0d0d0f;transition:transform .8s cubic-bezier(.76,0,.24,1) .1s,opacity .4s .5s}
+#intro svg{width:min(46vw,300px);height:auto;overflow:visible}
+#intro path{fill:var(--ink);fill-opacity:0;stroke:var(--ink);stroke-width:.6;stroke-dasharray:1;stroke-dashoffset:1;
+ animation:kDraw .9s cubic-bezier(.65,0,.35,1) calc(var(--i)*.12s) forwards,kFill .5s ease calc(.75s + var(--i)*.12s) forwards}
+#intro .ln{position:absolute;left:50%;bottom:calc(50% - min(10vw,64px));width:min(46vw,300px);height:1px;background:rgba(255,255,255,.15);transform:translateX(-50%);overflow:hidden}
+#intro .ln i{display:block;height:100%;background:#E25901;transform:scaleX(0);transform-origin:left;animation:kLine 1.5s cubic-bezier(.65,0,.35,1) .1s forwards}
+#intro.out{transform:translateY(-100%)}
+#intro.gone{display:none}
+html.intro-on body{overflow:hidden}
+@keyframes kDraw{to{stroke-dashoffset:0}}
+@keyframes kFill{to{fill-opacity:1;stroke-width:0}}
+@keyframes kLine{to{transform:scaleX(1)}}
+@media (prefers-reduced-motion:reduce){#intro{display:none}}
 </style><script>
 (()=>{
 const J={"скопійовано": {"en": "copied", "it": "copiato"}, "виділено — Ctrl+C": {"en": "selected — Ctrl+C", "it": "selezionato — Ctrl+C"}, "копіювати": {"en": "copy", "it": "copia"}};
@@ -408,7 +422,7 @@ document.documentElement.lang=l;
 .pill.pf:hover,.pill.pf:focus-visible,.pill.po:hover,.pill.po:focus-visible{background:rgba(255,255,255,.72)!important;border-color:rgba(255,255,255,.72)!important;color:#111!important}
 .pill.pw{background:rgba(255,255,255,.5)!important;border-color:rgba(255,255,255,.55)!important;color:#111!important;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
 .pill.pw:hover,.pill.pw:focus-visible{background:#fff!important;border-color:#fff!important;color:#111!important}
-</style></head><body>
+</style></head><body><div id="intro" aria-hidden="true"><svg viewBox="0 0 115 34"><path pathLength="1" style="--i:0" d="M20.1087 0L6.89764 14.3772H5.34273V0H0V34H5.34273V19.8663H6.89764L20.1087 34H27.1035L11.5121 17.0492L27.1035 0H20.1087Z"/><path pathLength="1" style="--i:1" d="M64.6778 14.4287L57.7378 16.8479L50.8059 0H43.8122L29.9209 34H36.0399L47.4068 5.53709L52.5952 18.6418L46.3332 20.8267L47.9968 25.5955L54.4554 23.3431L58.6754 34H64.7955L59.6632 21.5264L66.3413 19.1975L64.6778 14.4287Z"/><path pathLength="1" style="--i:2" d="M86.5063 21.6144L74.9462 0H68.6328V34H73.9755V8.64577L84.7102 28.7064H88.3528L99.0382 8.64577V34H104.381V0H98.0664L86.5063 21.6144Z"/><path pathLength="1" style="--i:3" d="M114.823 0H109.48V34H114.823V0Z"/></svg><div class="ln"><i></i></div></div><script>{const o=document.getElementById("intro");if(matchMedia("(prefers-reduced-motion: reduce)").matches){o.remove()}else{document.documentElement.classList.add("intro-on");const end=()=>{o.classList.add("out");document.documentElement.classList.remove("intro-on");setTimeout(()=>o.classList.add("gone"),1000)};let ok=0,t=0;const go=()=>{if(++ok===2)end()};setTimeout(go,1900);if(document.readyState==="complete")go();else addEventListener("load",go,{once:true});setTimeout(()=>{if(ok<2){ok=2;end()}},6000);o.addEventListener("click",()=>{ok=2;end()},{once:true})}}</script>
 <header><div class="w"><a class="logo" href="#top"><svg aria-label="KAMI" fill="currentColor" height="24" role="img" viewbox="0 0 115 34" width="81"><path d="M20.1087 0L6.89764 14.3772H5.34273V0H0V34H5.34273V19.8663H6.89764L20.1087 34H27.1035L11.5121 17.0492L27.1035 0H20.1087Z"></path><path d="M64.6778 14.4287L57.7378 16.8479L50.8059 0H43.8122L29.9209 34H36.0399L47.4068 5.53709L52.5952 18.6418L46.3332 20.8267L47.9968 25.5955L54.4554 23.3431L58.6754 34H64.7955L59.6632 21.5264L66.3413 19.1975L64.6778 14.4287Z"></path><path d="M86.5063 21.6144L74.9462 0H68.6328V34H73.9755V8.64577L84.7102 28.7064H88.3528L99.0382 8.64577V34H104.381V0H98.0664L86.5063 21.6144Z"></path><path d="M114.823 0H109.48V34H114.823V0Z"></path></svg></a><nav aria-label="Розділи" class="nav" data-tl="1"><a data-t="1" href="#works">мої роботи</a><a data-t="2" href="#digital">діджитал</a><a data-t="3" href="#poly">поліграфія</a><a data-t="4" href="#brand">побудова бренду</a><a data-t="5" href="#terms">умови</a></nav><div class="hr"><div class="lng" id="lng"><div class="lng-pill"><div aria-label="Мова / Language" class="lng-menu" id="lngMenu" role="menu"><button data-l="uk" lang="uk" role="menuitem" type="button">UA</button><button data-l="en" lang="en" role="menuitem" type="button">EN</button><button data-l="it" lang="it" role="menuitem" type="button">IT</button></div><button aria-controls="lngMenu" aria-expanded="false" aria-haspopup="true" class="lng-cur" id="lngCur" type="button">UA</button></div></div><a class="pill pf" data-t="6" href="#works">мої роботи</a><a class="pill" data-t="7" href="https://t.me/designkami">зв’язатися</a></div></div></header>
 <main class="w" id="top">
 <div class="hero hx">
