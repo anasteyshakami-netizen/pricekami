@@ -321,13 +321,13 @@ a.nc:hover .arr svg{transform:rotate(45deg)}
 .vs-lock i{font-style:normal;color:#E8197F;letter-spacing:0}
 .vs-lock b{font-weight:700;letter-spacing:.02em;background:linear-gradient(90deg,#5A7BFF,#9B4BFF 50%,#F0663A);-webkit-background-clip:text;background-clip:text;color:transparent}
 
-#intro{position:fixed;inset:0;z-index:100;display:grid;place-items:center;background:#0d0d0f;transition:transform .8s cubic-bezier(.76,0,.24,1) .1s,opacity .4s .5s}
+#intro{position:fixed;top:-20vh;bottom:-20vh;left:0;right:0;min-height:140lvh;z-index:100;display:grid;place-items:center;background:#0d0d0f;transition:transform .8s cubic-bezier(.76,0,.24,1) .1s,opacity .4s .5s}
 #intro svg{width:min(46vw,300px);height:auto;overflow:visible}
 #intro path{fill:var(--ink);fill-opacity:0;stroke:var(--ink);stroke-width:.6;stroke-dasharray:1;stroke-dashoffset:1;
  animation:kDraw .9s cubic-bezier(.65,0,.35,1) calc(var(--i)*.12s) forwards,kFill .5s ease calc(.75s + var(--i)*.12s) forwards}
 #intro .ln{position:absolute;left:50%;bottom:calc(50% - min(10vw,64px));width:min(46vw,300px);height:1px;background:rgba(255,255,255,.15);transform:translateX(-50%);overflow:hidden}
 #intro .ln i{display:block;height:100%;background:#E25901;transform:scaleX(0);transform-origin:left;animation:kLine 1.5s cubic-bezier(.65,0,.35,1) .1s forwards}
-#intro.out{transform:translateY(-100%)}
+#intro.out{transform:translateY(-110%)}
 #intro.gone{display:none}
 html.intro-on body{overflow:hidden}
 @keyframes kDraw{to{stroke-dashoffset:0}}
