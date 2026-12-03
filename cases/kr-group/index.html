@@ -662,10 +662,10 @@ footer{padding:clamp(90px,11vw,150px) 0 30px;overflow:hidden}
 
 /* anatomy (exploded slide) */
 #anat{height:520vh;background:#100E0C}
-#anat .stick{position:sticky;top:0;height:100svh;overflow:hidden;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);align-items:center}
+#anat .stick{position:sticky;top:0;height:100svh;overflow:hidden;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);align-items:center;padding:clamp(70px,10svh,110px) 0 clamp(40px,7svh,80px);box-sizing:border-box}
 .a-stage{position:relative;height:100%;display:grid;place-items:center}
-.a-persp{perspective:1800px;margin-top:10vh}
-.a-slide{position:relative;width:min(32vw,400px);aspect-ratio:4/5;container-type:inline-size;transform-style:preserve-3d;transition:none;font-family:'Manrope',sans-serif;color:#F3EEE7}
+.a-persp{margin-top:0}
+.a-slide{position:relative;width:min(28vw,46svh,400px);aspect-ratio:4/5;container-type:inline-size;transform-style:preserve-3d;transition:none;font-family:'Manrope',sans-serif;color:#F3EEE7}
 .ly{position:absolute;inset:0;border-radius:4cqw;transform-style:preserve-3d;transition:opacity .4s,box-shadow .4s,outline-color .4s;outline:1px solid transparent;outline-offset:-1px}
 .ly0{background-size:cover;background-position:center;box-shadow:0 60px 100px -40px rgba(0,0,0,.9)}
 .ly1{background:rgba(16,14,12,.45)}
@@ -687,11 +687,15 @@ footer{padding:clamp(90px,11vw,150px) 0 30px;overflow:hidden}
 .a-slide.x .ly.on{outline-color:#E6D3A3}
 .a-slide.x .ly1{background:rgba(16,14,12,.55)}
 .a-tag{position:absolute;left:50%;bottom:7%;transform:translateX(-50%);font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:#E6D3A3;white-space:nowrap}
-.a-steps{max-width:560px}
+.a-steps{max-width:560px;max-height:100%;display:flex;flex-direction:column;justify-content:center}
+.a-steps .head h2{font-size:clamp(30px,3.4vw,52px)!important;margin-bottom:clamp(10px,2svh,24px)}
+.a-steps li{padding-top:clamp(4px,.9svh,12px)!important;padding-bottom:clamp(4px,.9svh,12px)!important}
+@media (max-height:780px){.a-steps .head .num-t{display:none}.a-steps li .d{font-size:13px}}
+.a-steps li .t{font-size:clamp(16px,1.3vw,20px)}
 .a-steps li .d{max-height:0}
 
 /* marquee kit */
-.mq-wrap{display:flex;flex-direction:column;gap:18px;margin-top:10px;transform:rotate(-3deg) scale(1.06)}
+.mq-wrap{display:flex;flex-direction:column;gap:18px;margin-top:10px}
 .mq{overflow:hidden;padding:10px 0}
 .mq-in{display:flex;gap:16px;width:max-content;align-items:center;animation:mqx 50s linear infinite}
 .mq.r .mq-in{animation-direction:reverse;animation-duration:60s}
@@ -721,6 +725,7 @@ footer .cta h2{font-size:clamp(40px,6.2vw,96px);overflow-wrap:anywhere}
  #anat .stick{position:relative;height:auto;grid-template-columns:1fr;padding:90px 0 60px}
  .a-stage{height:auto;padding:10px 0 30px}
  .a-slide{width:min(80vw,380px)}
+ .a-persp{margin-top:0}
  .a-tag{display:none}
  .a-steps{padding:0 max(4vw,16px)}
  .a-steps li .d{max-height:none;opacity:.7}
@@ -1267,10 +1272,10 @@ function render(){
  {const sp=secP(serv);const max=track.scrollWidth-innerWidth;track.style.transform=`translateX(${-max*sp}px)`;}
  {const ap=secP(anat);aProg.style.transform=`scaleX(${ap})`;
   const k=ease(seg(ap,.04,.22))*(1-ease(seg(ap,.86,.98)));
-  aSlide.style.transform=`rotateX(${56*k}deg) rotateZ(${-34*k}deg) scale(${1-.12*k})`;
+  aSlide.style.transform=`translate(${-70*k}px,${50*k}px) scale(${1-.2*k})`;
   aSlide.classList.toggle('x',k>.5);
   const idx=ap<.22?0:Math.min(7,Math.floor((ap-.22)/(.64/8)));
-  aLy.forEach((l,i)=>{const lift=(i===idx&&k>.5)?36:0;l.style.transform=`translateZ(${(i*30+lift)*k}px)`;l.classList.toggle('on',i===idx);l.style.opacity=(k>.5&&i>idx)?.25:1});
+  aLy.forEach((l,i)=>{const lift=(i===idx&&k>.5)?36:0;l.style.transform=`translate(${(i*24+lift*.6)*k}px,${-(i*24+lift*.6)*k}px)`;l.classList.toggle('on',i===idx);l.style.opacity=(k>.5&&i>idx)?.25:1});
   if(idx!==aIdx){aIdx=idx;aLi.forEach((li,i)=>li.classList.toggle('on',i===idx));const t=aLi[idx].querySelector('.t');aTag.textContent='0'+(idx+1)+' · '+t.textContent}
   aTag.style.opacity=k>.5?1:0;}
  const p=secP(build);
