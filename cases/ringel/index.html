@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
-<title>Ringel — кейс візуального стилю і брендбука · KAMI</title>
-<meta content="Кейс: візуальний стиль і брендбук для Ringel, бренду посуду з німецьким корінням: голос бренду, логобук, графічна мова, шаблони Instagram і картки для маркетплейсів. Дизайн — dnk13 \\ nastyakami." name="description"/>
-<meta content="Ringel — кейс візуального стилю і брендбука · KAMI" property="og:title"/>
+<title>Ringel — кейс брендбука і візуальної комунікації · KAMI</title>
+<meta content="Кейс: брендбук для Ringel, бренду посуду з німецьким корінням: комунікаційна стратегія, голос бренду, логобук, шаблони Instagram і картки для маркетплейсів. Дизайн — dnk13 \\ nastyakami." name="description"/>
+<meta content="Ringel — кейс брендбука і візуальної комунікації · KAMI" property="og:title"/>
 <meta content="Сковорідка як сковорідка — але класна: голос, логобук і шаблони для бренду посуду." property="og:description"/>
 <meta content="https://nastyakami.work/cases/ringel/img/rubrics.webp" property="og:image"/>
 <link href="/fonts/fonts.css" rel="stylesheet"/><link href="/favicon.svg" rel="icon" type="image/svg+xml"/><link href="/favicon-32.png" rel="icon" sizes="32x32" type="image/png"/><link href="/apple-touch-icon.png" rel="apple-touch-icon"/><meta content="#1A1B21" name="theme-color"/>
@@ -42,11 +42,11 @@ header .w{display:flex;align-items:center;justify-content:space-between;gap:16px
 /* type */
 h1,h2,h3{margin:0}
 h2{font:700 clamp(48px,8vw,116px)/.9 'RC',sans-serif;letter-spacing:-.01em;text-transform:uppercase}
-h2 mark,h3 mark{background:none;color:var(--k);position:relative;z-index:0;padding:0 .08em;white-space:nowrap}
-h2 mark::before,h3 mark::before{content:"";position:absolute;inset:.06em 0 .02em;background:var(--y);z-index:-1;transform:scaleX(0);transform-origin:0 50%;transition:transform .9s var(--ease) .35s}
-h2 mark.ol{color:var(--iv)}h2 mark.ol::before{background:var(--ol)}
+h2 mark,h3 mark{color:var(--k);padding:0 .08em;background:linear-gradient(var(--y),var(--y)) 0 0/0% 100% no-repeat;-webkit-box-decoration-break:clone;box-decoration-break:clone;transition:background-size .9s var(--ease) .35s}
+h2 mark.rd{color:var(--iv);background-image:linear-gradient(var(--r),var(--r))}
+.in mark,mark.on{background-size:100% 100%}
+h2 mark.ol::before{background:var(--ol)}
 h2 mark.rd{color:var(--iv)}h2 mark.rd::before{background:var(--r)}
-.in mark::before,.in h2 mark::before,mark.on::before{transform:none}
 .lead{font-size:clamp(22px,2.6vw,34px);line-height:1.3;font-weight:200;letter-spacing:-.015em;max-width:1000px;margin:0}
 .lead em{font-style:normal;color:var(--y)}
 .muted{color:var(--g)}
@@ -276,7 +276,7 @@ footer{padding:clamp(90px,11vw,150px) 0 30px;overflow:hidden}
 @media(max-width:900px){.sh,.ins,.avoid,.lstage,.fts,.mt{grid-template-columns:1fr}.dlv{grid-template-columns:repeat(2,minmax(0,1fr))}.meta{grid-template-columns:repeat(2,minmax(0,1fr))}.credits{grid-template-columns:1fr}
  .sgrid>figure{grid-column:span 12!important;margin-top:0!important}.lb .pv,.lb .nx{top:auto;bottom:14px}}
 @media(max-width:600px){.scroll-hint{display:none}.lbox{padding-bottom:110px;align-content:center}.prop div{font-size:12px;padding:8px 6px}.succ,.rules{grid-template-columns:1fr}.dlv{grid-template-columns:1fr}.sw{grid-template-columns:repeat(2,minmax(0,1fr))}.sw button{aspect-ratio:auto;min-height:140px}}
-@media(prefers-reduced-motion:reduce){[data-r]{opacity:1;transform:none;transition:none}.mq-t{animation:none}.hmark *,.hwave *{animation:none!important;clip-path:none!important;stroke-dashoffset:0!important;opacity:1!important}h2 mark::before{transition:none;transform:none}.prop div{transition:none;width:var(--p)}}
+@media(prefers-reduced-motion:reduce){h2 mark{background-size:100% 100%!important;transition:none}[data-r]{opacity:1;transform:none;transition:none}.mq-t{animation:none}.hmark *,.hwave *{animation:none!important;clip-path:none!important;stroke-dashoffset:0!important;opacity:1!important}h2 mark::before{transition:none;transform:none}.prop div{transition:none;width:var(--p)}}
 
 /* problem → solution */
 .ps{display:grid;gap:0;margin-top:clamp(48px,6vw,88px);border-top:1px solid var(--l)}
@@ -395,6 +395,93 @@ footer{padding:clamp(90px,11vw,150px) 0 30px;overflow:hidden}
  .fan.in .fc:nth-child(1){transform:translate(-120%,40px) rotate(-12deg) scale(.8)}.fan.in .fc:nth-child(5){transform:translate(120%,40px) rotate(12deg) scale(.8)}.fan.in .fc:nth-child(2){transform:translate(-62%,0) rotate(-6deg) scale(.9)}.fan.in .fc:nth-child(4){transform:translate(62%,0) rotate(6deg) scale(.9)}.fan .fc span{display:none}}
 @media(max-width:600px){.proc{grid-template-columns:repeat(2,minmax(0,1fr))}.disc{width:64px;height:64px;font-size:19px;right:18px;top:18px}.price b{font-size:64px}h2{line-height:.96}.gx>div{grid-column:span 12!important}.mp3{grid-template-columns:1fr;max-width:420px;margin:0 auto}.mpn{grid-template-columns:1fr}.cols{grid-template-columns:repeat(2,minmax(0,1fr))}.cols .col.s{display:none}.covers{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(prefers-reduced-motion:reduce){.col,.rb-t{animation:none}.ps-a,.ps-x,.proc div,.stp,.disc,.g-tri .bars i{transition:none!important;opacity:1!important;transform:none!important}}
+/* why */
+.gain{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.gain div{border-radius:24px;padding:26px;background:var(--card);border:1px solid var(--l);min-height:220px;display:flex;flex-direction:column;justify-content:space-between;gap:20px;transition:transform .6s var(--ease),background .4s,color .4s}
+.gain div:nth-child(1){background:var(--y);color:var(--k);border-color:var(--y)}
+.gain div:nth-child(1) p{color:#3a3a36}
+.gain div:hover{transform:translateY(-8px)}
+.gain b{font:700 clamp(22px,2.1vw,30px)/1 'RC',sans-serif;text-transform:uppercase}
+.gain p{margin:0;font-size:15px;color:var(--g)}
+.gain[data-r] div{opacity:0;transform:translateY(40px);transition:opacity .8s,transform 1s var(--ease)}
+.gain.in div{opacity:1;transform:none}
+.gain.in div:nth-child(2){transition-delay:.12s}.gain.in div:nth-child(3){transition-delay:.24s}.gain.in div:nth-child(4){transition-delay:.36s}
+.who2{margin-top:clamp(56px,7vw,96px)}
+.who2-g{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin-top:16px;border-top:1px solid var(--l)}
+.who2-g div{padding:22px 20px 22px 0;border-bottom:1px solid var(--l)}
+.who2-g div+div{padding-left:20px;border-left:1px solid var(--l)}
+.who2-g i{display:block;font-style:normal;color:var(--y);font-size:18px;margin-bottom:14px;transition:transform .6s var(--ease)}
+.who2-g div:hover i{transform:rotate(90deg) scale(1.3)}
+.who2-g b{display:block;font:700 22px/1.05 'RC',sans-serif;text-transform:uppercase;margin-bottom:6px}
+.who2-g span{color:var(--g);font-size:14px}
+.inside{margin-top:clamp(56px,7vw,96px)}
+.inside ul{list-style:none;margin:16px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:10px}
+.inside li{padding:12px 20px;border-radius:999px;border:1px solid rgba(248,242,230,.25);font:700 18px/1 'RC',sans-serif;text-transform:uppercase;transition:background .3s,color .3s}
+.inside li:hover{background:var(--y);color:var(--k);border-color:var(--y)}
+.inside[data-r] li{opacity:0;transform:scale(.8);transition:opacity .5s,transform .6s cubic-bezier(.3,1.5,.5,1),background .3s,color .3s}
+.inside.in li{opacity:1;transform:none}
+/* colors source */
+#colors{background:var(--iv);color:var(--k)}
+#colors .num-t,#colors .sh p,#colors .lab,#colors .pcap{color:#5e5d58}
+.src{display:grid;grid-template-columns:minmax(0,1fr) 80px minmax(0,1.3fr);gap:16px;align-items:stretch;margin-bottom:clamp(48px,6vw,80px)}
+.src>div:not(.src-ar){border-radius:28px;padding:28px;display:flex;flex-direction:column;gap:14px}
+.src-a{background:#fff;border:1px solid rgba(29,29,27,.1)}
+.src-b{background:var(--sv);color:var(--iv)}
+.src-b .lab{color:rgba(248,242,230,.6)!important}
+.src b{font:700 clamp(30px,3.4vw,48px)/1 'RC',sans-serif;text-transform:uppercase}
+.src p{margin:0;font-size:15px;opacity:.75}
+.src-sw{display:flex;gap:8px;margin-top:auto}
+.src-sw i{width:52px;height:52px;border-radius:50%;border:1px solid rgba(29,29,27,.12);transform:scale(0);transition:transform .6s cubic-bezier(.3,1.6,.5,1)}
+.src.in .src-sw i{transform:none}
+.src.in .src-a .src-sw i:nth-child(2){transition-delay:.1s}.src.in .src-a .src-sw i:nth-child(3){transition-delay:.2s}.src.in .src-a .src-sw i:nth-child(4){transition-delay:.3s}
+.src.in .src-b .src-sw i{transition-delay:.9s}.src.in .src-b .src-sw i:nth-child(n+5){transition-delay:1.3s}
+.src-ar{position:relative;align-self:center;height:3px;background:var(--k);transform:scaleX(0);transform-origin:0 50%;transition:transform .7s var(--ease) .5s}
+.src-ar::after{content:"";position:absolute;right:-2px;top:-7px;border:8px solid transparent;border-left:12px solid var(--k);border-right:0}
+.src.in .src-ar{transform:none}
+#colors .ft.b{border:1px solid rgba(29,29,27,.08)}
+.hier{margin-top:clamp(56px,7vw,96px);border-radius:28px;background:var(--sv);color:var(--iv);padding:clamp(22px,3vw,40px)}
+.hier .lab{color:rgba(248,242,230,.6)!important}
+.hr{display:grid;grid-template-columns:70px minmax(0,1fr) auto;gap:16px;align-items:baseline;padding:16px 0;border-bottom:1px solid rgba(248,242,230,.1)}
+.hr:last-child{border-bottom:0}
+.hr small{font:700 12px/1 'RC',sans-serif;color:var(--y);text-transform:uppercase;letter-spacing:.06em}
+.hr em{font-style:normal;font-size:13px;color:var(--g);white-space:nowrap}
+.h1x{font:700 clamp(36px,5vw,72px)/1 'RC',sans-serif;text-transform:uppercase}
+.h2x{font:700 clamp(24px,2.6vw,36px)/1 'RC',sans-serif;text-transform:uppercase}
+.h3x{font:700 20px/1 'RC',sans-serif;text-transform:uppercase}
+.lx{font:600 20px/1.3 'Manrope',sans-serif}.bx{font:400 16px/1.4 'Manrope',sans-serif}
+.hier[data-r] .hr{opacity:0;transform:translateX(-30px);transition:opacity .6s,transform .8s var(--ease)}
+.hier.in .hr{opacity:1;transform:none}
+.hier.in .hr:nth-child(3){transition-delay:.1s}.hier.in .hr:nth-child(4){transition-delay:.2s}.hier.in .hr:nth-child(5){transition-delay:.3s}.hier.in .hr:nth-child(6){transition-delay:.4s}
+/* rubricator */
+#rubrics{background:linear-gradient(180deg,var(--bg),var(--bg2))}
+.rb-tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:28px}
+.rb-tabs button{all:unset;cursor:pointer;padding:12px 20px;border-radius:999px;border:1px solid rgba(248,242,230,.25);font:700 17px/1 'RC',sans-serif;text-transform:uppercase;transition:background .3s,color .3s,border-color .3s}
+.rb-tabs button:hover{border-color:var(--ink)}
+.rb-tabs button[aria-selected="true"]{background:var(--y);color:var(--k);border-color:var(--y)}
+.rb-tabs button:focus-visible{outline:2px solid var(--y);outline-offset:3px}
+.rb-body{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,80px);align-items:center}
+.rb-vis{position:relative;height:clamp(420px,44vw,600px);display:grid;place-items:center;perspective:1400px}
+.rb-stack{position:relative;width:min(80%,400px);aspect-ratio:4/5}
+.rb-stack img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 40px 50px rgba(0,0,0,.55));transition:transform 1s var(--ease),opacity .6s}
+.rb-stack img.out{opacity:0;transform:translateX(-60px) rotate(-8deg) scale(.9)}
+.rb-stack img.in2{opacity:0;transform:translateX(60px) rotate(8deg) scale(.9)}
+.rb-stack img.b2{transform:translate(18%,6%) rotate(7deg) scale(.88);z-index:-1;opacity:.95}
+.rb-info h3{font:700 clamp(44px,5.6vw,80px)/.9 'RC',sans-serif;text-transform:uppercase;margin-bottom:18px}
+.rb-when{font-size:clamp(18px,1.6vw,22px);font-weight:300;line-height:1.4;margin:0 0 28px;color:var(--ink)}
+.rb-cols{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.rb-cols ul{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:8px}
+.rb-cols li{font-size:15px;padding-left:18px;position:relative;color:var(--g)}
+.rb-cols li::before{content:"";position:absolute;left:0;top:.55em;width:8px;height:8px;border-radius:50%;background:var(--y)}
+.rb-cols div:last-child li::before{background:transparent;border:2px solid var(--g);width:5px;height:5px}
+.rb-bar{height:3px;background:var(--l);border-radius:2px;margin-top:30px;overflow:hidden}
+.rb-bar i{display:block;height:100%;width:100%;background:var(--y);transform:scaleX(0);transform-origin:0 50%}
+.rb-bar i.run{transition:transform var(--dur,5s) linear;transform:scaleX(1)}
+.rb-info>*{transition:opacity .4s,transform .5s var(--ease)}
+.rb-info.sw>*:not(.rb-bar){opacity:0;transform:translateY(12px)}
+@media(max-width:1000px){.gain,.who2-g{grid-template-columns:repeat(2,minmax(0,1fr))}.who2-g div:nth-child(3){padding-left:0;border-left:0}}
+@media(max-width:900px){.rb-body,.src{grid-template-columns:1fr}.src-ar{width:3px;height:50px;justify-self:center;transform-origin:50% 0}.src-ar::after{right:-7px;top:auto;bottom:-2px;border:8px solid transparent;border-top:12px solid var(--k);border-bottom:0}.rb-vis{height:420px}}
+@media(max-width:600px){.gain,.who2-g{grid-template-columns:1fr}.who2-g div{padding-left:0!important;border-left:0!important}.hr{grid-template-columns:50px minmax(0,1fr)}.hr em{grid-column:2}.rb-cols{grid-template-columns:1fr}.inside li{font-size:15px}}
+@media(prefers-reduced-motion:reduce){.gain div,.inside li,.hier .hr,.src-sw i,.src-ar{opacity:1!important;transform:none!important;transition:none!important}}
 </style>
 <script>
 (()=>{let l='uk';
@@ -434,7 +521,7 @@ window.__lang=l; document.documentElement.lang=l;})();
 <div class="w">
 <a aria-label="KAMI — на головну" class="logo" data-tl="1" href="/"><svg aria-label="KAMI" fill="currentColor" height="22" role="img" viewbox="0 0 115 34" width="74"><path d="M20.1087 0L6.89764 14.3772H5.34273V0H0V34H5.34273V19.8663H6.89764L20.1087 34H27.1035L11.5121 17.0492L27.1035 0H20.1087Z"></path><path d="M64.6778 14.4287L57.7378 16.8479L50.8059 0H43.8122L29.9209 34H36.0399L47.4068 5.53709L52.5952 18.6418L46.3332 20.8267L47.9968 25.5955L54.4554 23.3431L58.6754 34H64.7955L59.6632 21.5264L66.3413 19.1975L64.6778 14.4287Z"></path><path d="M86.5063 21.6144L74.9462 0H68.6328V34H73.9755V8.64577L84.7102 28.7064H88.3528L99.0382 8.64577V34H104.381V0H98.0664L86.5063 21.6144Z"></path><path d="M114.823 0H109.48V34H114.823V0Z"></path></svg></a>
 <nav aria-label="Розділи кейсу" class="nav" data-tl="2">
-<a data-t="2" href="#task">задача</a><a data-t="3" href="#voice">голос</a><a data-t="4" href="#logo">логобук</a><a href="#instagram">Instagram</a><a data-t="6" href="#cards">маркетплейси</a><a data-t="7" href="#pages">брендбук</a>
+<a data-t="2" href="#task">задача</a><a data-t="3" href="#why">навіщо брендбук</a><a data-t="4" href="#logo">логобук</a><a data-t="5" href="#colors">кольори й шрифти</a><a data-t="6" href="#rubrics">рубрикатор</a><a data-t="7" href="#cards">маркетплейси</a>
 </nav>
 <div class="btns"><div class="lng" id="lng"><div class="lng-pill"><div aria-label="Мова / Language" class="lng-menu" id="lngMenu" role="menu"><button data-l="uk" lang="uk" role="menuitem" type="button">UA</button><button data-l="en" lang="en" role="menuitem" type="button">EN</button><button data-l="it" lang="it" role="menuitem" type="button">IT</button></div><button aria-controls="lngMenu" aria-expanded="false" aria-haspopup="true" class="lng-cur" id="lngCur" type="button">UA</button></div></div><a class="pill" data-t="9" href="/#works">← роботи</a><a class="pill f" data-t="10" href="https://t.me/designkami">зв’язатися</a></div>
 </div>
@@ -444,12 +531,12 @@ window.__lang=l; document.documentElement.lang=l;})();
 <h1 class="hmark"><span class="sr">Ringel</span><svg aria-hidden="true" class="rl" viewBox="0 0 640 293.5"><path class="r-sh" d="M320 0C155.218 0 24.9576 29.1837 0 35.1632V244.893C24.9576 250.917 155.218 280.101 320 280.101C484.782 280.101 615.042 250.917 640 244.938V35.2078C615.042 29.1837 484.782 0 320 0Z"/><path class="r-y" d="M212.117 275.949V289.425C100.587 281.17 19.1297 262.874 0 258.322V244.846C19.1297 249.442 100.542 267.738 212.117 275.949Z"/><path class="r-k" d="M639.997 244.846V258.322C620.867 262.874 539.455 281.214 427.88 289.425V275.949C539.455 267.693 620.867 249.398 639.997 244.846Z"/><path class="r-r" d="M319.951 280.016C281.825 280.016 245.612 278.454 212.069 275.955V289.431C245.612 291.885 281.825 293.492 319.951 293.492C358.077 293.492 394.29 291.93 427.834 289.431V275.955C394.29 278.409 358.077 280.016 319.951 280.016Z"/><path class="r-l" d="M148 147.619C150.314 146.726 152.093 146.057 153.917 145.209C164.105 140.702 169.176 132.447 167.842 122.585C166.729 113.884 161.48 108.618 153.873 105.271C144.664 101.211 134.832 100.006 124.867 99.8719C123.354 99.8719 121.886 99.7827 120.373 99.7827H64.3633V180.239H99.0637V150.787H116.992L135.811 180.239H170.867C162.325 168.101 152.716 154.312 148 147.619ZM132.029 131.733C130.516 137.668 126.29 140.881 120.373 141.238C119.617 141.327 118.193 141.327 116.547 141.372H99.0637V108.663C99.0637 108.663 114.857 108.663 117.526 108.752C126.646 108.975 131.807 113.482 132.83 122.63C133.141 125.62 132.83 128.788 132.029 131.688"/><path class="r-l" d="M204.294 117.584L215.015 116.647V180.235H185.876V137.754C185.876 127.267 193.884 118.476 204.294 117.584Z"/><path class="r-l" d="M217.131 99.4219C217.131 105.223 209.613 109.908 200.404 109.908C191.195 109.908 183.677 105.223 183.677 99.4219C183.677 93.6209 191.151 88.9354 200.404 88.9354C209.657 88.9354 217.131 93.6209 217.131 99.4219Z"/><path class="r-l" d="M291.927 168.721C291.927 166.4 292.016 163.723 291.927 161.001V139.939C291.927 131.371 284.987 124.41 276.401 124.41C267.815 124.41 260.875 131.371 260.875 139.939V180.234H231.646V143.687C231.646 128.203 244.147 115.619 259.629 115.619H292.995C308.387 115.619 320.889 128.069 320.978 143.464V146.364C320.978 161.403 321.022 180.234 321.022 180.234H291.927V168.721Z"/><path class="r-l" d="M396.542 122.49C392.939 120.75 390.714 119.099 386.399 117.76C379.459 115.663 372.03 115.127 364.867 116.02C358.194 116.912 350.587 118.787 345.204 122.936C341.022 126.149 338.174 130.746 336.706 135.833C334.26 144.623 334.304 153.459 337.018 162.25C339.42 170.103 344.714 175.28 352.322 177.913C355.703 179.117 359.217 180.01 362.732 180.456C374.832 181.973 386.577 181.973 396.32 171.308V180.233C396.631 191.032 389.068 196.297 380.304 197.011C371.763 197.681 363.266 196.788 355.035 194.155C354.057 193.798 353.3 193.575 352.811 193.308L351.031 192.638L347.739 205.668L350.364 206.516C350.898 206.65 351.921 206.962 352.855 207.275C364.956 210.666 377.457 211.559 389.958 210.8C398.722 210.22 407.13 208.123 414.693 203.303C421.189 199.198 425.548 188.533 425.593 180.501V116.778L396.676 122.49H396.542ZM396.142 157.296C395.92 168.631 381.639 176.708 371.763 171.04C369.004 169.479 367.225 166.712 366.157 163.678C362.954 154.619 363.31 143.731 366.024 134.583C367.581 129.318 371.54 125.435 377.012 124.543C382.929 123.561 389.958 124.766 394.273 129.184C396.498 131.504 396.275 135.386 396.275 138.421C396.186 144.713 396.275 151.005 396.142 157.296Z"/><path class="r-l" d="M501.253 161.852C500.274 164.931 498.717 167.831 496.181 169.884C493.334 172.115 489.686 173.052 486.172 173.052C469.578 173.052 469.889 151.321 469.889 151.321H531.549C531.46 150.428 531.46 149.447 531.416 148.554C531.06 144.493 530.615 140.522 529.191 136.684C527.768 132.936 525.543 129.054 522.518 126.243C519.359 123.476 515.934 121.468 512.063 120.04C495.247 113.837 477.897 113.882 461.081 119.594C442.841 125.752 435.367 145.386 443.597 162.878C447.779 171.669 455.164 176.221 464.15 178.541C478.297 182.2 492.578 182.156 506.858 178.987C513.887 177.426 520.383 174.346 525.321 168.724C528.035 165.645 529.948 162.075 530.793 157.568H502.321C502.232 158.639 502.009 159.889 501.342 161.897M486.127 124.368C502.81 124.368 502.41 142.798 502.41 142.798H469.8C469.8 142.798 469.489 124.368 486.083 124.368"/><path class="r-l" d="M564.853 92.5055L575.574 91.5684V180.235H546.435V112.675C546.435 102.189 554.443 93.4426 564.853 92.5055Z"/></svg></h1>
 <div class="w hb">
 <div class="hwave" aria-hidden="true"><svg viewBox="0 0 1440 400" preserveAspectRatio="none"><path class="fl" d="M0 150C380 40 1060 40 1440 150V400H0Z"/><path class="wv a" pathLength="1" stroke="#FFDD00" d="M-20 124C380 14 1060 14 1460 124"/><path class="wv b" pathLength="1" stroke="#1D1D1B" d="M-20 92C380 -18 1060 -18 1460 92"/><path class="wv c" pathLength="1" stroke="#A81815" d="M-20 60C380 -50 1060 -50 1460 60"/></svg></div>
-<div class="tags" data-r=""><span class="tag" data-t="11">візуальний стиль</span><span class="tag" data-t="12">брендбук</span><span class="tag" data-t="13">голос бренду</span><span class="tag" data-t="14">Instagram і соцмережі</span><span class="tag" data-t="15">маркетплейси</span></div>
+<div class="tags" data-r=""><span class="tag" data-t="11">брендбук</span><span class="tag" data-t="12">логобук</span><span class="tag" data-t="13">рубрикатор і шаблони</span><span class="tag" data-t="14">Instagram і соцмережі</span><span class="tag" data-t="15">маркетплейси</span></div>
 <p class="sub" data-r="" data-t="16">посуд із німецьким корінням · Україна · 2025</p>
 <div class="meta" data-r="">
 <div data-t="17"><small>Клієнт</small>Ringel, бренд посуду для кухні</div>
 <div data-t="18"><small>Сфера</small>Сковорідки, каструлі, кухонне приладдя</div>
-<div data-t="19"><small>Що зроблено</small>Візуальний стиль, брендбук, шаблони для соцмереж і маркетплейсів</div>
+<div data-t="19"><small>Що зроблено</small>Брендбук: логобук, графічна мова, шаблони за рубрикатором, картки для маркетплейсів</div>
 <div><small data-t="20">Дизайн</small>dnk13 \\ nastyakami</div>
 </div>
 </div>
@@ -459,71 +546,45 @@ window.__lang=l; document.documentElement.lang=l;})();
 <section class="pad" id="task">
 <div class="w">
 <div class="num-t" data-t="22">01 · Задача</div>
-<div class="sh"><h2 data-r="" data-t="a1">Бренд уже був. <mark class="rd">Системи&nbsp;— ні</mark></h2><p data-r="" data-t="a2">Ringel прийшов до мене зі своїм логотипом, продуктом і покупцями. Моя задача була не перемалювати знак, а зібрати навколо нього візуальну мову, яка однаково працює в Instagram, на сайті, у всіх соцмережах і на маркетплейсах.</p></div>
+<div class="sh"><h2 data-r="" data-t="a1">Бренд уже був. <mark class="rd">Системи&nbsp;— ні</mark></h2><p data-r="" data-t="a2">Ringel прийшов до мене зі своїм логотипом, упаковкою і покупцями. Задача була не робити ребрендинг, а зібрати брендбук: правила й шаблони, за якими бренд однаково виглядає в Instagram, на сайті, у соцмережах і на маркетплейсах.</p></div>
 <div class="ps">
 <div class="ps-r" data-r="fade"><i>01</i><div class="ps-b"><small data-t="a3">було</small><span data-t="a4">Кожен канал виглядав по-своєму, бренд впізнавали лише за логотипом у кутку</span></div><div class="ps-x"></div><div class="ps-a"><small data-t="a5">стало</small><span data-t="a6">Одна стилістика для всіх каналів</span><em data-t="a7">Кольори, шрифти, плашки й композиція однакові в Instagram, на сайті, у Facebook, TikTok і на маркетплейсах.</em></div></div>
-<div class="ps-r" data-r="fade"><i>02</i><div class="ps-b"><small data-t="a3">було</small><span data-t="a8">Рекламний глянець, якому покупець не вірить</span></div><div class="ps-x"></div><div class="ps-a"><small data-t="a5">стало</small><span data-t="a9">Чесний голос із реальних відгуків</span><em data-t="a10">Справжня кухня, живі люди й тексти, які звучать як порада подруги, а не як реклама.</em></div></div>
-<div class="ps-r" data-r="fade"><i>03</i><div class="ps-b"><small data-t="a3">було</small><span data-t="a11">Кожен макет збирали з нуля</span></div><div class="ps-x"></div><div class="ps-a"><small data-t="a5">стало</small><span data-t="a12">Брендбук і готові шаблони</span><em data-t="a13">Логобук, 7 рубрик, сторіс, обкладинки й картки: новий макет збирається за правилами, а не на відчуття.</em></div></div>
+<div class="ps-r" data-r="fade"><i>02</i><div class="ps-b"><small data-t="a3">було</small><span data-t="a8">Кожен макет збирали з нуля, і результат залежав від того, хто його робив</span></div><div class="ps-x"></div><div class="ps-a"><small data-t="a5">стало</small><span data-t="a9">Шаблони за рубрикатором</span><em data-t="a10">SMM обирає рубрику, підставляє фото й текст — і пост уже в стилі бренду.</em></div></div>
+<div class="ps-r" data-r="fade"><i>03</i><div class="ps-b"><small data-t="a3">було</small><span data-t="a11">Змінити упаковку під новий стиль — дорого й довго</span></div><div class="ps-x"></div><div class="ps-a"><small data-t="a5">стало</small><span data-t="a12">Стиль, побудований на упаковці</span><em data-t="a13">Кольори й шрифти взяли з коробок, що вже стоять на полицях. Підлаштувати соцмережі — швидше й дешевше.</em></div></div>
 <div class="ps-r" data-r="fade"><i>04</i><div class="ps-b"><small data-t="a3">було</small><span data-t="a14">Товар губився серед сотень карток на маркетплейсі</span></div><div class="ps-x"></div><div class="ps-a"><small data-t="a5">стало</small><span data-t="a15">Картки, що читаються за секунду</span><em data-t="a16">Велика назва, характеристики плитками й один жовтий акцент, помітні навіть у мініатюрі.</em></div></div>
 </div>
 </div>
 </section>
 
-<section class="pad" id="about" style="padding-top:0">
+<section class="pad" id="why" style="padding-top:0">
 <div class="w">
-<div class="num-t" data-t="a17">02 · Як я працювала</div>
-<p class="lead" data-r="" data-t="23">Я почала не з мудборду, а з відгуків покупців. Їхні слова стали <em>голосом бренду</em>, голос — правилами, а правила — шаблонами, з яких збирається будь-який макет.</p>
-<div class="proc" data-r="fade">
-<div><b data-t="a18">Аудиторія</b><p data-t="a19">портрети двох поколінь покупців і їхні інсайти з відгуків</p></div>
-<div style="transition-delay:.15s"><b data-t="a20">Голос</b><p data-t="a21">тон, меседжі, що кажемо і чого уникаємо</p></div>
-<div style="transition-delay:.3s"><b data-t="a22">Логобук</b><p data-t="a23">правила знака, кольори, шрифти, ієрархія</p></div>
-<div style="transition-delay:.45s"><b data-t="a24">Графічна мова</b><p data-t="a25">плашки, цінники, стрічки, триколор</p></div>
-<div style="transition-delay:.6s"><b data-t="a26">Шаблони</b><p data-t="a27">рубрики, сторіс, актуальне, обкладинки</p></div>
-<div style="transition-delay:.75s"><b data-t="a28">Маркетплейси</b><p data-t="a29">картки товару й інфографіка</p></div>
+<div class="num-t" data-t="w1">02 · Навіщо брендбук</div>
+<div class="sh"><h2 data-r="" data-t="w2">Інструкція, <mark>а не красива презентація</mark></h2><p data-r="" data-t="w3">Брендбук потрібен, щоб бренд виглядав однаково, хто б не робив макет: дизайнер у штаті, фрилансер, SMM-ниця чи друкарня. Відкрив, подивився правила, взяв шаблон — і макет уже в стилі.</p></div>
+<div class="gain" data-r="">
+<div><b data-t="w4">Впізнаваність</b><p data-t="w5">Пост, сторіс, картку й упаковку видно як одного бренду ще до того, як прочитали назву.</p></div>
+<div><b data-t="w6">Швидкість</b><p data-t="w7">Новий пост збирається з готового шаблону за кілька хвилин, а не малюється з нуля.</p></div>
+<div><b data-t="w8">Економія</b><p data-t="w9">Менше правок, менше годин дизайнера і жодних «переробіть, бо не схоже на нас».</p></div>
+<div><b data-t="w10">Незалежність</b><p data-t="w11">Бренд не прив’язаний до однієї людини: правила зрозумілі будь-кому в команді.</p></div>
 </div>
-<div class="lnk" data-r=""><a class="pill" href="https://ringel.ua/" rel="noopener" target="_blank">ringel.ua ↗</a><a class="pill" href="https://www.instagram.com/ringel_ua/" rel="noopener" target="_blank">@ringel_ua ↗</a></div>
-</div>
-</section>
-
-<section class="pad" id="voice">
-<div class="w">
-<div class="num-t" data-t="33">03 · Голос бренду</div>
-<div class="sh"><h2 data-r="" data-t="34">Сковорідка як сковорідка&nbsp;— <mark>але класна</mark></h2><p data-r="" data-t="35">Головний інсайт із відгуків: людям не потрібен «революційний» посуд. Їм треба, щоб служило роками, не пригорало і коштувало чесно. Тому Ringel говорить як подруга на кухні, а не як телевізійна реклама.</p></div>
-<div class="ins">
-<div class="venn" data-r="fade"><i class="c1"><span data-t="36">Піклувальник</span></i><i class="c2"><span data-t="37">Бунтар проти фальші</span></i><i class="c3"><span data-t="38">Блазень</span></i></div>
-<div data-r="">
-<div class="lab" data-t="39">Комунікаційний образ</div>
-<p class="who" data-t="40" style="margin-top:14px"><b>Нормальна доросла людина з досвідом</b>, яка нарешті говорить чесно. Робота, діти, старі сковорідки, нові борщі. Читає, порівнює, але рекламі не піддається.</p>
-<div class="hw"><span data-t="41">просто і коротко</span><span data-t="42">з гумором або з утомою, але точно</span><span data-t="43">хвалить лише заслужене</span><span data-t="44">жартує над собою</span></div>
-<p class="quote-big" data-t="45">«Не блищить — та й добре.<span>Головне, щоб не горіло»</span></p>
+<div class="who2">
+<div class="lab" data-t="w12">Хто користується брендбуком</div>
+<div class="who2-g" data-r="">
+<div><i>✦</i><b data-t="w13">Дизайнери</b><span data-t="w14">макети, обкладинки, соцмережі</span></div>
+<div><i>✦</i><b data-t="w15">Друкарні й виробництво</b><span data-t="w16">метал, пластик, текстиль, картон</span></div>
+<div><i>✦</i><b data-t="w17">Маркетологи і SMM</b><span data-t="w18">пости, відео, банери</span></div>
+<div><i>✦</i><b data-t="w19">Партнери й інфлюенсери</b><span data-t="w20">спільний контент і колаборації</span></div>
 </div>
 </div>
-</div>
-<div class="mq" aria-label="Приклади голосу бренду" data-tl="mq"><div class="mq-t" id="mqT">
-<p><small data-t="46">чесний</small><span data-t="47">«Покриття не вічне. Але два роки точно витримає»</span></p>
-<p><small data-t="48">свій</small><span data-t="49">«Не в студії зняли. На власній кухні. І кіт ззаду пробіг — ну і нехай»</span></p>
-<p><small data-t="50">простий</small><span data-t="51">«Так, це просто сковорідка. Вона смажить. І не дратує»</span></p>
-<p><small data-t="52">з легкою іронією</small><span data-t="53">«Купила ще одну. Перша ще ціла, просто другій теж захотілось»</span></p>
-<p><small data-t="54">відповідь на коментар</small><span data-t="55">«Так, іноді гріється ручка. Якщо на газі і довго. Ми попередили»</span></p>
-<p><small data-t="56">абсурдна чесність</small><span data-t="57">«Не горить. Ну майже. Якщо не лишити на годину»</span></p>
-</div></div>
-<div class="w">
-<div class="avoid">
-<h3 data-r="" data-t="58">Чого ми<br/>уникаємо</h3>
-<ul data-r="">
-<li><div><b data-t="59">Пафосу</b><span data-t="60">«ідеальна», «найкраща», «революційна»</span></div></li>
-<li><div><b data-t="61">Глянцевих студійних фото</b><span data-t="62">справжня кухня переконує більше</span></div></li>
-<li><div><b data-t="63">Обіцянок, яких не виконати</b><span data-t="64">«ніколи не пригорить» — так не буває</span></div></li>
-<li><div><b data-t="65">Штучних англомовних слоганів</b><span data-t="66">«non-stick excellence» — дякую, ні</span></div></li>
-<li><div><b data-t="67">Агресивних слів</b><span data-t="68">і всього, що пов’язано з війною чи насиллям</span></div></li>
-</ul>
+<div class="inside" data-r="">
+<div class="lab" data-t="w21">Що всередині</div>
+<ul><li data-t="w22">логобук</li><li data-t="w23">кольори і пропорції</li><li data-t="w24">шрифти й ієрархія</li><li data-t="w25">графічні елементи</li><li data-t="w26">рубрикатор</li><li data-t="w27">шаблони постів</li><li data-t="w28">сторіс і актуальне</li><li data-t="w29">обкладинки Reels і товарів</li><li data-t="w30">картки для маркетплейсів</li><li data-t="w31">поради для дизайнерів</li></ul>
 </div>
 </div>
 </section>
 
 <section class="pad" id="logo">
 <div class="w">
-<div class="num-t" data-t="73">04 · Логобук</div>
+<div class="num-t" data-t="73">03 · Логобук</div>
 <div class="sh"><h2 data-r="" data-t="74">Щит і <mark>три смуги</mark></h2><p data-r="" data-t="75">Логотип у бренду вже був. Я зібрала для нього правила: версії, захисне поле, фони й заборони, щоб Ringel виглядав однаково на коробці, в рекламі й у сторіс.</p></div>
 <div class="lstage">
 <div class="lbox" data-r="scale" data-v="color" id="lbox"><svg aria-label="Логотип Ringel" class="rl" role="img" viewBox="0 0 640 293.5"><path class="r-sh" d="M320 0C155.218 0 24.9576 29.1837 0 35.1632V244.893C24.9576 250.917 155.218 280.101 320 280.101C484.782 280.101 615.042 250.917 640 244.938V35.2078C615.042 29.1837 484.782 0 320 0Z"/><path class="r-y" d="M212.117 275.949V289.425C100.587 281.17 19.1297 262.874 0 258.322V244.846C19.1297 249.442 100.542 267.738 212.117 275.949Z"/><path class="r-k" d="M639.997 244.846V258.322C620.867 262.874 539.455 281.214 427.88 289.425V275.949C539.455 267.693 620.867 249.398 639.997 244.846Z"/><path class="r-r" d="M319.951 280.016C281.825 280.016 245.612 278.454 212.069 275.955V289.431C245.612 291.885 281.825 293.492 319.951 293.492C358.077 293.492 394.29 291.93 427.834 289.431V275.955C394.29 278.409 358.077 280.016 319.951 280.016Z"/><path class="r-l" d="M148 147.619C150.314 146.726 152.093 146.057 153.917 145.209C164.105 140.702 169.176 132.447 167.842 122.585C166.729 113.884 161.48 108.618 153.873 105.271C144.664 101.211 134.832 100.006 124.867 99.8719C123.354 99.8719 121.886 99.7827 120.373 99.7827H64.3633V180.239H99.0637V150.787H116.992L135.811 180.239H170.867C162.325 168.101 152.716 154.312 148 147.619ZM132.029 131.733C130.516 137.668 126.29 140.881 120.373 141.238C119.617 141.327 118.193 141.327 116.547 141.372H99.0637V108.663C99.0637 108.663 114.857 108.663 117.526 108.752C126.646 108.975 131.807 113.482 132.83 122.63C133.141 125.62 132.83 128.788 132.029 131.688"/><path class="r-l" d="M204.294 117.584L215.015 116.647V180.235H185.876V137.754C185.876 127.267 193.884 118.476 204.294 117.584Z"/><path class="r-l" d="M217.131 99.4219C217.131 105.223 209.613 109.908 200.404 109.908C191.195 109.908 183.677 105.223 183.677 99.4219C183.677 93.6209 191.151 88.9354 200.404 88.9354C209.657 88.9354 217.131 93.6209 217.131 99.4219Z"/><path class="r-l" d="M291.927 168.721C291.927 166.4 292.016 163.723 291.927 161.001V139.939C291.927 131.371 284.987 124.41 276.401 124.41C267.815 124.41 260.875 131.371 260.875 139.939V180.234H231.646V143.687C231.646 128.203 244.147 115.619 259.629 115.619H292.995C308.387 115.619 320.889 128.069 320.978 143.464V146.364C320.978 161.403 321.022 180.234 321.022 180.234H291.927V168.721Z"/><path class="r-l" d="M396.542 122.49C392.939 120.75 390.714 119.099 386.399 117.76C379.459 115.663 372.03 115.127 364.867 116.02C358.194 116.912 350.587 118.787 345.204 122.936C341.022 126.149 338.174 130.746 336.706 135.833C334.26 144.623 334.304 153.459 337.018 162.25C339.42 170.103 344.714 175.28 352.322 177.913C355.703 179.117 359.217 180.01 362.732 180.456C374.832 181.973 386.577 181.973 396.32 171.308V180.233C396.631 191.032 389.068 196.297 380.304 197.011C371.763 197.681 363.266 196.788 355.035 194.155C354.057 193.798 353.3 193.575 352.811 193.308L351.031 192.638L347.739 205.668L350.364 206.516C350.898 206.65 351.921 206.962 352.855 207.275C364.956 210.666 377.457 211.559 389.958 210.8C398.722 210.22 407.13 208.123 414.693 203.303C421.189 199.198 425.548 188.533 425.593 180.501V116.778L396.676 122.49H396.542ZM396.142 157.296C395.92 168.631 381.639 176.708 371.763 171.04C369.004 169.479 367.225 166.712 366.157 163.678C362.954 154.619 363.31 143.731 366.024 134.583C367.581 129.318 371.54 125.435 377.012 124.543C382.929 123.561 389.958 124.766 394.273 129.184C396.498 131.504 396.275 135.386 396.275 138.421C396.186 144.713 396.275 151.005 396.142 157.296Z"/><path class="r-l" d="M501.253 161.852C500.274 164.931 498.717 167.831 496.181 169.884C493.334 172.115 489.686 173.052 486.172 173.052C469.578 173.052 469.889 151.321 469.889 151.321H531.549C531.46 150.428 531.46 149.447 531.416 148.554C531.06 144.493 530.615 140.522 529.191 136.684C527.768 132.936 525.543 129.054 522.518 126.243C519.359 123.476 515.934 121.468 512.063 120.04C495.247 113.837 477.897 113.882 461.081 119.594C442.841 125.752 435.367 145.386 443.597 162.878C447.779 171.669 455.164 176.221 464.15 178.541C478.297 182.2 492.578 182.156 506.858 178.987C513.887 177.426 520.383 174.346 525.321 168.724C528.035 165.645 529.948 162.075 530.793 157.568H502.321C502.232 158.639 502.009 159.889 501.342 161.897M486.127 124.368C502.81 124.368 502.41 142.798 502.41 142.798H469.8C469.8 142.798 469.489 124.368 486.083 124.368"/><path class="r-l" d="M564.853 92.5055L575.574 91.5684V180.235H546.435V112.675C546.435 102.189 554.443 93.4426 564.853 92.5055Z"/></svg><div class="zone"></div>
@@ -532,6 +593,18 @@ window.__lang=l; document.documentElement.lang=l;})();
 <div class="lnote"><i>1</i><b data-t="81">Форма щита</b><p data-t="82">Захист, стабільність, довговічність. Силует нагадує емблему техніки чи інструмента, якому довіряють.</p></div>
 <div class="lnote"><i>2</i><b data-t="83">Три кольори</b><p data-t="84">Чорний, червоний, жовтий — кольори німецького прапора, відсилка до коріння бренду.</p><div class="tri"><i style="background:#1D1D1B"></i><i style="background:#A81815"></i><i style="background:#FFDE14"></i></div></div>
 </div>
+</div>
+</div>
+</section>
+
+<section class="pad" id="colors">
+<div class="w">
+<div class="num-t" data-t="k1">04 · Кольори й шрифти</div>
+<div class="sh"><h2 data-r="" data-t="k2">Не вигадували&nbsp;— <mark>взяли з упаковки</mark></h2><p data-r="" data-t="k3">Кольори й шрифти ми взяли з упаковки, яка вже стоїть на полицях. Передрукувати пакування — дорого й довго, а підлаштувати під нього соцмережі — швидко й дешево. Так покупець бачить ту саму коробку в магазині й у стрічці.</p></div>
+<div class="src" data-r="">
+<div class="src-a"><span class="lab" data-t="k4">упаковка</span><b data-t="k5">уже є</b><div class="src-sw"><i style="background:#FFDD00"></i><i style="background:#A81815"></i><i style="background:#1D1D1B"></i><i style="background:#F8F2E6"></i></div></div>
+<div class="src-ar" aria-hidden="true"></div>
+<div class="src-b"><span class="lab" data-t="k6">соцмережі, сайт, маркетплейси</span><b data-t="k7">підлаштували</b><div class="src-sw"><i style="background:#FFDD00"></i><i style="background:#A81815"></i><i style="background:#1D1D1B"></i><i style="background:#F8F2E6"></i><i style="background:#2F303A"></i><i style="background:#67703F"></i></div><p data-t="k8">До кольорів упаковки додали темний Steel Void як фон для стрічки й оливковий для іміджевих плашок.</p></div>
 </div>
 <div class="pal">
 <div class="lab" data-t="85">Палітра · натисніть, щоб скопіювати HEX</div>
@@ -549,8 +622,16 @@ window.__lang=l; document.documentElement.lang=l;})();
 <p class="pcap" data-t="86">Пропорції в макеті: темна основа, кремовий для тексту, жовтий — для головного, червоний — для знижки й акценту.</p>
 </div>
 <div class="fts">
-<div class="ft a" data-r=""><div class="aa">Aa</div><div><b>DIN Pro Condensed</b><p data-t="87">Заголовки, рубрики, ціни, поліграфія. Дає впізнаваність у стрічці.</p></div><div class="abc">АБВГҐДЕЄЖЗИІЇЙКЛМНОПРСТУФХЦЧШЩЬЮЯ 0123456789 ! ? № % &amp; @</div></div>
-<div class="ft b" data-r=""><div class="aa">Aa</div><div><b>Manrope</b><p data-t="88">Великі блоки тексту: описи, характеристики, інструкції, поради.</p></div><div class="abc">абвгґдеєжзиіїйклмнопрстуфхцчшщьюя 0123456789 ! ? № % &amp; @</div></div>
+<div class="ft a" data-r=""><div class="aa">Aa</div><div><b>DIN Pro Condensed</b><p data-t="87">Вузький шрифт з упаковки. Довга назва товару вміщується в одну плашку й читається навіть у мініатюрі, а пост і коробка виглядають однією родиною.</p></div><div class="abc">АБВГҐДЕЄЖЗИІЇЙКЛМНОПРСТУФХЦЧШЩЬЮЯ 0123456789 ! ? № % &amp; @</div></div>
+<div class="ft b" data-r=""><div class="aa">Aa</div><div><b>Manrope</b><p data-t="88">Для описів, характеристик і порад: чітка кирилиця, яка добре читається дрібним кеглем на телефоні.</p></div><div class="abc">абвгґдеєжзиіїйклмнопрстуфхцчшщьюя 0123456789 ! ? № % &amp; @</div></div>
+</div>
+<div class="hier" data-r="">
+<div class="lab" data-t="k9">Ієрархія тексту</div>
+<div class="hr"><small>H1</small><span class="h1x" data-t="k10">Заголовок слайду</span><em>DIN Pro Cond Bold · 96</em></div>
+<div class="hr"><small>H2</small><span class="h2x" data-t="k11">Підзаголовок блоку</span><em>DIN Pro Cond Bold · 44</em></div>
+<div class="hr"><small>H3</small><span class="h3x" data-t="k12">Плашка / рубрика</span><em>DIN Pro Cond Bold · 28</em></div>
+<div class="hr"><small>Lead</small><span class="lx" data-t="k13">Головна думка абзацу</span><em>Manrope SemiBold · 28</em></div>
+<div class="hr"><small>Body</small><span class="bx" data-t="k14">Основний текст поста, опис товару, порада</span><em>Manrope Regular · 20</em></div>
 </div>
 </div>
 </section>
@@ -568,9 +649,28 @@ window.__lang=l; document.documentElement.lang=l;})();
 </div>
 </section>
 
-<section class="pad" id="instagram">
+<section class="pad" id="rubrics">
 <div class="w">
-<div class="num-t" data-t="94">06 · Instagram і соцмережі</div>
+<div class="num-t" data-t="r1">06 · Рубрикатор і шаблони</div>
+<div class="sh"><h2 data-r="" data-t="r2">Рубрикатор, за яким <mark>живе Instagram</mark></h2><p data-r="" data-t="r3">Рубрикатор — це список тем, про які бренд говорить регулярно. Для кожної рубрики я зробила свій шаблон, і зараз Instagram Ringel ведеться саме за ним: SMM обирає рубрику, підставляє фото й текст — і пост готовий.</p></div>
+<div class="rb" id="rb">
+<div class="rb-tabs" role="tablist" id="rbTabs"></div>
+<div class="rb-body">
+<div class="rb-vis"><div class="rb-stack" id="rbStack"></div></div>
+<div class="rb-info">
+<h3 id="rbName"></h3>
+<p class="rb-when" id="rbWhen"></p>
+<div class="rb-cols"><div><span class="lab" data-t="r4">змінюється</span><ul id="rbChg"></ul></div><div><span class="lab" data-t="r5">завжди однаково</span><ul id="rbFix"></ul></div></div>
+<div class="rb-bar"><i id="rbBar"></i></div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="pad" id="instagram" style="padding-top:clamp(40px,5vw,70px)">
+<div class="w">
+<div class="num-t" data-t="94">Instagram зараз</div>
 <div class="feed">
 <div class="cols" data-r="fade" aria-hidden="true">
 <div class="col"><img alt="" loading="lazy" src="img/p-feed1.webp" width="720" height="900"/><img alt="" loading="lazy" src="img/p-feed4.webp" width="720" height="900"/><img alt="" loading="lazy" src="img/p-feed7.webp" width="720" height="900"/><img alt="" loading="lazy" src="img/p-feed1.webp" width="720" height="900"/><img alt="" loading="lazy" src="img/p-feed4.webp" width="720" height="900"/><img alt="" loading="lazy" src="img/p-feed7.webp" width="720" height="900"/></div>
@@ -578,18 +678,13 @@ window.__lang=l; document.documentElement.lang=l;})();
 <div class="col s"><img alt="" loading="lazy" src="img/p-feed3.webp" width="720" height="900"/><img alt="" loading="lazy" src="img/p-feed6.webp" width="720" height="900"/><img alt="" loading="lazy" src="img/p-feed9.webp" width="720" height="900"/><img alt="" loading="lazy" src="img/p-feed3.webp" width="720" height="900"/><img alt="" loading="lazy" src="img/p-feed6.webp" width="720" height="900"/><img alt="" loading="lazy" src="img/p-feed9.webp" width="720" height="900"/></div>
 </div>
 <div>
-<h2 data-r="" data-t="95">Рубрики, які <mark>впізнаються</mark> в стрічці</h2>
-<p class="about-p" data-r="" data-t="96">Один формат, одна логіка: фото на весь кадр, логотип у лівому верхньому куті, короткий заголовок великими літерами. Змінюються тільки фото й колір плашки, тому стрічка виглядає цілісною, навіть коли пости роблять різні люди.</p>
-<ul class="anat" data-r="">
-<li data-t="c1">Рецепт: герой кадру — страва в посуді Ringel</li>
-<li data-t="c2">Добірка і товар: продукт у центрі, назва на плашці</li>
-<li data-t="c3">Порада: короткий текст і фото процесу</li>
-<li data-t="c4">UGC: справжня людина, бренд лише обрамлює</li>
-<li data-t="c5">Слоган і ціна: один акцент на кадр</li>
-</ul>
+<h2 data-r="" data-t="95">Рубрики різні&nbsp;— <mark>стрічка одна</mark></h2>
+<p class="about-p" data-r="" data-t="96">Рецепт, товар, порада, UGC, ціна — рубрики різні, але логотип, шрифт і плашки завжди на своїх місцях. Тому стрічка виглядає цілісною, навіть коли пости роблять різні люди.</p>
+
 </div>
 </div>
-<div class="rules" data-r="">
+<div class="lab" style="margin-top:clamp(64px,8vw,110px)" data-t="r6">8 правил із брендбука для дизайнерів</div>
+<div class="rules" data-r="" style="margin-top:18px">
 <div><b data-t="104">Один герой у кадрі</b><p data-t="105">Товар або страва — головне. Усе інше працює на нього.</p></div>
 <div><b data-t="106">Один акцент на макет</b><p data-t="107">Слоган, ціна чи плашка — не все одразу.</p></div>
 <div><b data-t="108">Колір має сенс</b><p data-t="109">Жовтий — те, що треба помітити. Червоний — знижка.</p></div>
@@ -604,8 +699,8 @@ window.__lang=l; document.documentElement.lang=l;})();
 
 <section class="pad" id="every" style="padding-top:0">
 <div class="w">
-<div class="num-t" data-t="d1">07 · Одна стилістика всюди</div>
-<div class="sh"><h2 data-r="" data-t="d2">Пост, сторіс, картка&nbsp;— <mark>одна мова</mark></h2><p data-r="" data-t="d3">Той самий набір кольорів, шрифтів і плашок розкладається на будь-який формат: квадрат для стрічки, вертикаль для сторіс і Reels, картку для маркетплейсу чи банер для сайту.</p></div>
+<div class="num-t" data-t="d1">07 · Сторіс, Reels, банери</div>
+<div class="sh"><h2 data-r="" data-t="d2">Пост, сторіс, картка&nbsp;— <mark>одна мова</mark></h2><p data-r="" data-t="d3">Шаблони є не лише для стрічки. Той самий набір кольорів, шрифтів і плашок розкладається на вертикаль для сторіс і Reels, обкладинки товарів, картки для маркетплейсу й банери для сайту.</p></div>
 <div class="fan" data-r="fade" id="fan">
 <div class="fc"><img alt="" loading="lazy" src="img/p-rc1.webp" width="720" height="1280"/><span data-t="d4">обкладинка Reels</span></div>
 <div class="fc"><img alt="" loading="lazy" src="img/p-feed9.webp" width="720" height="900"/><span data-t="d5">пост зі знижкою</span></div>
@@ -643,54 +738,13 @@ window.__lang=l; document.documentElement.lang=l;})();
 </div>
 </section>
 
-<section class="pad" id="metrics">
-<div class="w">
-<div class="num-t" data-t="128">09 · Метрики</div>
-<div class="sh"><h2 data-r="" data-t="129">Успіх&nbsp;— коли пишуть <mark>«я така ж»</mark></h2><p data-r="" data-t="130">Брендбук закладає не лише вигляд, а й те, як міряти результат: довіру, збереження і відгуки, які люди пишуть самі.</p></div>
-<div class="mt">
-<div class="er" data-r=""><div class="lab">ER · engagement rate</div><b>6–12%</b><div class="scale"><i></i></div><div class="ticks"><span>0%</span><span>6%</span><span>12%</span><span>20%</span></div><p data-t="131">Орієнтир залученості: реакції, збереження й коментарі від «своєї» аудиторії, без накрутки.</p></div>
-<div class="succ" data-r="">
-<div><b data-t="132">Невелике, але глибоке ядро аудиторії</b><span data-t="133">«Я купила — і я задоволена»</span></div>
-<div><b data-t="134">Жінки під постом пишуть одна одній</b><span data-t="135">«Я така ж, це правда»</span></div>
-<div><b data-t="136">UGC поза офіційними кампаніями</b><span data-t="137">люди знімають і тегають самі</span></div>
-<div><b data-t="138">Інфлюенсери знімають друге відео без запиту</b><span data-t="139">бо продукт справді сподобався</span></div>
-<div><b data-t="140">Повертаються через 3–6 місяців</b><span data-t="141">нові покупки</span></div>
-<div><b data-t="142">UGC і органіка ростуть швидше за рекламу</b><span data-t="143">довіра працює сама</span></div>
-</div>
-</div>
-</div>
-</section>
-
-<section class="pad" id="pages">
-<div class="w">
-<div class="num-t" data-t="f1">10 · Сторінки брендбука</div>
-<div class="sh"><h2 data-r="" data-t="f2">Усе це&nbsp;— <mark>в одному документі</mark></h2><p data-r="" data-t="f3">Брендбук на 59 сторінок: від портрета клієнта до порад для дизайнерів. Кілька розворотів — натисніть, щоб розгорнути.</p></div>
-</div>
-<div class="rail" id="rail" data-r="fade">
-<figure class="sl"><div class="ph"><img alt="" height="900" loading="lazy" src="img/insights.webp" width="1600"/></div><figcaption data-t="69">Ключові інсайти: що покупці пишуть у відгуках і що за цим стоїть</figcaption></figure>
-<figure class="sl"><div class="ph"><img alt="" height="900" loading="lazy" src="img/how-ringel-sounds.webp" width="1600"/></div><figcaption data-t="71">Як звучить Ringel у різних ситуаціях і чому це працює для двох поколінь</figcaption></figure>
-<figure class="sl"><div class="ph"><img alt="" height="900" loading="lazy" src="img/platforms.webp" width="1600"/></div><figcaption data-t="72">Кожна платформа має свою роль: сайт, Facebook, YouTube, Instagram, TikTok</figcaption></figure>
-<figure class="sl"><div class="ph"><img alt="" height="900" loading="lazy" src="img/logo-versions.webp" width="1600"/></div><figcaption data-t="89">Версії логотипа: кольорова, чорна й біла — для металу, пластику, текстилю й картону</figcaption></figure>
-<figure class="sl"><div class="ph"><img alt="" height="900" loading="lazy" src="img/logo-backgrounds.webp" width="1600"/></div><figcaption data-t="91">Фони і заборони: що можна, а що ламає знак</figcaption></figure>
-<figure class="sl"><div class="ph"><img alt="" height="900" loading="lazy" src="img/hierarchy.webp" width="1600"/></div><figcaption data-t="93">Ієрархія тексту: від заголовка слайду до підпису</figcaption></figure>
-<figure class="sl"><div class="ph"><img alt="" height="900" loading="lazy" src="img/rubrics.webp" width="1600"/></div><figcaption data-t="97">Готові рубрики: рецепт, добірка, товар, порада, UGC, слоган, ціна</figcaption></figure>
-<figure class="sl"><div class="ph"><img alt="" height="900" loading="lazy" src="img/stories.webp" width="1600"/></div><figcaption data-t="102">Stories: однакова структура, змінюються лише колір і фото</figcaption></figure>
-<figure class="sl"><div class="ph"><img alt="" height="900" loading="lazy" src="img/highlights-profile.webp" width="1600"/></div><figcaption data-t="103">Актуальне і профіль: обкладинки хайлайтів у стилі бренду</figcaption></figure>
-<figure class="sl"><div class="ph"><img alt="" height="900" loading="lazy" src="img/card-infographics.webp" width="1600"/></div><figcaption data-t="124">Інфографіка карток: розміри, основна інформація, макет із полосою, мірний знак</figcaption></figure>
-<figure class="sl"><div class="ph"><img alt="" height="900" loading="lazy" src="img/series.webp" width="1600"/></div><figcaption data-t="127">Серії продукції: плашка — це підпис серії, а не окрема картинка</figcaption></figure>
-</div>
-<div class="w">
-<div class="rctl"><div class="prog"><i id="prog"></i></div><div class="arrs"><button aria-label="Назад" data-tl="pv" id="rPrev" type="button">←</button><button aria-label="Далі" data-tl="nx" id="rNext" type="button">→</button></div></div>
-</div>
-</section>
-
 <section class="pad result" id="result">
 <svg aria-hidden="true" class="rl rmark" viewBox="0 0 640 293.5"><path class="r-sh" d="M320 0C155.218 0 24.9576 29.1837 0 35.1632V244.893C24.9576 250.917 155.218 280.101 320 280.101C484.782 280.101 615.042 250.917 640 244.938V35.2078C615.042 29.1837 484.782 0 320 0Z"/><path class="r-y" d="M212.117 275.949V289.425C100.587 281.17 19.1297 262.874 0 258.322V244.846C19.1297 249.442 100.542 267.738 212.117 275.949Z"/><path class="r-k" d="M639.997 244.846V258.322C620.867 262.874 539.455 281.214 427.88 289.425V275.949C539.455 267.693 620.867 249.398 639.997 244.846Z"/><path class="r-r" d="M319.951 280.016C281.825 280.016 245.612 278.454 212.069 275.955V289.431C245.612 291.885 281.825 293.492 319.951 293.492C358.077 293.492 394.29 291.93 427.834 289.431V275.955C394.29 278.409 358.077 280.016 319.951 280.016Z"/><path class="r-l" d="M148 147.619C150.314 146.726 152.093 146.057 153.917 145.209C164.105 140.702 169.176 132.447 167.842 122.585C166.729 113.884 161.48 108.618 153.873 105.271C144.664 101.211 134.832 100.006 124.867 99.8719C123.354 99.8719 121.886 99.7827 120.373 99.7827H64.3633V180.239H99.0637V150.787H116.992L135.811 180.239H170.867C162.325 168.101 152.716 154.312 148 147.619ZM132.029 131.733C130.516 137.668 126.29 140.881 120.373 141.238C119.617 141.327 118.193 141.327 116.547 141.372H99.0637V108.663C99.0637 108.663 114.857 108.663 117.526 108.752C126.646 108.975 131.807 113.482 132.83 122.63C133.141 125.62 132.83 128.788 132.029 131.688"/><path class="r-l" d="M204.294 117.584L215.015 116.647V180.235H185.876V137.754C185.876 127.267 193.884 118.476 204.294 117.584Z"/><path class="r-l" d="M217.131 99.4219C217.131 105.223 209.613 109.908 200.404 109.908C191.195 109.908 183.677 105.223 183.677 99.4219C183.677 93.6209 191.151 88.9354 200.404 88.9354C209.657 88.9354 217.131 93.6209 217.131 99.4219Z"/><path class="r-l" d="M291.927 168.721C291.927 166.4 292.016 163.723 291.927 161.001V139.939C291.927 131.371 284.987 124.41 276.401 124.41C267.815 124.41 260.875 131.371 260.875 139.939V180.234H231.646V143.687C231.646 128.203 244.147 115.619 259.629 115.619H292.995C308.387 115.619 320.889 128.069 320.978 143.464V146.364C320.978 161.403 321.022 180.234 321.022 180.234H291.927V168.721Z"/><path class="r-l" d="M396.542 122.49C392.939 120.75 390.714 119.099 386.399 117.76C379.459 115.663 372.03 115.127 364.867 116.02C358.194 116.912 350.587 118.787 345.204 122.936C341.022 126.149 338.174 130.746 336.706 135.833C334.26 144.623 334.304 153.459 337.018 162.25C339.42 170.103 344.714 175.28 352.322 177.913C355.703 179.117 359.217 180.01 362.732 180.456C374.832 181.973 386.577 181.973 396.32 171.308V180.233C396.631 191.032 389.068 196.297 380.304 197.011C371.763 197.681 363.266 196.788 355.035 194.155C354.057 193.798 353.3 193.575 352.811 193.308L351.031 192.638L347.739 205.668L350.364 206.516C350.898 206.65 351.921 206.962 352.855 207.275C364.956 210.666 377.457 211.559 389.958 210.8C398.722 210.22 407.13 208.123 414.693 203.303C421.189 199.198 425.548 188.533 425.593 180.501V116.778L396.676 122.49H396.542ZM396.142 157.296C395.92 168.631 381.639 176.708 371.763 171.04C369.004 169.479 367.225 166.712 366.157 163.678C362.954 154.619 363.31 143.731 366.024 134.583C367.581 129.318 371.54 125.435 377.012 124.543C382.929 123.561 389.958 124.766 394.273 129.184C396.498 131.504 396.275 135.386 396.275 138.421C396.186 144.713 396.275 151.005 396.142 157.296Z"/><path class="r-l" d="M501.253 161.852C500.274 164.931 498.717 167.831 496.181 169.884C493.334 172.115 489.686 173.052 486.172 173.052C469.578 173.052 469.889 151.321 469.889 151.321H531.549C531.46 150.428 531.46 149.447 531.416 148.554C531.06 144.493 530.615 140.522 529.191 136.684C527.768 132.936 525.543 129.054 522.518 126.243C519.359 123.476 515.934 121.468 512.063 120.04C495.247 113.837 477.897 113.882 461.081 119.594C442.841 125.752 435.367 145.386 443.597 162.878C447.779 171.669 455.164 176.221 464.15 178.541C478.297 182.2 492.578 182.156 506.858 178.987C513.887 177.426 520.383 174.346 525.321 168.724C528.035 165.645 529.948 162.075 530.793 157.568H502.321C502.232 158.639 502.009 159.889 501.342 161.897M486.127 124.368C502.81 124.368 502.41 142.798 502.41 142.798H469.8C469.8 142.798 469.489 124.368 486.083 124.368"/><path class="r-l" d="M564.853 92.5055L575.574 91.5684V180.235H546.435V112.675C546.435 102.189 554.443 93.4426 564.853 92.5055Z"/></svg>
 <div class="w" style="position:relative;z-index:1">
-<div class="num-t" data-t="144">11 · Результат</div>
-<p class="lead" data-r="" data-t="145">Ringel отримав візуальну систему, з якою бренд виглядає й звучить однаково в Instagram, на сайті, у сторіс і на картці маркетплейсу: <em>чесно, тепло й без пафосу</em>. Новий макет тепер збирається з готових рубрик і правил, а не з нуля.</p>
+<div class="num-t" data-t="144">09 · Результат</div>
+<p class="lead" data-r="" data-t="145">Тепер будь-хто в команді Ringel може зробити пост, сторіс чи картку товару в стилі бренду: <em>за шаблоном і правилами</em>, без дизайнера на кожну дрібницю. А бренд однаково впізнається на полиці, у стрічці й на маркетплейсі.</p>
 <div class="credits" data-r="">
-<div data-t="146"><small>Обсяг</small>Візуальний стиль, брендбук на 59 сторінок: стратегія й голос бренду, логобук, графічна мова, рубрики Instagram, сторіс і актуальне, картки для маркетплейсів, обкладинки, серії, метрики</div>
+<div data-t="146"><small>Обсяг</small>Брендбук на 59 сторінок: логобук, кольори й шрифти, ієрархія, графічні елементи, рубрикатор і шаблони постів, сторіс і актуальне, обкладинки, картки для маркетплейсів, серії, поради для дизайнерів</div>
 <div data-t="147"><small>Клієнт</small>Ringel, Україна · 2025</div>
 <div data-t="148"><small>Дизайн</small>dnk13 \\ nastyakami</div>
 </div>
@@ -709,12 +763,12 @@ window.__lang=l; document.documentElement.lang=l;})();
 <div aria-hidden="true" class="bigmark">NASTYAKAMI</div>
 <div class="w"><div class="foot"><span data-t="152">© 2026 · Анастасія Камінська · KAMI</span><a data-t="153" href="#top">↑ нагору</a></div></div>
 </footer>
-<div aria-modal="true" class="lb" id="lb" role="dialog"><button aria-label="Закрити" class="x" data-tl="x" type="button">✕</button><button aria-label="Назад" class="pv" data-tl="pv2" type="button">←</button><img alt="" id="lbImg" src="data:image/gif;base64,R0lGODlhAQABAAAAACw="/><p id="lbCap"></p><button aria-label="Далі" class="nx" data-tl="nx2" type="button">→</button></div>
+
 <div class="toast" id="toast"></div>
 <script>
 (()=>{
 const RM0=matchMedia('(prefers-reduced-motion:reduce)').matches;
-const D={"t": {"uk": {"cp": "скопійовано"}, "en": {"2": "task", "3": "voice", "4": "logobook", "6": "marketplaces", "7": "brand book", "9": "← work", "10": "contact", "11": "visual style", "12": "brand book", "13": "brand voice", "14": "Instagram and social media", "15": "marketplaces", "16": "cookware with German roots · Ukraine · 2025", "17": "<small>Client</small>Ringel, a kitchen cookware brand", "18": "<small>Field</small>Frying pans, pots, kitchen tools", "19": "<small>Scope</small>Visual style, brand book, templates for social media and marketplaces", "20": "Design", "21": "scroll", "22": "01 · The task", "23": "I didn't start with a moodboard but with customer reviews. Their words became the <em>brand voice</em>, the voice became rules, and the rules became templates for any layout.", "24": "We started from customer reviews, not a moodboard. Their words became the brand voice, the voice became rules, and the rules became ready-made templates for any layout.", "25": "Strategy", "26": "customer portrait, insights, platforms", "27": "Brand voice", "28": "tone, messages, what we avoid", "29": "Logobook", "30": "logo, colours, fonts, hierarchy", "31": "Templates", "32": "rubrics, stories, cards, covers", "33": "03 · Brand voice", "34": "Just a frying pan&nbsp;— <mark>but a great one</mark>", "35": "The key insight from reviews: people don't need “revolutionary” cookware. They want it to last for years, not to stick and to be honestly priced. So Ringel talks like a friend in the kitchen, not like a TV ad.", "36": "Caregiver", "37": "Rebel against fakeness", "38": "Jester", "39": "Communication persona", "40": "<b>A normal adult with experience</b> who finally speaks honestly. Work, kids, old pans, new borscht. Reads, compares, but doesn't fall for ads.", "41": "simple and short", "42": "with humour or with fatigue, but precise", "43": "praises only what deserves it", "44": "laughs at herself", "45": "“It doesn't shine — and that's fine.<span>As long as nothing burns”</span>", "46": "honest", "47": "“The coating isn't eternal. But it will easily last two years”", "48": "one of us", "49": "“Not shot in a studio. In my own kitchen. And the cat ran past in the back — so what”", "50": "simple", "51": "“Yes, it's just a frying pan. It fries. And it doesn't annoy you”", "52": "with light irony", "53": "“Bought another one. The first one is still fine, I just wanted a second one too”", "54": "reply to a comment", "55": "“Yes, the handle sometimes gets warm. On gas and for a long time. We warned you”", "56": "absurd honesty", "57": "“Doesn't burn. Well, almost. Unless you leave it for an hour”", "58": "What we<br/>avoid", "59": "Pathos", "60": "“perfect”, “the best”, “revolutionary”", "61": "Glossy studio photos", "62": "a real kitchen convinces more", "63": "Promises we can't keep", "64": "“never sticks” — that doesn't exist", "65": "Artificial English slogans", "66": "“non-stick excellence” — thanks, no", "67": "Aggressive words", "68": "or anything related to war or violence", "69": "Key insights: what customers write in reviews and what stands behind it", "70": "Absurd honesty: a real, warm, family, ironic tone", "71": "How Ringel sounds in different situations and why it works for two generations", "72": "Every platform has its role: website, Facebook, YouTube, Instagram, TikTok", "73": "04 · Logobook", "74": "A shield and <mark>three stripes</mark>", "75": "The brand already had a logo. I put together its rules: versions, clear space, backgrounds and don'ts, so Ringel looks the same on a box, in an ad and in stories.", "76": "colour", "77": "black", "78": "white", "79": "on yellow", "80": "clear space", "81": "Shield shape", "82": "Protection, stability, durability. The silhouette recalls the emblem of a machine or tool you trust.", "83": "Three colours", "84": "Black, red, yellow — the colours of the German flag, a nod to the brand's roots.", "85": "Palette · click to copy the HEX", "86": "Proportions in a layout: a dark base, cream for text, yellow for the main thing, red for discounts and accents.", "87": "Headlines, rubrics, prices, print. Makes the brand recognisable in the feed.", "88": "Long text: descriptions, specs, instructions, tips.", "89": "Logo versions: colour, black and white — for metal, plastic, textile and cardboard", "90": "Clear space and minimum size: 100 px in digital, 20 mm in print", "91": "Backgrounds and don'ts: what is allowed and what breaks the mark", "92": "Graphic elements: rubric labels, price tags, hashtag ribbon, tricolour stripe", "93": "Text hierarchy: from slide headline to caption", "94": "06 · Instagram and social media", "95": "Rubrics you <mark>recognise</mark> in the feed", "96": "One format, one logic: a full-bleed photo, the logo in the top left corner, a short headline in capitals. Only the photo and the label colour change, so the feed looks consistent even when different people make the posts.", "97": "Ready-made rubrics: recipe, selection, product, tip, UGC, slogan, price", "98": "The “Recipe” rubric: the hero of the frame is a dish in Ringel cookware", "99": "Selection and product: the product in the centre, the name on a yellow label", "100": "Tip and UGC: in UGC a real person is the hero, the brand only frames them", "101": "Slogan and price: one accent per frame", "102": "Stories: the same structure, only the colour and photo change", "103": "Highlights and profile: highlight covers in the brand style", "104": "One hero per frame", "105": "The product or the dish comes first. Everything else works for it.", "106": "One accent per layout", "107": "A slogan, a price or a label — not all at once.", "108": "Colour has a meaning", "109": "Yellow is what must be noticed. Red is a discount.", "110": "Logo in its place", "111": "Always in the same corner with the same margin.", "112": "Two fonts", "113": "DIN Pro Condensed for headlines, Manrope for text. No third one.", "114": "Check it small", "115": "If the thumbnail reads, the layout works.", "116": "Only Ringel cookware", "117": "No other cookware or brands in the frame.", "118": "Fixed structure", "119": "In rubrics, series and stories only the colour and photo change.", "120": "08 · Marketplaces and covers", "121": "One card&nbsp;— <mark class=\"rd\">one question</mark>", "122": "Each card answers one buyer question: what size, what's inside, what makes it special. A cream background, the name on a dark label, specs as tiles — easy to compare even as a thumbnail.", "123": "Marketplace cards: Bremen pot, Hagen set, Fusion frying pan", "124": "Card infographics: sizes, key information, a layout with a stripe, a measuring mark", "125": "Product covers: the product in the centre, a big headline, the discount on a yellow label", "126": "Recipe covers answer “what are we cooking?” before the video even starts", "127": "Product series: the label is the series signature, not a separate picture", "128": "09 · Metrics", "129": "Success is when people write <mark>“I'm the same”</mark>", "130": "The brand book defines not only the look but also how to measure results: trust, saves and reviews people write on their own.", "131": "An engagement benchmark: reactions, saves and comments from “our” audience, without fake boosting.", "132": "A small but deep core audience", "133": "“I bought it — and I'm happy”", "134": "Women reply to each other under posts", "135": "“I'm the same, it's true”", "136": "UGC outside official campaigns", "137": "people film and tag on their own", "138": "Influencers film a second video unasked", "139": "because they really liked the product", "140": "They come back in 3–6 months", "141": "new purchases", "142": "UGC and organic grow faster than ads", "143": "trust does the work", "144": "11 · Result", "145": "Ringel got a visual system that makes the brand look and sound the same on Instagram, on the website, in stories and on a marketplace card: <em>honest, warm and without pathos</em>. A new layout is now built from ready-made rubrics and rules, not from scratch.", "146": "<small>Scope</small>Visual style, a 59-page brand book: strategy and brand voice, logobook, graphic language, Instagram rubrics, stories and highlights, marketplace cards, covers, series, metrics", "147": "<small>Client</small>Ringel, Ukraine · 2025", "148": "<small>Design</small>dnk13 \\\\ nastyakami", "149": "Need a brand book<br/>that talks like a human?", "150": "branding prices", "151": "Next case study", "152": "© 2026 · Anastasiia Kaminska · KAMI", "153": "↑ back to top", "cp": "copied", "a1": "The brand existed. <mark class=\"rd\">The system&nbsp;didn't</mark>", "a2": "Ringel came to me with its own logo, product and customers. My task wasn't to redraw the mark but to build a visual language around it that works the same on Instagram, on the website, across social media and on marketplaces.", "a3": "before", "a5": "after", "a4": "Every channel looked different, and the brand was recognised only by the logo in the corner", "a6": "One style for every channel", "a7": "Colours, fonts, labels and composition are the same on Instagram, the website, Facebook, TikTok and marketplaces.", "a8": "Glossy advertising buyers don't trust", "a9": "An honest voice taken from real reviews", "a10": "A real kitchen, real people and copy that sounds like advice from a friend, not an ad.", "a11": "Every layout was built from scratch", "a12": "A brand book and ready-made templates", "a13": "A logobook, 7 rubrics, stories, covers and cards: a new layout follows rules, not gut feeling.", "a14": "Products got lost among hundreds of marketplace cards", "a15": "Cards that read in a second", "a16": "A big name, specs as tiles and one yellow accent, visible even as a thumbnail.", "a17": "02 · How I worked", "a18": "Audience", "a19": "portraits of two generations of buyers and insights from reviews", "a20": "Voice", "a21": "tone, messages, what we say and what we avoid", "a22": "Logobook", "a23": "logo rules, colours, fonts, hierarchy", "a24": "Graphic language", "a25": "labels, price tags, ribbons, tricolour", "a26": "Templates", "a27": "rubrics, stories, highlights, covers", "a28": "Marketplaces", "a29": "product cards and infographics", "b1": "05 · Graphic language", "b2": "Details you <mark>recognise</mark> without the logo", "b3": "I put together a set of elements that every layout is built from: a price tag, rubric labels, a hashtag ribbon and a tricolour stripe. See just one of them in the feed and you know it's Ringel.", "b4": "price tag and discount", "b5": "UAH / pc", "b6": "rubric labels", "b7": "recipe", "b8": "ladle selection", "b9": "tip", "b10": "tricolour stripe", "b11": "Separates blocks and underlines headlines. The colours come from the logo.", "b12": "hashtag ribbon for UGC", "c1": "Recipe: the hero is a dish in Ringel cookware", "c2": "Selection and product: the product in the centre, the name on a label", "c3": "Tip: short text and a photo of the process", "c4": "UGC: a real person, the brand only frames them", "c5": "Slogan and price: one accent per frame", "d1": "07 · One style everywhere", "d2": "Post, story, card&nbsp;— <mark>one language</mark>", "d3": "The same set of colours, fonts and labels adapts to any format: a square for the feed, a vertical for stories and Reels, a marketplace card or a website banner.", "d4": "Reels cover", "d5": "discount post", "d6": "marketplace card", "d7": "product cover", "d8": "UGC post", "e1": "Background and logo", "e2": "a cream background, the logo top left — the same on every card", "e3": "Name", "e4": "in capitals on a dark label, readable even as a thumbnail", "e5": "Spec tiles", "e6": "a number and a caption: easy to compare, no paragraph to read", "e7": "Yellow accent", "e8": "only for the key number, e.g. “12 pieces”", "e9": "Recipe and product covers answer “what are we cooking?” and “what are we buying?” before the video even starts.", "f1": "10 · Brand book pages", "f2": "All of it&nbsp;— <mark>in one document</mark>", "f3": "A 59-page brand book: from the customer portrait to tips for designers. A few spreads — click to expand."}, "it": {"2": "obiettivo", "3": "voce", "4": "logobook", "6": "marketplace", "7": "brand book", "9": "← lavori", "10": "contattami", "11": "stile visivo", "12": "brand book", "13": "voce del brand", "14": "Instagram e social", "15": "marketplace", "16": "pentole con radici tedesche · Ucraina · 2025", "17": "<small>Cliente</small>Ringel, marchio di pentole per la cucina", "18": "<small>Settore</small>Padelle, pentole, utensili da cucina", "19": "<small>Cosa è stato fatto</small>Stile visivo, brand book, template per social e marketplace", "20": "Design", "21": "scorri", "22": "01 · L'obiettivo", "23": "Non ho iniziato da una moodboard ma dalle recensioni dei clienti. Le loro parole sono diventate la <em>voce del brand</em>, la voce regole e le regole template per qualsiasi layout.", "24": "Siamo partiti dalle recensioni dei clienti, non da una moodboard. Le loro parole sono diventate la voce del brand, la voce è diventata regole e le regole template pronti per qualsiasi layout.", "25": "Strategia", "26": "ritratto del cliente, insight, piattaforme", "27": "Voce del brand", "28": "tono, messaggi, cosa evitiamo", "29": "Logobook", "30": "logo, colori, font, gerarchia", "31": "Template", "32": "rubriche, stories, schede, copertine", "33": "03 · Voce del brand", "34": "Una padella come tante&nbsp;— <mark>ma fantastica</mark>", "35": "L'insight principale dalle recensioni: alla gente non servono pentole “rivoluzionarie”. Vuole che durino anni, che non attacchino e che costino il giusto. Per questo Ringel parla come un'amica in cucina, non come uno spot in TV.", "36": "Il protettore", "37": "Ribelle contro il finto", "38": "Il giullare", "39": "Persona di comunicazione", "40": "<b>Una persona adulta normale, con esperienza</b>, che finalmente parla con sincerità. Lavoro, figli, padelle vecchie, borsch nuovi. Legge, confronta, ma non si lascia convincere dalla pubblicità.", "41": "semplice e breve", "42": "con ironia o con stanchezza, ma precisa", "43": "loda solo ciò che lo merita", "44": "scherza su se stessa", "45": "«Non brilla — e va bene così.<span>L'importante è che non bruci»</span>", "46": "sincera", "47": "«Il rivestimento non è eterno. Ma due anni li regge di sicuro»", "48": "una di noi", "49": "«Non l'abbiamo girato in studio. Nella mia cucina. E dietro è passato il gatto — pazienza»", "50": "semplice", "51": "«Sì, è solo una padella. Frigge. E non dà fastidio»", "52": "con leggera ironia", "53": "«Ne ho comprata un'altra. La prima è ancora intera, ma ne volevo anche una seconda»", "54": "risposta a un commento", "55": "«Sì, a volte il manico si scalda. Sul gas e a lungo. Vi avevamo avvisato»", "56": "sincerità assurda", "57": "«Non brucia. Be', quasi. Se non la lasci lì per un'ora»", "58": "Cosa<br/>evitiamo", "59": "Il pathos", "60": "«perfetta», «la migliore», «rivoluzionaria»", "61": "Foto patinate da studio", "62": "una cucina vera convince di più", "63": "Promesse impossibili", "64": "«non attacca mai» — non esiste", "65": "Slogan inglesi artificiali", "66": "«non-stick excellence» — grazie, no", "67": "Parole aggressive", "68": "e tutto ciò che riguarda guerra o violenza", "69": "Insight chiave: cosa scrivono i clienti nelle recensioni e cosa c'è dietro", "70": "Sincerità assurda: un tono reale, caldo, familiare e ironico", "71": "Come suona Ringel in diverse situazioni e perché funziona per due generazioni", "72": "Ogni piattaforma ha il suo ruolo: sito, Facebook, YouTube, Instagram, TikTok", "73": "04 · Logobook", "74": "Uno scudo e <mark>tre strisce</mark>", "75": "Il logo il brand lo aveva già. Io ne ho raccolto le regole: versioni, area di rispetto, sfondi e divieti, perché Ringel abbia lo stesso aspetto su una scatola, in uno spot e nelle stories.", "76": "a colori", "77": "nero", "78": "bianco", "79": "sul giallo", "80": "area di rispetto", "81": "La forma dello scudo", "82": "Protezione, stabilità, durata. La sagoma ricorda l'emblema di una macchina o di un attrezzo di cui ti fidi.", "83": "Tre colori", "84": "Nero, rosso, giallo — i colori della bandiera tedesca, un richiamo alle radici del marchio.", "85": "Palette · clicca per copiare l'HEX", "86": "Proporzioni nel layout: base scura, crema per il testo, giallo per ciò che conta, rosso per sconti e accenti.", "87": "Titoli, rubriche, prezzi, stampa. Rende il brand riconoscibile nel feed.", "88": "Testi lunghi: descrizioni, caratteristiche, istruzioni, consigli.", "89": "Versioni del logo: a colori, nera e bianca — per metallo, plastica, tessuto e cartone", "90": "Area di rispetto e dimensione minima: 100 px in digitale, 20 mm in stampa", "91": "Sfondi e divieti: cosa si può fare e cosa rovina il marchio", "92": "Elementi grafici: etichette delle rubriche, cartellini prezzo, nastro hashtag, striscia tricolore", "93": "Gerarchia del testo: dal titolo della slide alla didascalia", "94": "06 · Instagram e social", "95": "Rubriche che <mark>si riconoscono</mark> nel feed", "96": "Un formato, una logica: foto a tutto schermo, logo in alto a sinistra, un titolo breve in maiuscolo. Cambiano solo la foto e il colore dell'etichetta, così il feed resta coerente anche quando i post li fanno persone diverse.", "97": "Rubriche pronte: ricetta, selezione, prodotto, consiglio, UGC, slogan, prezzo", "98": "La rubrica «Ricetta»: protagonista è il piatto nelle pentole Ringel", "99": "Selezione e prodotto: il prodotto al centro, il nome su un'etichetta gialla", "100": "Consiglio e UGC: nell'UGC la protagonista è una persona vera, il brand fa solo da cornice", "101": "Slogan e prezzo: un solo accento per inquadratura", "102": "Stories: stessa struttura, cambiano solo colore e foto", "103": "In evidenza e profilo: copertine degli highlight nello stile del brand", "104": "Un solo protagonista", "105": "Il prodotto o il piatto viene prima. Tutto il resto lavora per lui.", "106": "Un accento per layout", "107": "Uno slogan, un prezzo o un'etichetta — non tutto insieme.", "108": "Il colore ha un senso", "109": "Il giallo è ciò che va notato. Il rosso è lo sconto.", "110": "Logo al suo posto", "111": "Sempre nello stesso angolo e con lo stesso margine.", "112": "Due font", "113": "DIN Pro Condensed per i titoli, Manrope per il testo. Niente terzo.", "114": "Controlla in piccolo", "115": "Se la miniatura si legge, il layout funziona.", "116": "Solo pentole Ringel", "117": "Nessuna pentola o marchio estraneo nell'inquadratura.", "118": "Struttura fissa", "119": "In rubriche, serie e stories cambiano solo colore e foto.", "120": "08 · Marketplace e copertine", "121": "Una scheda&nbsp;— <mark class=\"rd\">una domanda</mark>", "122": "Ogni scheda risponde a una domanda dell'acquirente: che misura, cosa c'è dentro, cosa la rende speciale. Sfondo crema, nome su un'etichetta scura, caratteristiche a riquadri — facile da confrontare anche in miniatura.", "123": "Schede per marketplace: pentola Bremen, set Hagen, padella Fusion", "124": "Infografiche delle schede: misure, informazioni principali, layout con fascia, segno di misura", "125": "Copertine prodotto: prodotto al centro, titolo grande, sconto su etichetta gialla", "126": "Le copertine delle ricette rispondono a «cosa cuciniamo?» prima ancora del video", "127": "Serie di prodotti: l'etichetta è la firma della serie, non un'immagine a parte", "128": "09 · Metriche", "129": "Il successo è quando scrivono <mark>«sono così anch'io»</mark>", "130": "Il brand book definisce non solo l'aspetto ma anche come misurare i risultati: fiducia, salvataggi e recensioni che la gente scrive da sola.", "131": "Un riferimento di engagement: reazioni, salvataggi e commenti dal “proprio” pubblico, senza gonfiature.", "132": "Un nucleo di pubblico piccolo ma profondo", "133": "«L'ho comprata — e sono soddisfatta»", "134": "Sotto i post le donne si rispondono tra loro", "135": "«Sono così anch'io, è vero»", "136": "UGC fuori dalle campagne ufficiali", "137": "la gente filma e tagga da sola", "138": "Gli influencer girano un secondo video senza richiesta", "139": "perché il prodotto è piaciuto davvero", "140": "Tornano dopo 3–6 mesi", "141": "nuovi acquisti", "142": "UGC e organico crescono più della pubblicità", "143": "la fiducia lavora da sola", "144": "11 · Risultato", "145": "Ringel ha ricevuto un sistema visivo con cui il brand appare e suona allo stesso modo su Instagram, sul sito, nelle stories e sulla scheda del marketplace: <em>sincero, caldo e senza pathos</em>. Ora un nuovo layout si compone da rubriche e regole pronte, non da zero.", "146": "<small>Cosa è stato fatto</small>Stile visivo, brand book di 59 pagine: strategia e voce del brand, logobook, linguaggio grafico, rubriche Instagram, stories e in evidenza, schede per marketplace, copertine, serie, metriche", "147": "<small>Cliente</small>Ringel, Ucraina · 2025", "148": "<small>Design</small>dnk13 \\\\ nastyakami", "149": "Ti serve un brand book<br/>che parli come una persona?", "150": "prezzi del branding", "151": "Prossimo caso studio", "152": "© 2026 · Anastasiia Kaminska · KAMI", "153": "↑ torna su", "cp": "copiato", "a1": "Il brand c'era già. <mark class=\"rd\">Il sistema&nbsp;no</mark>", "a2": "Ringel è arrivato da me con il suo logo, i suoi prodotti e i suoi clienti. Il mio compito non era ridisegnare il marchio, ma costruirgli intorno un linguaggio visivo che funzioni allo stesso modo su Instagram, sul sito, su tutti i social e nei marketplace.", "a3": "prima", "a5": "dopo", "a4": "Ogni canale aveva un aspetto diverso e il brand si riconosceva solo dal logo nell'angolo", "a6": "Uno stile per tutti i canali", "a7": "Colori, font, etichette e composizione sono gli stessi su Instagram, sul sito, su Facebook, TikTok e nei marketplace.", "a8": "Pubblicità patinata a cui l'acquirente non crede", "a9": "Una voce sincera presa dalle recensioni vere", "a10": "Una cucina vera, persone vere e testi che suonano come il consiglio di un'amica, non come uno spot.", "a11": "Ogni layout si faceva da zero", "a12": "Un brand book e template pronti", "a13": "Logobook, 7 rubriche, stories, copertine e schede: un nuovo layout segue regole, non sensazioni.", "a14": "Il prodotto si perdeva tra centinaia di schede nei marketplace", "a15": "Schede che si leggono in un secondo", "a16": "Nome grande, caratteristiche a riquadri e un solo accento giallo, visibili anche in miniatura.", "a17": "02 · Come ho lavorato", "a18": "Pubblico", "a19": "ritratti di due generazioni di acquirenti e insight dalle recensioni", "a20": "Voce", "a21": "tono, messaggi, cosa diciamo e cosa evitiamo", "a22": "Logobook", "a23": "regole del logo, colori, font, gerarchia", "a24": "Linguaggio grafico", "a25": "etichette, cartellini prezzo, nastri, tricolore", "a26": "Template", "a27": "rubriche, stories, in evidenza, copertine", "a28": "Marketplace", "a29": "schede prodotto e infografiche", "b1": "05 · Linguaggio grafico", "b2": "Dettagli che <mark>si riconoscono</mark> anche senza logo", "b3": "Ho creato un set di elementi con cui si costruisce ogni layout: cartellino prezzo, etichette delle rubriche, nastro hashtag e striscia tricolore. Ne vedi uno solo nel feed e sai già che è Ringel.", "b4": "cartellino prezzo e sconto", "b5": "UAH / pz", "b6": "etichette delle rubriche", "b7": "ricetta", "b8": "selezione di mestoli", "b9": "consiglio", "b10": "striscia tricolore", "b11": "Separa i blocchi e sottolinea i titoli. I colori vengono dal logo.", "b12": "nastro hashtag per l'UGC", "c1": "Ricetta: protagonista è il piatto nelle pentole Ringel", "c2": "Selezione e prodotto: prodotto al centro, nome su etichetta", "c3": "Consiglio: testo breve e foto del procedimento", "c4": "UGC: una persona vera, il brand fa solo da cornice", "c5": "Slogan e prezzo: un solo accento per inquadratura", "d1": "07 · Uno stile ovunque", "d2": "Post, stories, scheda&nbsp;— <mark>una lingua</mark>", "d3": "Lo stesso set di colori, font ed etichette si adatta a qualsiasi formato: quadrato per il feed, verticale per stories e Reels, scheda per il marketplace o banner per il sito.", "d4": "copertina Reels", "d5": "post con sconto", "d6": "scheda marketplace", "d7": "copertina prodotto", "d8": "post UGC", "e1": "Sfondo e logo", "e2": "sfondo crema, logo in alto a sinistra — uguale su tutte le schede", "e3": "Nome", "e4": "in maiuscolo su un'etichetta scura, leggibile anche in miniatura", "e5": "Riquadri delle caratteristiche", "e6": "numero e didascalia: facile da confrontare, niente paragrafi", "e7": "Accento giallo", "e8": "solo per il numero chiave, ad es. «12 pezzi»", "e9": "Le copertine di ricette e prodotti rispondono a «cosa cuciniamo?» e «cosa compriamo?» prima ancora del video.", "f1": "10 · Pagine del brand book", "f2": "Tutto questo&nbsp;— <mark>in un solo documento</mark>", "f3": "Un brand book di 59 pagine: dal ritratto del cliente ai consigli per i designer. Alcune pagine — clicca per ingrandire."}}, "l": {"en": {"2": "Case sections", "mq": "Brand voice examples", "pv": "Previous", "nx": "Next", "pv2": "Previous", "nx2": "Next", "x": "Close", "1": "KAMI — home"}, "it": {"2": "Sezioni del caso", "mq": "Esempi della voce del brand", "pv": "Indietro", "nx": "Avanti", "pv2": "Indietro", "nx2": "Avanti", "x": "Chiudi", "1": "KAMI — home"}}, "m": {"en": {"title": "Ringel — brand book and visual communication case study · KAMI", "desc": "Case study: a visual style and brand book for Ringel, a cookware brand with German roots: brand voice, logobook, graphic language, Instagram templates and marketplace cards. Design by dnk13 \\\\ nastyakami."}, "it": {"title": "Ringel — caso studio di brand book e comunicazione visiva · KAMI", "desc": "Caso studio: stile visivo e brand book per Ringel, marchio di pentole con radici tedesche: voce del brand, logobook, linguaggio grafico, template Instagram e schede per marketplace. Design di dnk13 \\\\ nastyakami."}}};
+const D={"t": {"uk": {"cp": "скопійовано"}, "en": {"cp": "copied"}, "it": {"cp": "copiato"}}, "l": {"en": {"2": "Case sections", "mq": "Brand voice examples", "pv": "Previous", "nx": "Next", "pv2": "Previous", "nx2": "Next", "x": "Close", "1": "KAMI — home"}, "it": {"2": "Sezioni del caso", "mq": "Esempi della voce del brand", "pv": "Indietro", "nx": "Avanti", "pv2": "Indietro", "nx2": "Avanti", "x": "Chiudi", "1": "KAMI — home"}}, "m": {"en": {"title": "Ringel — brand book and visual communication case study · KAMI", "desc": "Case study: a visual style and brand book for Ringel, a cookware brand with German roots: brand voice, logobook, graphic language, Instagram templates and marketplace cards. Design by dnk13 \\\\ nastyakami."}, "it": {"title": "Ringel — caso studio di brand book e comunicazione visiva · KAMI", "desc": "Caso studio: stile visivo e brand book per Ringel, marchio di pentole con radici tedesche: voce del brand, logobook, linguaggio grafico, template Instagram e schede per marketplace. Design di dnk13 \\\\ nastyakami."}}};
 const $$=s=>[...document.querySelectorAll(s)];
 const ua={title:document.title,desc:''};
 const md=document.querySelector('meta[name="description"]'); if(md) ua.desc=md.content;
@@ -745,8 +799,8 @@ function apply(l){
  linkify(l); dupMq();
 }
 /* quote marquee: duplicate for seamless loop */
-const mqT=document.getElementById('mqT'); const mqOrig=[...mqT.children];
-function dupMq(){mqT.querySelectorAll('[data-dup]').forEach(n=>n.remove()); mqOrig.forEach(n=>{const c=n.cloneNode(true); c.setAttribute('data-dup',''); c.setAttribute('aria-hidden','true'); c.querySelectorAll('[data-t]').forEach(x=>x.removeAttribute('data-t')); mqT.appendChild(c)})}
+const mqT=document.getElementById('mqT'); const mqOrig=mqT?[...mqT.children]:[];
+function dupMq(){if(!mqT)return;mqT.querySelectorAll('[data-dup]').forEach(n=>n.remove()); mqOrig.forEach(n=>{const c=n.cloneNode(true); c.setAttribute('data-dup',''); c.setAttribute('aria-hidden','true'); c.querySelectorAll('[data-t]').forEach(x=>x.removeAttribute('data-t')); mqT.appendChild(c)})}
 /* logo stage */
 const lbox=document.getElementById('lbox');
 document.getElementById('lctl').addEventListener('click',e=>{const b=e.target.closest('button'); if(!b) return;
@@ -757,38 +811,47 @@ const toast=document.getElementById('toast'); let tt;
 $$('.sw button').forEach(b=>b.addEventListener('click',()=>{const h=b.dataset.hex; const done=()=>{toast.textContent=h+' — '+window.__tr('cp'); toast.classList.add('on'); clearTimeout(tt); tt=setTimeout(()=>toast.classList.remove('on'),1600)};
  try{navigator.clipboard.writeText(h).then(done,done)}catch(e){done()}}));
 /* ribbon */
-['rbA','rbB'].forEach(id=>{const el=document.getElementById(id); let s=''; for(let i=0;i<12;i++) s+='<span>#ГОТУЮЗRINGEL</span>'; el.innerHTML=s+s;});
+['rbA','rbB'].forEach(id=>{const el=document.getElementById(id); if(!el)return; let s=''; for(let i=0;i<12;i++) s+='<span>#ГОТУЮЗRINGEL</span>'; el.innerHTML=s+s;});
 /* price counter */
 const cnt=document.getElementById('cnt');
-new IntersectionObserver((es,o)=>{if(!es[0].isIntersecting)return; o.disconnect(); const to=+cnt.dataset.to, from=1820; if(RM0){cnt.textContent=to;return}
- setTimeout(()=>{let s=null; const f=t=>{if(!s)s=t; const p=Math.min((t-s)/1400,1); cnt.textContent=Math.round(from+(to-from)*(1-Math.pow(1-p,3))); if(p<1)requestAnimationFrame(f)}; requestAnimationFrame(f)},500)},{threshold:.5}).observe(cnt);
+if(cnt) new IntersectionObserver((es,o)=>{if(!es[0].isIntersecting)return; o.disconnect(); const to=+cnt.dataset.to, from=1820; if(RM0){cnt.textContent=to;return}
+ cnt.textContent=from; setTimeout(()=>{let s=null; const f=t=>{if(!s)s=t; const p=Math.min((t-s)/1400,1); cnt.textContent=Math.round(from+(to-from)*(1-Math.pow(1-p,3))); if(p<1)requestAnimationFrame(f)}; requestAnimationFrame(f)},500)},{threshold:.5}).observe(cnt);
 /* marketplace tilt */
 const mp3=document.getElementById('mp3');
-if(matchMedia('(hover:hover)').matches&&!RM0){mp3.querySelectorAll('.card3').forEach(c=>{
+if(mp3&&matchMedia('(hover:hover)').matches&&!RM0){mp3.querySelectorAll('.card3').forEach(c=>{
  c.addEventListener('pointermove',e=>{mp3.classList.add('live'); const r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5; c.style.setProperty('--ry',(x*18)+'deg'); c.style.setProperty('--rx',(-y*14)+'deg'); c.style.setProperty('--sh',(30+x*60)+'%')});
  c.addEventListener('pointerleave',()=>{c.style.setProperty('--ry','0deg'); c.style.setProperty('--rx','0deg')});})}
-/* fan: click a card to bring it forward */
-document.getElementById('fan').addEventListener('click',e=>{const c=e.target.closest('.fc'); if(!c) return; const f=c.parentElement, mid=f.children[2]; if(c===mid) return; const ph=document.createElement('i'); f.replaceChild(ph,c); f.replaceChild(c,mid); f.replaceChild(mid,ph);});
-/* rail */
-const rail=document.getElementById('rail'), prog=document.getElementById('prog');
-const step=()=>rail.querySelector('.sl').getBoundingClientRect().width+16;
-document.getElementById('rPrev').onclick=()=>rail.scrollBy({left:-step(),behavior:'smooth'});
-document.getElementById('rNext').onclick=()=>rail.scrollBy({left:step(),behavior:'smooth'});
-function rp(){const m=rail.scrollWidth-rail.clientWidth; const f=rail.clientWidth/rail.scrollWidth; prog.style.width=(f*100)+'%'; prog.style.transform=`translateX(${m>0?(rail.scrollLeft/m)*(1/f-1)*100:0}%)`}
-rail.addEventListener('scroll',rp,{passive:true}); addEventListener('resize',rp); rp();
-let dr=null, moved=false;
-rail.addEventListener('pointerdown',e=>{if(e.pointerType!=='mouse')return; dr={x:e.clientX,s:rail.scrollLeft}; moved=false});
-addEventListener('pointermove',e=>{if(!dr)return; const dx=e.clientX-dr.x; if(Math.abs(dx)>5){moved=true; rail.classList.add('drag')} rail.scrollLeft=dr.s-dx});
-addEventListener('pointerup',()=>{if(!dr)return; dr=null; rail.classList.remove('drag'); if(moved){const s=step(); rail.scrollTo({left:Math.round(rail.scrollLeft/s)*s,behavior:'smooth'})}});
-/* lightbox */
-const lb=document.getElementById('lb'), lbImg=document.getElementById('lbImg'), lbCap=document.getElementById('lbCap'); const figs=$$('figure.sl'); let li=0;
-function show(i){li=(i+figs.length)%figs.length; const f=figs[li]; lbImg.src=f.querySelector('img').getAttribute('src'); lbCap.textContent=f.querySelector('figcaption').textContent}
-function open(i){show(i); lb.classList.add('on'); document.body.classList.add('lock'); lb.querySelector('.x').focus()}
-function close(){lb.classList.remove('on'); document.body.classList.remove('lock')}
-figs.forEach((f,i)=>{f.tabIndex=0; f.setAttribute('role','button'); f.addEventListener('click',()=>{if(moved){moved=false;return} open(i)}); f.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();open(i)}})});
-lb.querySelector('.x').onclick=close; lb.querySelector('.pv').onclick=()=>show(li-1); lb.querySelector('.nx').onclick=()=>show(li+1);
-lb.addEventListener('click',e=>{if(e.target===lb)close()});
-addEventListener('keydown',e=>{if(!lb.classList.contains('on'))return; if(e.key==='Escape')close(); if(e.key==='ArrowRight')show(li+1); if(e.key==='ArrowLeft')show(li-1)});
+/* fan: click a card to bring it to the centre */
+const fan=document.getElementById('fan');
+if(fan) fan.addEventListener('click',e=>{const c=e.target.closest('.fc'); if(!c) return; const mid=fan.children[2]; if(c===mid) return; const ph=document.createElement('i'); fan.replaceChild(ph,c); fan.replaceChild(c,mid); fan.replaceChild(mid,ph);});
+/* rubricator */
+const RB=[
+ {n:'Рецепт',w:'Страва дня, сезонні рецепти, відео з кухні. Герой кадру — їжа в посуді Ringel.',img:['p-feed1','p-feed8'],c:['фото страви','назва рецепта'],f:['логотип зліва вгорі','великий заголовок','жовта плашка «Рецепт» справа внизу']},
+ {n:'Добірка',w:'Кілька товарів однієї категорії: ковші, сковорідки, набори. Пост-каталог у каруселі.',img:['p-feed2'],c:['фото категорії','назва добірки'],f:['біла плашка із заголовком унизу зліва','точки каруселі','логотип зліва вгорі']},
+ {n:'Товар',w:'Один продукт крупно: новинка, серія чи бестселер.',img:['p-feed4'],c:['товар','назва й серія'],f:['назва великими літерами вгорі','триколірна стрічка під заголовком','тег серії в рамці']},
+ {n:'Порада',w:'Догляд за посудом, лайфхаки, відповіді на часті питання в коментарях.',img:['p-feed6'],c:['фото процесу','питання'],f:['питання великими літерами вгорі','карусель із кроками','логотип зліва вгорі']},
+ {n:'UGC',w:'Фото й відео покупців із хештегом #готуюзRINGEL. Головна тут — жива людина, бренд лише обрамлює.',img:['p-feed5'],c:['фото покупця','нік і підпис'],f:['жовтий фон','стрічка-хештег','рамка поста']},
+ {n:'Слоган',w:'Іміджеві пости з меседжами бренду: коротка фраза, яку хочеться зберегти.',img:['p-feed3','p-feed7'],c:['фото','фраза'],f:['оливкова плашка з текстом унизу','один акцент на кадр','логотип зліва вгорі']},
+ {n:'Ціна',w:'Акції й знижки: одразу видно, скільки було, скільки стало і до якого числа.',img:['p-feed9'],c:['товар і ціни','дати акції'],f:['закреслена стара ціна','жовта нова ціна','червоний бейдж знижки','плашка з датами']}
+];
+const tabs=document.getElementById('rbTabs'), stack=document.getElementById('rbStack'), info=document.querySelector('.rb-info'), rbBar=document.getElementById('rbBar');
+RB.forEach((r,i)=>{const b=document.createElement('button'); b.type='button'; b.setAttribute('role','tab'); b.textContent=r.n; b.onclick=()=>{auto=false; show(i)}; tabs.appendChild(b)});
+let rcur=-1, auto=!RM0, tmr;
+function show(i){
+ if(i===rcur) return; const r=RB[i]; rcur=i;
+ [...tabs.children].forEach((b,k)=>b.setAttribute('aria-selected',k===i));
+ stack.querySelectorAll('img').forEach(im=>{im.classList.add('out'); setTimeout(()=>im.remove(),700)});
+ r.img.slice().reverse().forEach((src,k,arr)=>{const im=new Image(); im.src='img/'+src+'.webp'; im.alt=''; im.width=720; im.height=900; im.className='in2'+(arr.length>1&&k===0?' b2x':''); stack.appendChild(im); requestAnimationFrame(()=>requestAnimationFrame(()=>{im.classList.remove('in2'); if(im.classList.contains('b2x')) im.classList.add('b2')}))});
+ info.classList.add('sw');
+ setTimeout(()=>{document.getElementById('rbName').textContent=r.n; document.getElementById('rbWhen').textContent=r.w;
+  document.getElementById('rbChg').innerHTML=r.c.map(x=>'<li>'+x+'</li>').join(''); document.getElementById('rbFix').innerHTML=r.f.map(x=>'<li>'+x+'</li>').join('');
+  info.classList.remove('sw')},250);
+ clearTimeout(tmr); rbBar.classList.remove('run'); void rbBar.offsetWidth;
+ if(auto){rbBar.classList.add('run'); tmr=setTimeout(()=>{if(auto&&rbVis) show((rcur+1)%RB.length); else pend=true},5000)}
+}
+let rbVis=false, pend=false;
+new IntersectionObserver(es=>{rbVis=es[0].isIntersecting; if(rbVis&&pend&&auto){pend=false; show((rcur+1)%RB.length)}},{threshold:.3}).observe(document.getElementById('rb'));
+show(0);
 /* language menu */
 let l=window.__lang||'uk';
 apply(l);
