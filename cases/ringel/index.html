@@ -428,6 +428,7 @@ footer{padding:clamp(90px,11vw,150px) 0 30px;overflow:hidden}
 .src-a{background:#fff;border:1px solid rgba(29,29,27,.1)}
 .src-b{background:var(--sv);color:var(--iv)}
 .src-b .lab{color:rgba(248,242,230,.6)!important}
+.src-b .src-sw i{border-color:rgba(248,242,230,.35)}
 .src b{font:700 clamp(30px,3.4vw,48px)/1 'RC',sans-serif;text-transform:uppercase}
 .src p{margin:0;font-size:15px;opacity:.75}
 .src-sw{display:flex;gap:8px;margin-top:auto}
@@ -506,6 +507,20 @@ footer{padding:clamp(90px,11vw,150px) 0 30px;overflow:hidden}
 .tex-b img{width:100%;height:auto;border-radius:14px;box-shadow:0 30px 50px rgba(0,0,0,.4);transform:rotate(3deg);transition:transform .8s var(--ease)}
 .tex-b:hover img{transform:rotate(0) scale(1.03)}
 @media(max-width:900px){.bb-hd,.tex{grid-template-columns:1fr}.wall{width:220%;grid-template-columns:repeat(5,minmax(0,1fr))}.tex-b img{max-width:300px}}
+
+/* packaging strip */
+.pk{position:relative;margin:0 calc(50% - 50vw) 0;overflow:hidden;padding:30px 0;-webkit-mask:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);mask:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
+.pk-t{display:flex;gap:56px;align-items:center;width:max-content;animation:mq 70s linear infinite}
+.pk:hover .pk-t{animation-play-state:paused}
+.pk-t img{height:clamp(200px,24vw,340px);width:auto;filter:drop-shadow(0 24px 30px rgba(0,0,0,.25));transition:transform .6s var(--ease)}
+.pk-t img:nth-child(odd){transform:rotate(-2deg)}.pk-t img:nth-child(even){transform:rotate(2deg)}
+.pk-t img:hover{transform:scale(1.06) rotate(0)}
+.pk-pins{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin:clamp(24px,3vw,40px) 0 clamp(56px,7vw,96px)}
+.pk-pins div{border-top:3px solid var(--k);padding-top:14px}
+.pk-pins b{display:block;font:700 20px/1.05 'RC',sans-serif;text-transform:uppercase;margin-bottom:6px}
+.pk-pins span{font-size:14px;color:#5e5d58}
+@media(max-width:900px){.pk-pins{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(prefers-reduced-motion:reduce){.pk-t{animation:none}}
 </style>
 <script>
 (()=>{let l='uk';
@@ -634,7 +649,14 @@ window.__lang=l; document.documentElement.lang=l;})();
 <section class="pad" id="colors">
 <div class="w">
 <div class="num-t" data-t="k1">05 · Кольори, шрифти, текстура</div>
-<div class="sh"><h2 data-r="" data-t="k2">Не вигадували&nbsp;— <mark>взяли з упаковки</mark></h2><p data-r="" data-t="k3">Кольори, шрифти й текстуру ми взяли з упаковки, яка вже стоїть на полицях. Передрукувати пакування — дорого й довго, а підлаштувати під нього соцмережі — швидко й дешево. Так покупець бачить ту саму коробку в магазині й у стрічці.</p></div>
+<div class="sh"><h2 data-r="" data-t="k2">Не вигадували&nbsp;— <mark>взяли з упаковки</mark></h2><p data-r="" data-t="k3">Кольори, шрифти й текстуру ми взяли з упаковки, яка вже стоїть на полицях. Передрукувати пакування — дорого й довго, а підлаштувати під нього соцмережі — швидко й дешево. Так покупець бачить ту саму коробку в магазині й у стрічці. Нижче — упаковка Ringel, з якої ми все взяли.</p></div>
+<div class="pk" data-r="fade"><div class="pk-t" id="pkT"><img alt="Упаковка Ringel ZITRONE" loading="lazy" src="img/pack-zitrone.webp"/><img alt="Упаковка Ringel RASCH" loading="lazy" src="img/pack-rasch.webp"/><img alt="Упаковка Ringel LEO" loading="lazy" src="img/pack-leo.webp"/><img alt="Упаковка Ringel STRONG" loading="lazy" src="img/pack-strong.webp"/><img alt="Упаковка Ringel EXPERT" loading="lazy" src="img/pack-expert.webp"/><img alt="Упаковка Ringel PRIMA" loading="lazy" src="img/pack-prima.webp"/></div></div>
+<div class="pk-pins" data-r="">
+<div><b data-t="k20">Бетонна текстура</b><span data-t="k21">фон усіх коробок, тепер і обкладинок</span></div>
+<div><b data-t="k22">Темна плашка з логотипом</b><span data-t="k23">перейшла в шаблони постів і карток</span></div>
+<div><b data-t="k24">Вузький шрифт</b><span data-t="k25">DIN Pro Condensed, як у назвах на коробках</span></div>
+<div><b data-t="k26">Акцент лінійки</b><span data-t="k27">кожна серія має свій колір, а основа спільна</span></div>
+</div>
 <div class="src" data-r="">
 <div class="src-a"><span class="lab" data-t="k4">упаковка</span><b data-t="k5">уже є</b><div class="src-sw"><i style="background:#FFDD00"></i><i style="background:#A81815"></i><i style="background:#1D1D1B"></i><i style="background:#F8F2E6"></i></div></div>
 <div class="src-ar" aria-hidden="true"></div>
@@ -876,6 +898,8 @@ if(bbN) new IntersectionObserver((es,o)=>{if(!es[0].isIntersecting)return; o.dis
 /* texture light */
 const tex=document.querySelector('.tex-a');
 if(tex) tex.addEventListener('pointermove',e=>{const r=tex.getBoundingClientRect(); tex.style.setProperty('--mx',(e.clientX-r.left)+'px'); tex.style.setProperty('--my',(e.clientY-r.top)+'px')});
+/* packaging marquee */
+const pkT=document.getElementById('pkT'); if(pkT){[...pkT.children].forEach(n=>{const c=n.cloneNode(); c.alt=''; c.setAttribute('aria-hidden','true'); pkT.appendChild(c)})}
 /* rubricator */
 const RB=[
  {n:'Рецепт',w:'Страва дня, сезонні рецепти, відео з кухні. Герой кадру — їжа в посуді Ringel.',img:['p-feed1','p-feed8'],c:['фото страви','назва рецепта'],f:['логотип зліва вгорі','великий заголовок','жовта плашка «Рецепт» справа внизу']},
