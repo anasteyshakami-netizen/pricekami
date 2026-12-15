@@ -57,7 +57,7 @@ section{position:relative}
 .sh p{margin:0 0 0 auto;color:var(--g);font-size:17px;line-height:1.6;max-width:520px}
 .num-t{font-size:13px;color:var(--g);display:flex;gap:10px;align-items:center;margin-bottom:22px}
 .num-t::before{content:"";width:28px;height:3px;background:linear-gradient(90deg,var(--y) 0 33%,var(--k) 33% 66%,var(--r) 66%)}
-.lab{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--g)}
+.lab{font-size:13px;letter-spacing:0;text-transform:uppercase;color:var(--g)}
 /* reveal */
 [data-r]{opacity:0;transform:translateY(40px);transition:opacity 1s var(--ease),transform 1.1s var(--ease)}
 [data-r].in{opacity:1;transform:none}
@@ -88,13 +88,13 @@ section{position:relative}
 @keyframes wipe{to{clip-path:inset(0 0 0 0)}}
 @keyframes lup{from{transform:translateY(40%);opacity:0}}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
-.hero .sub{font:500 clamp(14px,1.3vw,18px)/1.3 'RC',sans-serif;letter-spacing:.28em;text-transform:uppercase;margin:0;text-align:center;color:var(--k)}
+.hero .sub{font:500 clamp(14px,1.3vw,18px)/1.3 'RC',sans-serif;letter-spacing:0;text-transform:uppercase;margin:0;text-align:center;color:var(--k)}
 .hero .w{color:var(--k)}
 .tags{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 26px;justify-content:center}
 .tag{padding:7px 15px;border:1px solid rgba(29,29,27,.2);border-radius:999px;font-size:13px;color:var(--k);background:rgba(248,242,230,.6)}
 .meta{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:40px;padding-top:22px;border-top:1px solid rgba(29,29,27,.2)}
 .meta div{font-size:15px;font-weight:400}
-.meta small{display:block;font-size:12px;color:#6b6a66;margin-bottom:6px;text-transform:uppercase;letter-spacing:.08em}
+.meta small{display:block;font-size:12px;color:#6b6a66;margin-bottom:6px;text-transform:uppercase;letter-spacing:0}
 .scroll-hint{position:absolute;right:max(4vw,16px);top:120px;font-size:12px;color:var(--g);writing-mode:vertical-rl;letter-spacing:.2em;text-transform:uppercase}
 .scroll-hint::after{content:"";display:inline-block;width:1px;height:60px;margin-top:12px;background:linear-gradient(var(--g),transparent);animation:hint 2s ease-in-out infinite}
 @keyframes hint{0%,100%{transform:scaleY(.3);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}}
@@ -482,6 +482,30 @@ footer{padding:clamp(90px,11vw,150px) 0 30px;overflow:hidden}
 @media(max-width:900px){.rb-body,.src{grid-template-columns:1fr}.src-ar{width:3px;height:50px;justify-self:center;transform-origin:50% 0}.src-ar::after{right:-7px;top:auto;bottom:-2px;border:8px solid transparent;border-top:12px solid var(--k);border-bottom:0}.rb-vis{height:420px}}
 @media(max-width:600px){.gain,.who2-g{grid-template-columns:1fr}.who2-g div{padding-left:0!important;border-left:0!important}.hr{grid-template-columns:50px minmax(0,1fr)}.hr em{grid-column:2}.rb-cols{grid-template-columns:1fr}.inside li{font-size:15px}}
 @media(prefers-reduced-motion:reduce){.gain div,.inside li,.hier .hr,.src-sw i,.src-ar{opacity:1!important;transform:none!important;transition:none!important}}
+
+/* brand book wall */
+#book{overflow:hidden;padding-bottom:0}
+.bb-hd{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:end}
+.bb-num b{display:block;font:700 clamp(160px,24vw,340px)/.78 'RC',sans-serif;color:var(--y);letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+.bb-num span{display:block;font:700 clamp(22px,2.4vw,34px)/1.05 'RC',sans-serif;text-transform:uppercase;margin-top:18px;max-width:420px}
+.bb-p{margin:0;color:var(--g);font-size:18px;line-height:1.6;max-width:520px}
+.wall-wrap{position:relative;height:clamp(480px,62vw,860px);margin-top:clamp(40px,5vw,80px);perspective:1800px;overflow:hidden;-webkit-mask:linear-gradient(transparent,#000 14%,#000 80%,transparent);mask:linear-gradient(transparent,#000 14%,#000 80%,transparent)}
+.wall{position:absolute;left:50%;top:50%;width:150%;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:14px;transform:translate(-50%,-50%) rotateX(32deg) rotateZ(-12deg);transform-style:preserve-3d}
+.wcol{display:flex;flex-direction:column;gap:14px;will-change:transform}
+.wcol img{width:100%;height:auto;border-radius:8px;box-shadow:0 24px 40px rgba(0,0,0,.45);transition:transform .5s var(--ease),filter .5s}
+.wcol img:hover{transform:translateZ(40px) scale(1.06);filter:brightness(1.1)}
+/* texture */
+.tex{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,.6fr);gap:16px;margin-bottom:clamp(56px,7vw,96px)}
+.tex-a{position:relative;border-radius:28px;overflow:hidden;padding:clamp(24px,3vw,40px);min-height:clamp(320px,34vw,460px);display:flex;flex-direction:column;justify-content:flex-end;gap:14px;color:var(--iv);background:url(img/texture.webp) center/cover #2a2c33}
+.tex-a::before{content:"";position:absolute;inset:0;background:radial-gradient(220px 220px at var(--mx,70%) var(--my,30%),rgba(255,255,255,.16),transparent 70%),linear-gradient(transparent 30%,rgba(0,0,0,.55));pointer-events:none}
+.tex-a>*{position:relative}
+.tex-a .lab{color:rgba(248,242,230,.7)!important}
+.tex-a b{font:700 clamp(56px,8vw,120px)/.85 'RC',sans-serif;text-transform:uppercase;color:var(--y)}
+.tex-a p{margin:0;max-width:560px;font-size:16px;line-height:1.6}
+.tex-b{border-radius:28px;overflow:hidden;background:#2a2c33;display:grid;place-items:center;padding:18px}
+.tex-b img{width:100%;height:auto;border-radius:14px;box-shadow:0 30px 50px rgba(0,0,0,.4);transform:rotate(3deg);transition:transform .8s var(--ease)}
+.tex-b:hover img{transform:rotate(0) scale(1.03)}
+@media(max-width:900px){.bb-hd,.tex{grid-template-columns:1fr}.wall{width:220%;grid-template-columns:repeat(5,minmax(0,1fr))}.tex-b img{max-width:300px}}
 </style>
 <script>
 (()=>{let l='uk';
@@ -532,7 +556,7 @@ window.__lang=l; document.documentElement.lang=l;})();
 <div class="w hb">
 <div class="hwave" aria-hidden="true"><svg viewBox="0 0 1440 400" preserveAspectRatio="none"><path class="fl" d="M0 150C380 40 1060 40 1440 150V400H0Z"/><path class="wv a" pathLength="1" stroke="#FFDD00" d="M-20 124C380 14 1060 14 1460 124"/><path class="wv b" pathLength="1" stroke="#1D1D1B" d="M-20 92C380 -18 1060 -18 1460 92"/><path class="wv c" pathLength="1" stroke="#A81815" d="M-20 60C380 -50 1060 -50 1460 60"/></svg></div>
 <div class="tags" data-r=""><span class="tag" data-t="11">брендбук</span><span class="tag" data-t="12">логобук</span><span class="tag" data-t="13">рубрикатор і шаблони</span><span class="tag" data-t="14">Instagram і соцмережі</span><span class="tag" data-t="15">маркетплейси</span></div>
-<p class="sub" data-r="" data-t="16">посуд із німецьким корінням · Україна · 2025</p>
+<p class="sub" data-r="" data-t="16">посуд із німецьким корінням, Україна, 2025</p>
 <div class="meta" data-r="">
 <div data-t="17"><small>Клієнт</small>Ringel, бренд посуду для кухні</div>
 <div data-t="18"><small>Сфера</small>Сковорідки, каструлі, кухонне приладдя</div>
@@ -540,7 +564,6 @@ window.__lang=l; document.documentElement.lang=l;})();
 <div><small data-t="20">Дизайн</small>dnk13 \\ nastyakami</div>
 </div>
 </div>
-<div class="scroll-hint" data-t="21">гортайте</div>
 </section>
 
 <section class="pad" id="task">
@@ -550,7 +573,7 @@ window.__lang=l; document.documentElement.lang=l;})();
 <div class="ps">
 <div class="ps-r" data-r="fade"><i>01</i><div class="ps-b"><small data-t="a3">було</small><span data-t="a4">Кожен канал виглядав по-своєму, бренд впізнавали лише за логотипом у кутку</span></div><div class="ps-x"></div><div class="ps-a"><small data-t="a5">стало</small><span data-t="a6">Одна стилістика для всіх каналів</span><em data-t="a7">Кольори, шрифти, плашки й композиція однакові в Instagram, на сайті, у Facebook, TikTok і на маркетплейсах.</em></div></div>
 <div class="ps-r" data-r="fade"><i>02</i><div class="ps-b"><small data-t="a3">було</small><span data-t="a8">Кожен макет збирали з нуля, і результат залежав від того, хто його робив</span></div><div class="ps-x"></div><div class="ps-a"><small data-t="a5">стало</small><span data-t="a9">Шаблони за рубрикатором</span><em data-t="a10">SMM обирає рубрику, підставляє фото й текст — і пост уже в стилі бренду.</em></div></div>
-<div class="ps-r" data-r="fade"><i>03</i><div class="ps-b"><small data-t="a3">було</small><span data-t="a11">Змінити упаковку під новий стиль — дорого й довго</span></div><div class="ps-x"></div><div class="ps-a"><small data-t="a5">стало</small><span data-t="a12">Стиль, побудований на упаковці</span><em data-t="a13">Кольори й шрифти взяли з коробок, що вже стоять на полицях. Підлаштувати соцмережі — швидше й дешевше.</em></div></div>
+<div class="ps-r" data-r="fade"><i>03</i><div class="ps-b"><small data-t="a3">було</small><span data-t="a11">Змінити упаковку під новий стиль — дорого й довго</span></div><div class="ps-x"></div><div class="ps-a"><small data-t="a5">стало</small><span data-t="a12">Стиль, побудований на упаковці</span><em data-t="a13">Кольори, шрифти й текстури взяли з коробок, що вже стоять на полицях. Підлаштувати соцмережі — швидше й дешевше.</em></div></div>
 <div class="ps-r" data-r="fade"><i>04</i><div class="ps-b"><small data-t="a3">було</small><span data-t="a14">Товар губився серед сотень карток на маркетплейсі</span></div><div class="ps-x"></div><div class="ps-a"><small data-t="a5">стало</small><span data-t="a15">Картки, що читаються за секунду</span><em data-t="a16">Велика назва, характеристики плитками й один жовтий акцент, помітні навіть у мініатюрі.</em></div></div>
 </div>
 </div>
@@ -569,10 +592,10 @@ window.__lang=l; document.documentElement.lang=l;})();
 <div class="who2">
 <div class="lab" data-t="w12">Хто користується брендбуком</div>
 <div class="who2-g" data-r="">
-<div><i>✦</i><b data-t="w13">Дизайнери</b><span data-t="w14">макети, обкладинки, соцмережі</span></div>
-<div><i>✦</i><b data-t="w15">Друкарні й виробництво</b><span data-t="w16">метал, пластик, текстиль, картон</span></div>
-<div><i>✦</i><b data-t="w17">Маркетологи і SMM</b><span data-t="w18">пости, відео, банери</span></div>
-<div><i>✦</i><b data-t="w19">Партнери й інфлюенсери</b><span data-t="w20">спільний контент і колаборації</span></div>
+<div><b data-t="w13">Дизайнери</b><span data-t="w14">макети, обкладинки, соцмережі</span></div>
+<div><b data-t="w15">Друкарні й виробництво</b><span data-t="w16">метал, пластик, текстиль, картон</span></div>
+<div><b data-t="w17">Маркетологи і SMM</b><span data-t="w18">пости, відео, банери</span></div>
+<div><b data-t="w19">Партнери й інфлюенсери</b><span data-t="w20">спільний контент і колаборації</span></div>
 </div>
 </div>
 <div class="inside" data-r="">
@@ -582,9 +605,20 @@ window.__lang=l; document.documentElement.lang=l;})();
 </div>
 </section>
 
+<section class="pad" id="book">
+<div class="w">
+<div class="num-t" data-t="bb1">03 · Брендбук</div>
+<div class="bb-hd">
+<div class="bb-num" data-r=""><b id="bbN" data-to="59">59</b><span data-t="bb2">сторінок правил, шаблонів і прикладів</span></div>
+<p class="bb-p" data-r="" data-t="bb3">Від логотипа і кольорів до готових рубрик, сторіс, обкладинок і карток для маркетплейсів. На кожне питання «а як тут зробити?» у брендбуку вже є сторінка з відповіддю.</p>
+</div>
+</div>
+<div class="wall-wrap" aria-hidden="true"><div class="wall" id="wall"><img alt="" loading="lazy" src="img/bb/01.webp" width="640" height="360"/><img alt="" loading="lazy" src="img/bb/02.webp" width="640" height="360"/><img alt="" loading="lazy" src="img/bb/03.webp" width="640" height="360"/><img alt="" loading="lazy" src="img/bb/04.webp" width="640" height="360"/><img alt="" loading="lazy" src="img/bb/05.webp" width="640" height="360"/><img alt="" loading="lazy" src="img/bb/06.webp" width="640" height="360"/><img alt="" loading="lazy" src="img/bb/07.webp" width="640" height="360"/><img alt="" loading="lazy" src="img/bb/08.webp" width="640" height="360"/><img alt="" loading="lazy" src="img/bb/09.webp" width="640" height="360"/><img alt="" loading="lazy" src="img/bb/10.webp" width="640" height="360"/><img alt="" loading="lazy" src="img/bb/11.webp" width="640" height="360"/><img alt="" loading="lazy" src="img/bb/12.webp" width="640" height="360"/><img alt="" loading="lazy" src="img/bb/13.webp" width="640" height="360"/><img alt="" loading="lazy" src="img/bb/14.webp" width="640" height="360"/><img alt="" loading="lazy" src="img/bb/15.webp" width="640" height="360"/><img alt="" loading="lazy" src="img/bb/16.webp" width="640" height="360"/><img alt="" loading="lazy" src="img/bb/17.webp" width="640" height="360"/><img alt="" loading="lazy" src="img/bb/18.webp" width="640" height="360"/><img alt="" loading="lazy" src="img/bb/19.webp" width="640" height="360"/><img alt="" loading="lazy" src="img/bb/20.webp" width="640" height="360"/><img alt="" loading="lazy" src="img/bb/21.webp" width="640" height="360"/><img alt="" loading="lazy" src="img/bb/22.webp" width="640" height="360"/><img alt="" loading="lazy" src="img/bb/23.webp" width="640" height="360"/><img alt="" loading="lazy" src="img/bb/24.webp" width="640" height="360"/><img alt="" loading="lazy" src="img/bb/25.webp" width="640" height="360"/><img alt="" loading="lazy" src="img/bb/26.webp" width="640" height="360"/><img alt="" loading="lazy" src="img/bb/27.webp" width="640" height="360"/><img alt="" loading="lazy" src="img/bb/28.webp" width="640" height="360"/><img alt="" loading="lazy" src="img/bb/29.webp" width="640" height="360"/><img alt="" loading="lazy" src="img/bb/30.webp" width="640" height="360"/><img alt="" loading="lazy" src="img/bb/31.webp" width="640" height="360"/><img alt="" loading="lazy" src="img/bb/32.webp" width="640" height="360"/><img alt="" loading="lazy" src="img/bb/33.webp" width="640" height="360"/><img alt="" loading="lazy" src="img/bb/34.webp" width="640" height="360"/><img alt="" loading="lazy" src="img/bb/35.webp" width="640" height="360"/><img alt="" loading="lazy" src="img/bb/36.webp" width="640" height="360"/><img alt="" loading="lazy" src="img/bb/37.webp" width="640" height="360"/><img alt="" loading="lazy" src="img/bb/38.webp" width="640" height="360"/><img alt="" loading="lazy" src="img/bb/39.webp" width="640" height="360"/><img alt="" loading="lazy" src="img/bb/40.webp" width="640" height="360"/><img alt="" loading="lazy" src="img/bb/41.webp" width="640" height="360"/><img alt="" loading="lazy" src="img/bb/42.webp" width="640" height="360"/><img alt="" loading="lazy" src="img/bb/43.webp" width="640" height="360"/><img alt="" loading="lazy" src="img/bb/44.webp" width="640" height="360"/><img alt="" loading="lazy" src="img/bb/45.webp" width="640" height="360"/><img alt="" loading="lazy" src="img/bb/46.webp" width="640" height="360"/><img alt="" loading="lazy" src="img/bb/47.webp" width="640" height="360"/><img alt="" loading="lazy" src="img/bb/48.webp" width="640" height="360"/><img alt="" loading="lazy" src="img/bb/49.webp" width="640" height="360"/><img alt="" loading="lazy" src="img/bb/50.webp" width="640" height="360"/><img alt="" loading="lazy" src="img/bb/51.webp" width="640" height="360"/><img alt="" loading="lazy" src="img/bb/52.webp" width="640" height="360"/><img alt="" loading="lazy" src="img/bb/53.webp" width="640" height="360"/><img alt="" loading="lazy" src="img/bb/54.webp" width="640" height="360"/><img alt="" loading="lazy" src="img/bb/55.webp" width="640" height="360"/><img alt="" loading="lazy" src="img/bb/56.webp" width="640" height="360"/><img alt="" loading="lazy" src="img/bb/57.webp" width="640" height="360"/><img alt="" loading="lazy" src="img/bb/58.webp" width="640" height="360"/><img alt="" loading="lazy" src="img/bb/59.webp" width="640" height="360"/></div></div>
+</section>
+
 <section class="pad" id="logo">
 <div class="w">
-<div class="num-t" data-t="73">03 · Логобук</div>
+<div class="num-t" data-t="73">04 · Логобук</div>
 <div class="sh"><h2 data-r="" data-t="74">Щит і <mark>три смуги</mark></h2><p data-r="" data-t="75">Логотип у бренду вже був. Я зібрала для нього правила: версії, захисне поле, фони й заборони, щоб Ringel виглядав однаково на коробці, в рекламі й у сторіс.</p></div>
 <div class="lstage">
 <div class="lbox" data-r="scale" data-v="color" id="lbox"><svg aria-label="Логотип Ringel" class="rl" role="img" viewBox="0 0 640 293.5"><path class="r-sh" d="M320 0C155.218 0 24.9576 29.1837 0 35.1632V244.893C24.9576 250.917 155.218 280.101 320 280.101C484.782 280.101 615.042 250.917 640 244.938V35.2078C615.042 29.1837 484.782 0 320 0Z"/><path class="r-y" d="M212.117 275.949V289.425C100.587 281.17 19.1297 262.874 0 258.322V244.846C19.1297 249.442 100.542 267.738 212.117 275.949Z"/><path class="r-k" d="M639.997 244.846V258.322C620.867 262.874 539.455 281.214 427.88 289.425V275.949C539.455 267.693 620.867 249.398 639.997 244.846Z"/><path class="r-r" d="M319.951 280.016C281.825 280.016 245.612 278.454 212.069 275.955V289.431C245.612 291.885 281.825 293.492 319.951 293.492C358.077 293.492 394.29 291.93 427.834 289.431V275.955C394.29 278.409 358.077 280.016 319.951 280.016Z"/><path class="r-l" d="M148 147.619C150.314 146.726 152.093 146.057 153.917 145.209C164.105 140.702 169.176 132.447 167.842 122.585C166.729 113.884 161.48 108.618 153.873 105.271C144.664 101.211 134.832 100.006 124.867 99.8719C123.354 99.8719 121.886 99.7827 120.373 99.7827H64.3633V180.239H99.0637V150.787H116.992L135.811 180.239H170.867C162.325 168.101 152.716 154.312 148 147.619ZM132.029 131.733C130.516 137.668 126.29 140.881 120.373 141.238C119.617 141.327 118.193 141.327 116.547 141.372H99.0637V108.663C99.0637 108.663 114.857 108.663 117.526 108.752C126.646 108.975 131.807 113.482 132.83 122.63C133.141 125.62 132.83 128.788 132.029 131.688"/><path class="r-l" d="M204.294 117.584L215.015 116.647V180.235H185.876V137.754C185.876 127.267 193.884 118.476 204.294 117.584Z"/><path class="r-l" d="M217.131 99.4219C217.131 105.223 209.613 109.908 200.404 109.908C191.195 109.908 183.677 105.223 183.677 99.4219C183.677 93.6209 191.151 88.9354 200.404 88.9354C209.657 88.9354 217.131 93.6209 217.131 99.4219Z"/><path class="r-l" d="M291.927 168.721C291.927 166.4 292.016 163.723 291.927 161.001V139.939C291.927 131.371 284.987 124.41 276.401 124.41C267.815 124.41 260.875 131.371 260.875 139.939V180.234H231.646V143.687C231.646 128.203 244.147 115.619 259.629 115.619H292.995C308.387 115.619 320.889 128.069 320.978 143.464V146.364C320.978 161.403 321.022 180.234 321.022 180.234H291.927V168.721Z"/><path class="r-l" d="M396.542 122.49C392.939 120.75 390.714 119.099 386.399 117.76C379.459 115.663 372.03 115.127 364.867 116.02C358.194 116.912 350.587 118.787 345.204 122.936C341.022 126.149 338.174 130.746 336.706 135.833C334.26 144.623 334.304 153.459 337.018 162.25C339.42 170.103 344.714 175.28 352.322 177.913C355.703 179.117 359.217 180.01 362.732 180.456C374.832 181.973 386.577 181.973 396.32 171.308V180.233C396.631 191.032 389.068 196.297 380.304 197.011C371.763 197.681 363.266 196.788 355.035 194.155C354.057 193.798 353.3 193.575 352.811 193.308L351.031 192.638L347.739 205.668L350.364 206.516C350.898 206.65 351.921 206.962 352.855 207.275C364.956 210.666 377.457 211.559 389.958 210.8C398.722 210.22 407.13 208.123 414.693 203.303C421.189 199.198 425.548 188.533 425.593 180.501V116.778L396.676 122.49H396.542ZM396.142 157.296C395.92 168.631 381.639 176.708 371.763 171.04C369.004 169.479 367.225 166.712 366.157 163.678C362.954 154.619 363.31 143.731 366.024 134.583C367.581 129.318 371.54 125.435 377.012 124.543C382.929 123.561 389.958 124.766 394.273 129.184C396.498 131.504 396.275 135.386 396.275 138.421C396.186 144.713 396.275 151.005 396.142 157.296Z"/><path class="r-l" d="M501.253 161.852C500.274 164.931 498.717 167.831 496.181 169.884C493.334 172.115 489.686 173.052 486.172 173.052C469.578 173.052 469.889 151.321 469.889 151.321H531.549C531.46 150.428 531.46 149.447 531.416 148.554C531.06 144.493 530.615 140.522 529.191 136.684C527.768 132.936 525.543 129.054 522.518 126.243C519.359 123.476 515.934 121.468 512.063 120.04C495.247 113.837 477.897 113.882 461.081 119.594C442.841 125.752 435.367 145.386 443.597 162.878C447.779 171.669 455.164 176.221 464.15 178.541C478.297 182.2 492.578 182.156 506.858 178.987C513.887 177.426 520.383 174.346 525.321 168.724C528.035 165.645 529.948 162.075 530.793 157.568H502.321C502.232 158.639 502.009 159.889 501.342 161.897M486.127 124.368C502.81 124.368 502.41 142.798 502.41 142.798H469.8C469.8 142.798 469.489 124.368 486.083 124.368"/><path class="r-l" d="M564.853 92.5055L575.574 91.5684V180.235H546.435V112.675C546.435 102.189 554.443 93.4426 564.853 92.5055Z"/></svg><div class="zone"></div>
@@ -599,15 +633,19 @@ window.__lang=l; document.documentElement.lang=l;})();
 
 <section class="pad" id="colors">
 <div class="w">
-<div class="num-t" data-t="k1">04 · Кольори й шрифти</div>
-<div class="sh"><h2 data-r="" data-t="k2">Не вигадували&nbsp;— <mark>взяли з упаковки</mark></h2><p data-r="" data-t="k3">Кольори й шрифти ми взяли з упаковки, яка вже стоїть на полицях. Передрукувати пакування — дорого й довго, а підлаштувати під нього соцмережі — швидко й дешево. Так покупець бачить ту саму коробку в магазині й у стрічці.</p></div>
+<div class="num-t" data-t="k1">05 · Кольори, шрифти, текстура</div>
+<div class="sh"><h2 data-r="" data-t="k2">Не вигадували&nbsp;— <mark>взяли з упаковки</mark></h2><p data-r="" data-t="k3">Кольори, шрифти й текстуру ми взяли з упаковки, яка вже стоїть на полицях. Передрукувати пакування — дорого й довго, а підлаштувати під нього соцмережі — швидко й дешево. Так покупець бачить ту саму коробку в магазині й у стрічці.</p></div>
 <div class="src" data-r="">
 <div class="src-a"><span class="lab" data-t="k4">упаковка</span><b data-t="k5">уже є</b><div class="src-sw"><i style="background:#FFDD00"></i><i style="background:#A81815"></i><i style="background:#1D1D1B"></i><i style="background:#F8F2E6"></i></div></div>
 <div class="src-ar" aria-hidden="true"></div>
 <div class="src-b"><span class="lab" data-t="k6">соцмережі, сайт, маркетплейси</span><b data-t="k7">підлаштували</b><div class="src-sw"><i style="background:#FFDD00"></i><i style="background:#A81815"></i><i style="background:#1D1D1B"></i><i style="background:#F8F2E6"></i><i style="background:#2F303A"></i><i style="background:#67703F"></i></div><p data-t="k8">До кольорів упаковки додали темний Steel Void як фон для стрічки й оливковий для іміджевих плашок.</p></div>
 </div>
+<div class="tex" data-r="" id="tex">
+<div class="tex-a"><span class="lab" data-t="k15">текстура з упаковки</span><b data-t="k16">Бетон</b><p data-t="k17">Темна бетонна текстура з коробок Ringel стала фоном для обкладинок рецептів і товарів. Вона додає відчуття справжньої кухні й тактильності, а знайома з полиці фактура одразу пов’язує пост із продуктом.</p></div>
+<div class="tex-b"><img alt="Обкладинка рецепта з бетонною текстурою" loading="lazy" src="img/p-rc2.webp" width="720" height="1280"/></div>
+</div>
 <div class="pal">
-<div class="lab" data-t="85">Палітра · натисніть, щоб скопіювати HEX</div>
+<div class="lab" data-t="85">Палітра: натисніть на колір, щоб скопіювати HEX</div>
 <div class="sw" data-r="">
 <button data-hex="#FFDD00" style="background:#FFDD00;color:#1D1D1B" type="button"><b>Bright Honey</b><span><small>#FFDD00</small>Pantone 109 U</span></button>
 <button class="dk" data-hex="#A81815" style="background:#A81815" type="button"><b>Spiced Chili</b><span><small>#A81815</small>Pantone 1807 U</span></button>
@@ -638,7 +676,7 @@ window.__lang=l; document.documentElement.lang=l;})();
 
 <section class="pad" id="gfx">
 <div class="w">
-<div class="num-t" data-t="b1">05 · Графічна мова</div>
+<div class="num-t" data-t="b1">06 · Графічна мова</div>
 <div class="sh"><h2 data-r="" data-t="b2">Деталі, які <mark>впізнаються</mark> без логотипа</h2><p data-r="" data-t="b3">Я зібрала набір елементів, з яких складається кожен макет: цінник, плашки рубрик, хештег-стрічка і триколірна смуга. Побачиш хоча б один у стрічці — і вже знаєш, що це Ringel.</p></div>
 <div class="gx">
 <div class="g-price" data-r=""><span class="lab" data-t="b4">цінник і знижка</span><div class="disc">-20%</div><div class="price"><s>1820<sup>00</sup></s><b><span id="cnt" data-to="1456">1456</span><sup>00</sup></b><small data-t="b5">грн / шт</small></div><span class="dates">20.06 – 26.06.2025</span></div>
@@ -651,7 +689,7 @@ window.__lang=l; document.documentElement.lang=l;})();
 
 <section class="pad" id="rubrics">
 <div class="w">
-<div class="num-t" data-t="r1">06 · Рубрикатор і шаблони</div>
+<div class="num-t" data-t="r1">07 · Рубрикатор і шаблони</div>
 <div class="sh"><h2 data-r="" data-t="r2">Рубрикатор, за яким <mark>живе Instagram</mark></h2><p data-r="" data-t="r3">Рубрикатор — це список тем, про які бренд говорить регулярно. Для кожної рубрики я зробила свій шаблон, і зараз Instagram Ringel ведеться саме за ним: SMM обирає рубрику, підставляє фото й текст — і пост готовий.</p></div>
 <div class="rb" id="rb">
 <div class="rb-tabs" role="tablist" id="rbTabs"></div>
@@ -699,7 +737,7 @@ window.__lang=l; document.documentElement.lang=l;})();
 
 <section class="pad" id="every" style="padding-top:0">
 <div class="w">
-<div class="num-t" data-t="d1">07 · Сторіс, Reels, банери</div>
+<div class="num-t" data-t="d1">08 · Сторіс, Reels, банери</div>
 <div class="sh"><h2 data-r="" data-t="d2">Пост, сторіс, картка&nbsp;— <mark>одна мова</mark></h2><p data-r="" data-t="d3">Шаблони є не лише для стрічки. Той самий набір кольорів, шрифтів і плашок розкладається на вертикаль для сторіс і Reels, обкладинки товарів, картки для маркетплейсу й банери для сайту.</p></div>
 <div class="fan" data-r="fade" id="fan">
 <div class="fc"><img alt="" loading="lazy" src="img/p-rc1.webp" width="720" height="1280"/><span data-t="d4">обкладинка Reels</span></div>
@@ -713,7 +751,7 @@ window.__lang=l; document.documentElement.lang=l;})();
 
 <section class="pad" id="cards">
 <div class="w">
-<div class="num-t" data-t="120">08 · Маркетплейси й обкладинки</div>
+<div class="num-t" data-t="120">09 · Маркетплейси й обкладинки</div>
 <div class="sh"><h2 data-r="" data-t="121">Одна картка&nbsp;— <mark class="rd">одне питання</mark></h2><p data-r="" data-t="122">Кожна картка відповідає на одне питання покупця: який розмір, що всередині, чим особлива. Кремовий фон, назва на темній плашці, характеристики плитками — порівнювати зручно навіть у мініатюрі.</p></div>
 <div class="mp3" data-r="" id="mp3">
 <div class="card3"><img alt="Картка: каструля Bremen" loading="lazy" src="img/p-mp1.webp" width="900" height="900"/></div>
@@ -741,7 +779,7 @@ window.__lang=l; document.documentElement.lang=l;})();
 <section class="pad result" id="result">
 <svg aria-hidden="true" class="rl rmark" viewBox="0 0 640 293.5"><path class="r-sh" d="M320 0C155.218 0 24.9576 29.1837 0 35.1632V244.893C24.9576 250.917 155.218 280.101 320 280.101C484.782 280.101 615.042 250.917 640 244.938V35.2078C615.042 29.1837 484.782 0 320 0Z"/><path class="r-y" d="M212.117 275.949V289.425C100.587 281.17 19.1297 262.874 0 258.322V244.846C19.1297 249.442 100.542 267.738 212.117 275.949Z"/><path class="r-k" d="M639.997 244.846V258.322C620.867 262.874 539.455 281.214 427.88 289.425V275.949C539.455 267.693 620.867 249.398 639.997 244.846Z"/><path class="r-r" d="M319.951 280.016C281.825 280.016 245.612 278.454 212.069 275.955V289.431C245.612 291.885 281.825 293.492 319.951 293.492C358.077 293.492 394.29 291.93 427.834 289.431V275.955C394.29 278.409 358.077 280.016 319.951 280.016Z"/><path class="r-l" d="M148 147.619C150.314 146.726 152.093 146.057 153.917 145.209C164.105 140.702 169.176 132.447 167.842 122.585C166.729 113.884 161.48 108.618 153.873 105.271C144.664 101.211 134.832 100.006 124.867 99.8719C123.354 99.8719 121.886 99.7827 120.373 99.7827H64.3633V180.239H99.0637V150.787H116.992L135.811 180.239H170.867C162.325 168.101 152.716 154.312 148 147.619ZM132.029 131.733C130.516 137.668 126.29 140.881 120.373 141.238C119.617 141.327 118.193 141.327 116.547 141.372H99.0637V108.663C99.0637 108.663 114.857 108.663 117.526 108.752C126.646 108.975 131.807 113.482 132.83 122.63C133.141 125.62 132.83 128.788 132.029 131.688"/><path class="r-l" d="M204.294 117.584L215.015 116.647V180.235H185.876V137.754C185.876 127.267 193.884 118.476 204.294 117.584Z"/><path class="r-l" d="M217.131 99.4219C217.131 105.223 209.613 109.908 200.404 109.908C191.195 109.908 183.677 105.223 183.677 99.4219C183.677 93.6209 191.151 88.9354 200.404 88.9354C209.657 88.9354 217.131 93.6209 217.131 99.4219Z"/><path class="r-l" d="M291.927 168.721C291.927 166.4 292.016 163.723 291.927 161.001V139.939C291.927 131.371 284.987 124.41 276.401 124.41C267.815 124.41 260.875 131.371 260.875 139.939V180.234H231.646V143.687C231.646 128.203 244.147 115.619 259.629 115.619H292.995C308.387 115.619 320.889 128.069 320.978 143.464V146.364C320.978 161.403 321.022 180.234 321.022 180.234H291.927V168.721Z"/><path class="r-l" d="M396.542 122.49C392.939 120.75 390.714 119.099 386.399 117.76C379.459 115.663 372.03 115.127 364.867 116.02C358.194 116.912 350.587 118.787 345.204 122.936C341.022 126.149 338.174 130.746 336.706 135.833C334.26 144.623 334.304 153.459 337.018 162.25C339.42 170.103 344.714 175.28 352.322 177.913C355.703 179.117 359.217 180.01 362.732 180.456C374.832 181.973 386.577 181.973 396.32 171.308V180.233C396.631 191.032 389.068 196.297 380.304 197.011C371.763 197.681 363.266 196.788 355.035 194.155C354.057 193.798 353.3 193.575 352.811 193.308L351.031 192.638L347.739 205.668L350.364 206.516C350.898 206.65 351.921 206.962 352.855 207.275C364.956 210.666 377.457 211.559 389.958 210.8C398.722 210.22 407.13 208.123 414.693 203.303C421.189 199.198 425.548 188.533 425.593 180.501V116.778L396.676 122.49H396.542ZM396.142 157.296C395.92 168.631 381.639 176.708 371.763 171.04C369.004 169.479 367.225 166.712 366.157 163.678C362.954 154.619 363.31 143.731 366.024 134.583C367.581 129.318 371.54 125.435 377.012 124.543C382.929 123.561 389.958 124.766 394.273 129.184C396.498 131.504 396.275 135.386 396.275 138.421C396.186 144.713 396.275 151.005 396.142 157.296Z"/><path class="r-l" d="M501.253 161.852C500.274 164.931 498.717 167.831 496.181 169.884C493.334 172.115 489.686 173.052 486.172 173.052C469.578 173.052 469.889 151.321 469.889 151.321H531.549C531.46 150.428 531.46 149.447 531.416 148.554C531.06 144.493 530.615 140.522 529.191 136.684C527.768 132.936 525.543 129.054 522.518 126.243C519.359 123.476 515.934 121.468 512.063 120.04C495.247 113.837 477.897 113.882 461.081 119.594C442.841 125.752 435.367 145.386 443.597 162.878C447.779 171.669 455.164 176.221 464.15 178.541C478.297 182.2 492.578 182.156 506.858 178.987C513.887 177.426 520.383 174.346 525.321 168.724C528.035 165.645 529.948 162.075 530.793 157.568H502.321C502.232 158.639 502.009 159.889 501.342 161.897M486.127 124.368C502.81 124.368 502.41 142.798 502.41 142.798H469.8C469.8 142.798 469.489 124.368 486.083 124.368"/><path class="r-l" d="M564.853 92.5055L575.574 91.5684V180.235H546.435V112.675C546.435 102.189 554.443 93.4426 564.853 92.5055Z"/></svg>
 <div class="w" style="position:relative;z-index:1">
-<div class="num-t" data-t="144">09 · Результат</div>
+<div class="num-t" data-t="144">10 · Результат</div>
 <p class="lead" data-r="" data-t="145">Тепер будь-хто в команді Ringel може зробити пост, сторіс чи картку товару в стилі бренду: <em>за шаблоном і правилами</em>, без дизайнера на кожну дрібницю. А бренд однаково впізнається на полиці, у стрічці й на маркетплейсі.</p>
 <div class="credits" data-r="">
 <div data-t="146"><small>Обсяг</small>Брендбук на 59 сторінок: логобук, кольори й шрифти, ієрархія, графічні елементи, рубрикатор і шаблони постів, сторіс і актуальне, обкладинки, картки для маркетплейсів, серії, поради для дизайнерів</div>
@@ -824,6 +862,20 @@ if(mp3&&matchMedia('(hover:hover)').matches&&!RM0){mp3.querySelectorAll('.card3'
 /* fan: click a card to bring it to the centre */
 const fan=document.getElementById('fan');
 if(fan) fan.addEventListener('click',e=>{const c=e.target.closest('.fc'); if(!c) return; const mid=fan.children[2]; if(c===mid) return; const ph=document.createElement('i'); fan.replaceChild(ph,c); fan.replaceChild(c,mid); fan.replaceChild(mid,ph);});
+/* brand book wall */
+const wall=document.getElementById('wall');
+if(wall){const ims=[...wall.children], N=wall.closest('.wall-wrap')&&innerWidth<900?5:6, cols=[];
+ for(let c=0;c<N;c++){const d=document.createElement('div'); d.className='wcol'; cols.push(d)}
+ ims.forEach((im,i)=>cols[i%N].appendChild(im));
+ cols.forEach(d=>{[...d.children].forEach(im=>{const c=im.cloneNode(); d.appendChild(c)}); wall.appendChild(d)});
+ const wrap=wall.parentElement; let tick=false;
+ const upd=()=>{tick=false; const r=wrap.getBoundingClientRect(); const p=(innerHeight-r.top)/(innerHeight+r.height); cols.forEach((d,i)=>{const dir=i%2?1:-1; d.style.transform=`translateY(${(RM0?0:(p-.5)*dir*38)-(i%2?25:10)}%)`})};
+ addEventListener('scroll',()=>{if(!tick){tick=true;requestAnimationFrame(upd)}},{passive:true}); upd();}
+const bbN=document.getElementById('bbN');
+if(bbN) new IntersectionObserver((es,o)=>{if(!es[0].isIntersecting)return; o.disconnect(); if(RM0)return; const to=+bbN.dataset.to; let s=null; const f=t=>{if(!s)s=t; const p=Math.min((t-s)/1600,1); bbN.textContent=Math.round(to*(1-Math.pow(1-p,3))); if(p<1)requestAnimationFrame(f)}; requestAnimationFrame(f)},{threshold:.5}).observe(bbN);
+/* texture light */
+const tex=document.querySelector('.tex-a');
+if(tex) tex.addEventListener('pointermove',e=>{const r=tex.getBoundingClientRect(); tex.style.setProperty('--mx',(e.clientX-r.left)+'px'); tex.style.setProperty('--my',(e.clientY-r.top)+'px')});
 /* rubricator */
 const RB=[
  {n:'Рецепт',w:'Страва дня, сезонні рецепти, відео з кухні. Герой кадру — їжа в посуді Ringel.',img:['p-feed1','p-feed8'],c:['фото страви','назва рецепта'],f:['логотип зліва вгорі','великий заголовок','жовта плашка «Рецепт» справа внизу']},
