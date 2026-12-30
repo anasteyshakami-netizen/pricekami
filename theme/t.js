@@ -10,6 +10,8 @@ addEventListener('pointermove',e=>{if(scrollY>innerHeight)return;tx=e.clientX/in
 const ol=$('#olCard'),mf=$('#mfCard'),gr=ol.parentNode;gr.prepend(mf);gr.insertBefore(ol,gr.children[3].nextSibling);if(gr.children[3]!==ol)gr.insertBefore(ol,gr.children[3]);
 gr.style.marginTop="40px";const nw=$('.new');if(nw){nw.style.cssText='margin:0;color:#fff';ol.querySelector('.case-info').prepend(nw)}
 const nc=$('.cats.pcat .nc');nc&&nc.classList.add('ac');
+const hp=$('.hero.hx>.hx-p');if(hp){const fy=()=>{const r=hp.getBoundingClientRect(),q=hp.parentNode.getBoundingClientRect();if(!r.height)return;document.body.style.setProperty('--fy',Math.round(r.top+scrollY)+'px');document.body.style.setProperty('--fh',Math.round(r.top-q.top)+'px')};
+fy();addEventListener('load',fy);addEventListener('resize',fy);document.fonts&&document.fonts.ready.then(fy);new ResizeObserver(fy).observe(hp.parentNode)}
 const h=$('header'),f=()=>h.classList.toggle('on',scrollY>20);addEventListener('scroll',f,{passive:true});f();
 })();;(()=>{
 const HEROES=[{"n":"кіт","o":"#fff","eye":"#0e0b0c","pupil":1,"ew":2,"eh":2,"ey":[[3,5],[8,5]],"c":{"k":"#0e0b0c","p":"#ff3c9e","w":"#fff"},"b":[".k.........k..",".kk.......kk..",".kpk.....kpk..",".kkkkkkkkkkk..","kkkkkkkkkkkkk.","kkkkkkkkkkkkk.","kkkkkkkkkkkkk.","kkkkkkpkkkkkk.",".kkkkkkkkkkk.k","..kkkkkkkkk..k","..kkkkkkkkkkk.","..kkkkkkkkk..."],"l":[["..kk.....kk...","..kk.....kk..."],["...kk...kk....","...kk...kk...."]]},{"n":"крапелька","o":"#fff","eye":"#0e0b0c","pupil":1,"ew":2,"eh":2,"ey":[[3,5],[8,5]],"c":{"k":"#ff1f8a","p":"#ff9dcb","w":"#fff"},"b":["......k.......",".....kkk......","....kkkkk.....","..kkppkkkkk...",".kkppkkkkkkk..",".kpkkkkkkkkk..","kkkkkkkkkkkkk.","kkkkkkkkkkkkk.","kkkkkkkkkkkkk.","kkkkkkkkkkkkk.",".kkkkkkkkkkk..","..kkkkkkkkk..."],"l":[["...kk...kk....","...kk...kk...."],["....kk.kk.....","....kk.kk....."]]}];
@@ -45,11 +47,12 @@ el.append(cv);document.body.append(el,say);
 const still=matchMedia('(prefers-reduced-motion:reduce)').matches;
 let chat=false,home=0,S=3,hero=0,base=0,tbase=0,x=0,y=0,tx=0,dir=1,jump=null,pend=null,mx=0,my=0,last=performance.now(),active=last,sayT=0,sec='',dead=false;
 try{const i=HEROES.findIndex(h=>h.n===localStorage.getItem('kamiHero'));if(i>=0)hero=i}catch(e){}
-const size=()=>{S=3;cv.style.width=18*S+'px';cv.style.height=20*S+'px';x=Math.min(x,innerWidth-18*S);tx=Math.min(tx,innerWidth-18*S)};
-x=tx=innerWidth;size();x=tx=innerWidth-18*S-64;
+const ph=()=>innerWidth<700;let tuck=0,tuckTo=0;
+const size=()=>{S=!ph()&&devicePixelRatio>=1.5?2.5:2;cv.style.width=18*S+'px';cv.style.height=20*S+'px';x=Math.min(x,innerWidth-18*S);tx=Math.min(tx,innerWidth-18*S)};
+x=tx=innerWidth;size();x=tx=innerWidth-18*S-(ph()?10:54);
 let asking=false,asked=false;
-let sayF=null,saidAt=0;const hush=()=>{clearTimeout(sayT);sayT=setTimeout(()=>say.classList.remove('on'),4500)};
-const speak=m=>{if(asking)return;sayF=typeof m==='function'?m:()=>m;say.textContent=sayF();say.classList.add('on');saidAt=performance.now();hush()};
+let sayF=null,saidAt=0;const hush=()=>{clearTimeout(sayT);sayT=setTimeout(()=>say.classList.remove('on'),ph()?2600:4500)};
+const speak=(m,must)=>{if(asking||(ph()&&!must&&sayBlocked(m)))return;sayF=typeof m==='function'?m:()=>m;say.textContent=sayF();say.classList.add('on');saidAt=performance.now();hush()};
 function draw(now){
  const h=HEROES[hero],run=Math.abs(tx-x)>2,sleep=now-active>14000&&!run&&!jump;
  const L=h.l[run||jump?Math.floor(now/110)%2:0],rows=h.b.concat(L),g={},oy=19-rows.length;
@@ -66,7 +69,7 @@ function draw(now){
 }
 function burst(px,py){if(still)return;for(let i=0;i<12;i++){const s=document.createElement('i');s.className='pet-fx';s.style.cssText=`left:${px}px;top:${py}px;background:${i%2?'#fff':'#ff3c9e'}`;document.body.append(s);const a=i/12*6.283,d=28+i%3*12;
  s.animate([{transform:'translate(0,0)',opacity:1},{transform:`translate(${Math.cos(a)*d}px,${Math.sin(a)*d}px)`,opacity:0}],{duration:550,easing:'steps(7)'}).onfinish=()=>s.remove()}}
-let perch=null;
+let perch=null,nod=-1e4,lastLeap=-1e5,busyT=-1e5;
 const PL='.case,a.nc .nb,.qp,.step,details.acc,figure,.card';
 const floorY=()=>innerHeight-6,clampX=v=>Math.max(4,Math.min(innerWidth-18*S-4,v));
 const upOf=p=>{const r=p.el.getBoundingClientRect();return floorY()-(p.edge==='top'?r.top+3:r.bottom-8)};
@@ -83,15 +86,21 @@ function loop(now){
   if(j.pt&&p>=.5){burst(j.pt[0],j.pt[1]);j.pt=null}if(p===1){jump=null;perch=j.on;base=u1;tx=x}}
  else if(perch){if(gone(perch))leapTo(x,0,null);else{base=upOf(perch);x=tx=clampX(perch.el.getBoundingClientRect().left+perch.dx)}}
  else{base=0;const d=tx-x;if(Math.abs(d)>2){dir=d>0?1:-1;x+=dir*Math.min(Math.abs(d),(still?1e5:520)*dt)}}
- const walk=!jump&&!perch&&Math.abs(tx-x)>2,bob=walk?(Math.floor(now/110)%2)*S:0;
- el.style.transform=`translate3d(${Math.round(x)}px,${-Math.round(base+bob)}px,0)`;cv.style.transform=`scaleX(${dir})`;
- const w=say.offsetWidth;say.style.transform=`translate3d(${Math.max(8,Math.min(innerWidth-w-8,x+9*S-w/2))}px,${-Math.round(Math.min(base+20*S+14,innerHeight-say.offsetHeight-12))}px,0)`;
+ const walk=!jump&&!perch&&Math.abs(tx-x)>2,nd=now-nod,bob=walk?(Math.floor(now/110)%2)*S:nd<360&&!jump&&!still?Math.round(Math.sin(nd/360*Math.PI)*2)*S:0;
+ if(jump||perch||chat||base>1||!ph())tuckTo=0;tuck+=(tuckTo-tuck)*Math.min(1,dt*14);
+ el.style.transform=`translate3d(${Math.round(x)}px,${Math.round(tuck-base-bob)}px,0)`;cv.style.transform=`scaleX(${dir})`;
+ const w=say.offsetWidth;say.style.transform=`translate3d(${Math.max(8,Math.min(innerWidth-w-8,x+9*S-w/2))}px,${-Math.round(Math.min(base-tuck+20*S+12,innerHeight-say.offsetHeight-12))}px,0)`;
  cv.style.pointerEvents=jump||walk?'none':'auto';
- if(!jump&&!chat&&home&&now-home>3500){home=0;avoid()}
+ if(!jump&&!chat&&home&&now-home>(ph()?1300:3500)){home=0;avoid()}
  draw(now);requestAnimationFrame(loop);
 }
 addEventListener('pointerdown',e=>{if(dead||el.contains(e.target)||e.target===tg||say.contains(e.target))return;if(chat){if(!box.contains(e.target)&&innerWidth<700)openChat(false);return}if(box.contains(e.target))return;active=performance.now();
  if(still){burst(e.clientX,e.clientY);return}
+ // натиснули щось корисне: не стрибаємо, лише поглянути й кивнути; вільне місце — стрибок зрідка
+ mx=e.clientX;my=e.clientY;const T0=e.target,cs=T0.closest&&getComputedStyle(T0).cursor;
+ busyT=performance.now();
+ if((T0.closest&&T0.closest('a,button,summary,input,select,textarea,label,canvas,video,[role=button],[tabindex],figure'))||/pointer|grab|resize/.test(cs)||busyT-lastLeap<12000){if(!perch||!jump)nod=busyT;return}
+ lastLeap=busyT;
  home=performance.now();const pt=[e.clientX,e.clientY],pl=e.target.closest&&e.target.closest(PL),spot=pl&&spotOn(pl,e.clientX-9*S);
  if(spot)leapTo(spot.px,spot.up,spot.on,null,pt);
  else leapTo(e.clientX-9*S,0,null,Math.max(0,floorY()-e.clientY-7*S),pt)},{capture:true,passive:true});
@@ -101,7 +110,7 @@ addEventListener('scroll',()=>{active=performance.now();
  if(scrollY+innerHeight>document.documentElement.scrollHeight-300)id='end';
  if(id!==sec&&!CASE){sec=id;if(id&&!chat&&!seen[id]){seen[id]=1;speak(()=>t()[id])}}},{passive:true});
 cv.addEventListener('click',()=>{active=performance.now();openChat(!chat)});
-const seen={},corner=()=>innerWidth-18*S-64,en=()=>localStorage.getItem('kamiLang')==='en';
+const seen={},corner=()=>innerWidth-18*S-(ph()?10:54),en=()=>localStorage.getItem('kamiLang')==='en';
 css.textContent+=`
 .pet-box{position:fixed;right:16px;bottom:88px;z-index:61;width:min(340px,calc(100vw - 32px));max-height:min(520px,calc(100vh - 180px));box-sizing:border-box;padding:16px;border-radius:24px;background:#0e0b0c;border:1px solid rgba(255,255,255,.18);color:#fff;font:14px/1.35 Manrope,sans-serif;box-shadow:0 16px 48px rgba(0,0,0,.55);display:none;flex-direction:column;gap:10px}
 .pet-box.on{display:flex}
@@ -195,11 +204,11 @@ let lastQ='';
 function openChat(v){
  chat=v;if(v){endAsk();cv.style.opacity=1}box.classList.toggle('on',v);say.classList.remove('on');if(!v)return;
  goFloor();home=0;
- box.innerHTML=`<div class="top"><strong>${L3('Чим допомогти?','How can I help?','Come posso aiutarti?')}</strong><button type="button" class="cl" aria-label="${L3('закрити','close','chiudi')}">×</button></div><form><input type="text" autocomplete="off" enterkeyhint="search" placeholder="${L3('логотип, сайт, меню…','logo, website, menu…','logo, sito, menu…')}" aria-label="${L3('Пошук','Search','Cerca')}"></form><div class="pet-res" aria-live="polite"></div><div class="ft"><a href="https://t.me/designkami" target="_blank" rel="noopener">${L3('написати Насті','message Anastasiia','scrivi ad Anastasiia')}</a><button type="button" class="sw">${L3('інший герой','change character','cambia personaggio')}</button></div>`;
+ box.innerHTML=`<div class="top"><strong>${L3('Чим допомогти?','How can I help?','Come posso aiutarti?')}</strong><button type="button" class="cl" aria-label="${L3('закрити','close','chiudi')}">×</button></div><form><input type="text" autocomplete="off" enterkeyhint="search" placeholder="${L3('логотип, сайт, меню…','logo, website, menu…','logo, sito, menu…')}" aria-label="${L3('Пошук','Search','Cerca')}"></form><div class="pet-res" aria-live="polite"></div><div class="ft"><a href="https://t.me/designkami" target="_blank" rel="noopener">${(ph()?L3('написати Насті','message me','scrivimi'):L3('написати Насті','message Anastasiia','scrivi ad Anastasiia'))}</a><button type="button" class="sw hd">${L3('сховати','hide','nascondi')}</button><button type="button" class="sw pk">${(ph()?L3('герой','character','aspetto'):L3('інший герой','change character','cambia personaggio'))}</button></div>`;
  const inp=box.querySelector('input');inp.value=lastQ;show(lastQ);inp.oninput=()=>{lastQ=inp.value;show(lastQ)};
  box.querySelector('form').onsubmit=e=>{e.preventDefault();box.querySelector('.pet-res button,.pet-res a')?.click()};
  box.querySelector('.cl').onclick=()=>openChat(false);
- box.querySelector('.sw').onclick=picker;
+ box.querySelector('.pk').onclick=picker;box.querySelector('.hd').onclick=()=>setHidden(true,true);
  if(matchMedia('(hover:hover)').matches)inp.focus({preventScroll:true});
 }
 addEventListener('keydown',e=>{if(e.key==='Escape'&&chat)openChat(false)});
@@ -259,7 +268,7 @@ function caseTalk(){
  for(const s of document.querySelectorAll('section[id]')){const r=s.getBoundingClientRect();if(r.height&&r.top<innerHeight*.55&&r.bottom>innerHeight*.45)cur=s}
  if(!cur||cur.id==='top'||said.has(cur.id))return;
  const wait=1800-(performance.now()-saidAt);if(wait>0){clearTimeout(saySec);saySec=setTimeout(caseTalk,wait+20);return}
- said.add(cur.id);const hit=SAY.find(x=>x[0].test(cur.id)),ph=TIP[CASE+'/'+cur.id]||(hit?hit[1]:MORE[more++%MORE.length]);speak(()=>L3(...ph));
+ said.add(cur.id);const hit=SAY.find(x=>x[0].test(cur.id)),line=TIP[CASE+'/'+cur.id]||(hit?hit[1]:MORE[more++%MORE.length]);speak(()=>L3(...line),!!TIP[CASE+'/'+cur.id]);
 }
 addEventListener('scroll',caseTalk,{passive:true});
 // не закривати текст
@@ -271,6 +280,8 @@ function textRects(){
  document.querySelectorAll('a.pill,.chips a,.arr,.plus,input').forEach(e=>{if(e.checkVisibility&&!e.checkVisibility({visibilityProperty:true,contentVisibilityAuto:true}))return;const q=e.getBoundingClientRect();q.width&&q.bottom>0&&q.top<innerHeight&&out.push(q)});
  return out;
 }
+function sayBlocked(m){const was=say.textContent;say.textContent=typeof m==='function'?m():m;const w=say.offsetWidth,h=say.offsetHeight;say.textContent=was;
+ const L=Math.max(8,Math.min(innerWidth-w-8,x+9*S-w/2)),B=innerHeight-(base-tuck+20*S+12),T=B-h;return textRects().some(r=>r.right>L&&r.left<L+w&&r.bottom>T&&r.top<B)}
 function freeFn(){
  const rs=textRects(),W=18*S,H=20*S,m=5;
  return(px,up)=>{const feet=floorY()-up,L=px-m,R=px+W+m,T=feet-H-m,B=feet-3;return T>70&&feet<=innerHeight&&!rs.some(q=>q.right>L&&q.left<R&&q.bottom>T&&q.top<B)};
@@ -286,17 +297,17 @@ const allSpots=free=>[...document.querySelectorAll(PL)].flatMap(p=>spots(p,free)
 function avoid(){
  if(dead||chat||asking||jump)return;
  const free=freeFn();
- if((perch||base<1)&&free(x,base)){cv.style.opacity=1;return}
+ if((perch||base<1)&&free(x,base)){cv.style.opacity=1;tuckTo=0;return}
  let best=null;const take=(c,cost)=>{if(!best||cost<best.cost)best={...c,cost}};
  allSpots(free).forEach(c=>take(c,Math.hypot(c.px-x,c.up-base)));
  for(let px=corner();px>=8;px-=32)if(free(px,0))take({px,up:0,on:null},Math.abs(px-x)+base+160);
- if(best){leapTo(best.px,best.up,best.on);cv.style.opacity=1}else{goFloor();cv.style.opacity=.35}
+ if(best){tuckTo=0;leapTo(best.px,best.up,best.on);cv.style.opacity=1}else{goFloor();if(ph()){cv.style.opacity=1;tuckTo=20*S-9}else cv.style.opacity=.35}
 }
 // іноді сам перестрибує на іншу вільну плашку
-if(!still)setInterval(()=>{const idle=performance.now()-active;if(dead||chat||asking||jump||document.hidden||idle<4000||idle>14000)return;
- const a=allSpots(freeFn()).filter(c=>Math.hypot(c.px-x,c.up-base)>120);const c=a[Math.floor(Math.random()*a.length)];c&&leapTo(c.px,c.up,c.on)},6000);
+if(!still)setInterval(()=>{const idle=performance.now()-active;if(dead||chat||asking||jump||document.hidden||idle<6000||idle>30000||performance.now()-busyT<20000)return;
+ const a=allSpots(freeFn()).filter(c=>Math.hypot(c.px-x,c.up-base)>120);const c=a[Math.floor(Math.random()*a.length)];c&&leapTo(c.px,c.up,c.on)},22000);
 let avT=0;const later=()=>{clearTimeout(avT);avT=setTimeout(()=>{if(!home)avoid()},350)};
-addEventListener('scroll',later,{passive:true});addEventListener('resize',later);document.addEventListener('click',later);setTimeout(avoid,1500);
+addEventListener('scroll',()=>{if(ph()&&!perch&&!jump&&!chat)tuckTo=20*S-9;later()},{passive:true});addEventListener('resize',later);document.addEventListener('click',()=>{clearTimeout(avT);avT=setTimeout(()=>{if(!home)avoid()},1100)});setTimeout(avoid,1500);
 // вибір героя
 css.textContent+=`
 .pet-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:6px;margin-top:6px}
@@ -318,6 +329,36 @@ function picker(){
   b.onclick=()=>{hero=i;try{localStorage.setItem('kamiHero',h.n)}catch(e){}gr.querySelectorAll('button').forEach(q=>q.className='');b.className='sel';burst(x+9*S,innerHeight-6-10*S-base)};gr.append(b)});
  res.append(gr);
 }
+css.textContent+=`
+.pet-say{font-size:12px;padding:6px 11px;border-radius:12px;max-width:190px}
+.pet-say.ask{width:224px;padding:10px;border-radius:16px}
+.pet-say .q{font-size:12px}
+.pet-say .g button{font-size:11px;padding:7px 4px}
+.pet-box{width:270px;right:14px;bottom:66px;max-height:min(400px,calc(100vh - 150px));padding:12px;border-radius:18px;gap:8px;font-size:12px}
+.pet-box strong{font-size:13px}
+.pet-box .cl{width:24px;height:24px;font-size:14px;padding:0;display:grid;place-items:center}
+.pet-box input{padding:8px 13px;font-size:13px}
+.pet-res h5{margin:8px 0 1px;font-size:11px}
+.pet-res button,.pet-res a{padding:7px 11px;border-radius:11px;font-size:12px;margin-top:3px}
+.pet-res small{font-size:10.5px;margin-top:1px}
+.pet-res p{font-size:12px}
+.pet-box .ft a{padding:6px 12px;font-size:11.5px}
+.pet-box .sw{font-size:11px}
+.pet-box .hd{display:none}
+.pet-tg{height:28px;min-width:28px;font-size:14px}
+.pet-tg.off{padding:0 12px;font-size:11.5px}
+@media(max-width:699px){
+.pet-say{font-size:11px;padding:5px 9px;max-width:160px}
+.pet-box{width:min(236px,calc(100vw - 20px));right:10px;bottom:54px;max-height:min(300px,46vh);padding:10px;gap:6px}
+.pet-res small{display:none}
+.pet-box .hd{display:block}
+.pet-box .ft{gap:6px}
+.pet-box .ft a{padding:6px 9px;font-size:11px}
+.pet-box .sw{font-size:10.5px}
+.pet-tg:not(.off){display:none}
+.pet-tg.off{right:8px;bottom:8px;height:24px;padding:0 9px;font-size:10.5px;opacity:.75}
+}
+@media(pointer:coarse){.pet-box input{font-size:16px;padding:5px 12px}}`;
 addEventListener('resize',size);
 let off=false;try{off=localStorage.getItem('kamiPet')==='0'}catch(e){}
 function caseSpeech(){if(!CASE)return;const c={uk:['допоможу з кейсом, клацни','хочеш так само? клацни на мене'],en:['tap me, I can guide you','want something like this? tap me'],it:['clicca, ti guido','vuoi qualcosa di simile? clicca']}[lg()];T[lg()].hi=c[0];T[lg()].end=c[1]}

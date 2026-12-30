@@ -34,3 +34,15 @@ html body a.nc.ac:hover .arr,html body a.nc.hl:hover .arr{background:#0f0f11!imp
 /* кнопки на першому екрані чорні */
 html body .pill.pr:not(:hover),html body .hx-nav .pill:not(.hl):not(:hover){background:#0e0b0c!important;border-color:#0e0b0c!important;color:#fff!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important}
 @media(max-width:900px){.gr{display:none}}
+
+@media(max-width:900px){
+html body .hero.hx>.hx-p{margin-top:52px}
+html body .hx-nav .pill:not(.hl):not(:hover){border-color:rgba(255,255,255,.32)!important}
+body::before{background:url(m.webp?v=1) top/100% calc(var(--fy,560px)*1.17) no-repeat,linear-gradient(#000 calc(var(--fy,560px) + 460px),transparent calc(var(--fy,560px) + 760px)) no-repeat,url(pink.webp?v=1) top/100% 100% no-repeat}
+.mv{display:none}
+}
+
+body::before{transition:opacity .5s}
+html.intro-on,html.intro-on body{background:#000!important}
+html.intro-on body::before{opacity:0!important;transition:none}
+#intro,#intro::after{background:#000!important}
