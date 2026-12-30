@@ -47,12 +47,16 @@ el.append(cv);document.body.append(el,say);
 const still=matchMedia('(prefers-reduced-motion:reduce)').matches;
 let chat=false,home=0,S=3,hero=0,base=0,tbase=0,x=0,y=0,tx=0,dir=1,jump=null,pend=null,mx=0,my=0,last=performance.now(),active=last,sayT=0,sec='',dead=false;
 try{const i=HEROES.findIndex(h=>h.n===localStorage.getItem('kamiHero'));if(i>=0)hero=i}catch(e){}
-const ph=()=>innerWidth<700;let tuck=0,tuckTo=0;
+const ph=()=>innerWidth<700,LF=()=>ph()?60:0;let tuck=0,tuckTo=0;
 const size=()=>{S=!ph()&&devicePixelRatio>=1.5?2.5:2;cv.style.width=18*S+'px';cv.style.height=20*S+'px';x=Math.min(x,innerWidth-18*S);tx=Math.min(tx,innerWidth-18*S)};
 x=tx=innerWidth;size();x=tx=innerWidth-18*S-(ph()?10:54);
 let asking=false,asked=false;
 let sayF=null,saidAt=0;const hush=()=>{clearTimeout(sayT);sayT=setTimeout(()=>say.classList.remove('on'),ph()?2600:4500)};
-const speak=(m,must)=>{if(asking||(ph()&&!must&&sayBlocked(m)))return;sayF=typeof m==='function'?m:()=>m;say.textContent=sayF();say.classList.add('on');saidAt=performance.now();hush()};
+let pendS=null,pendT=0;
+const speak=(m,must)=>{if(ph()){pendS=[m,must];waitSay();return}say0(m)};
+const waitSay=()=>{clearTimeout(pendT);pendT=setTimeout(()=>{if(!pendS||chat||dead)return;if(jump)return waitSay();const[m,must]=pendS;pendS=null;if(must||!sayBlocked(m))say0(m)},1000)};
+addEventListener('scroll',()=>{if(!ph())return;if(!asking)say.classList.remove('on');if(pendS)waitSay()},{passive:true});
+const say0=m=>{if(asking)return;sayF=typeof m==='function'?m:()=>m;say.textContent=sayF();say.classList.add('on');saidAt=performance.now();hush()};
 function draw(now){
  const h=HEROES[hero],run=Math.abs(tx-x)>2,sleep=now-active>14000&&!run&&!jump;
  const L=h.l[run||jump?Math.floor(now/110)%2:0],rows=h.b.concat(L),g={},oy=19-rows.length;
@@ -71,9 +75,9 @@ function burst(px,py){if(still)return;for(let i=0;i<12;i++){const s=document.cre
  s.animate([{transform:'translate(0,0)',opacity:1},{transform:`translate(${Math.cos(a)*d}px,${Math.sin(a)*d}px)`,opacity:0}],{duration:550,easing:'steps(7)'}).onfinish=()=>s.remove()}}
 let perch=null,nod=-1e4,lastLeap=-1e5,busyT=-1e5;
 const PL='.case,a.nc .nb,.qp,.step,details.acc,figure,.card';
-const floorY=()=>innerHeight-6,clampX=v=>Math.max(4,Math.min(innerWidth-18*S-4,v));
+const floorY=()=>innerHeight-6-LF(),clampX=v=>Math.max(4,Math.min(innerWidth-18*S-4,v));
 const upOf=p=>{const r=p.el.getBoundingClientRect();return floorY()-(p.edge==='top'?r.top+3:r.bottom-8)};
-const gone=p=>{const r=p.el.getBoundingClientRect(),f=floorY()-upOf(p);return!r.height||f<72+20*S||f>innerHeight};
+const gone=p=>{const r=p.el.getBoundingClientRect(),f=floorY()-upOf(p);return!r.height||f<72+20*S||f>floorY()+(LF()?30:6)};
 function leapTo(px,up,on,apex,pt){
  const u0=base;x=clampX(x);px=clampX(px);if(Math.abs(px-x)>3)dir=px>x?1:-1;perch=null;tx=px;
  const h=apex!=null?Math.max(40,apex-(u0+up)/2):60+Math.abs(up-u0)*.15;
@@ -87,9 +91,10 @@ function loop(now){
  else if(perch){if(gone(perch))leapTo(x,0,null);else{base=upOf(perch);x=tx=clampX(perch.el.getBoundingClientRect().left+perch.dx)}}
  else{base=0;const d=tx-x;if(Math.abs(d)>2){dir=d>0?1:-1;x+=dir*Math.min(Math.abs(d),(still?1e5:520)*dt)}}
  const walk=!jump&&!perch&&Math.abs(tx-x)>2,nd=now-nod,bob=walk?(Math.floor(now/110)%2)*S:nd<360&&!jump&&!still?Math.round(Math.sin(nd/360*Math.PI)*2)*S:0;
- if(jump||perch||chat||base>1||!ph())tuckTo=0;tuck+=(tuckTo-tuck)*Math.min(1,dt*14);
- el.style.transform=`translate3d(${Math.round(x)}px,${Math.round(tuck-base-bob)}px,0)`;cv.style.transform=`scaleX(${dir})`;
- const w=say.offsetWidth;say.style.transform=`translate3d(${Math.max(8,Math.min(innerWidth-w-8,x+9*S-w/2))}px,${-Math.round(Math.min(base-tuck+20*S+12,innerHeight-say.offsetHeight-12))}px,0)`;
+ if(jump||perch||chat||base>1||!ph())tuckTo=0;tuck+=(tuckTo-tuck)*Math.min(1,dt*10);if(Math.abs(tuckTo-tuck)<.01)tuck=tuckTo;
+ const W=18*S,px=x+(innerWidth-13-x)*tuck,cx=Math.min(px,innerWidth-W),off=px-cx;if(tuck>.5)dir=-1;
+ el.style.overflow=off>0?'hidden':'';el.style.transform=`translate3d(${Math.round(cx)}px,${Math.round(-LF()-base-bob)}px,0)`;cv.style.transform=`translateX(${Math.round(off)}px) scaleX(${dir})`;
+ const w=say.offsetWidth;say.style.transform=`translate3d(${Math.max(8,Math.min(innerWidth-w-8,x+9*S-w/2))}px,${-Math.round(Math.min(LF()+base+20*S+12,innerHeight-say.offsetHeight-12))}px,0)`;
  cv.style.pointerEvents=jump||walk?'none':'auto';
  if(!jump&&!chat&&home&&now-home>(ph()?1300:3500)){home=0;avoid()}
  draw(now);requestAnimationFrame(loop);
@@ -281,10 +286,10 @@ function textRects(){
  return out;
 }
 function sayBlocked(m){const was=say.textContent;say.textContent=typeof m==='function'?m():m;const w=say.offsetWidth,h=say.offsetHeight;say.textContent=was;
- const L=Math.max(8,Math.min(innerWidth-w-8,x+9*S-w/2)),B=innerHeight-(base-tuck+20*S+12),T=B-h;return textRects().some(r=>r.right>L&&r.left<L+w&&r.bottom>T&&r.top<B)}
+ const L=Math.max(8,Math.min(innerWidth-w-8,x+9*S-w/2)),B=innerHeight-(LF()+base+20*S+12),T=B-h;return textRects().some(r=>r.right>L&&r.left<L+w&&r.bottom>T&&r.top<B)}
 function freeFn(){
  const rs=textRects(),W=18*S,H=20*S,m=5;
- return(px,up)=>{const feet=floorY()-up,L=px-m,R=px+W+m,T=feet-H-m,B=feet-3;return T>70&&feet<=innerHeight&&!rs.some(q=>q.right>L&&q.left<R&&q.bottom>T&&q.top<B)};
+ return(px,up)=>{const feet=floorY()-up,L=px-m,R=px+W+m,T=feet-H-m,B=feet-3;return T>70&&feet<=(LF()?floorY()+1:innerHeight)&&!rs.some(q=>q.right>L&&q.left<R&&q.bottom>T&&q.top<B)};
 }
 function spots(pl,free){
  const out=[],r=pl.getBoundingClientRect();if(!r.height||r.bottom<80||r.top>innerHeight||(pl.checkVisibility&&!pl.checkVisibility({visibilityProperty:true,opacityProperty:true,contentVisibilityAuto:true})))return out;
@@ -301,13 +306,13 @@ function avoid(){
  let best=null;const take=(c,cost)=>{if(!best||cost<best.cost)best={...c,cost}};
  allSpots(free).forEach(c=>take(c,Math.hypot(c.px-x,c.up-base)));
  for(let px=corner();px>=8;px-=32)if(free(px,0))take({px,up:0,on:null},Math.abs(px-x)+base+160);
- if(best){tuckTo=0;leapTo(best.px,best.up,best.on);cv.style.opacity=1}else{goFloor();if(ph()){cv.style.opacity=1;tuckTo=20*S-9}else cv.style.opacity=.35}
+ if(best){tuckTo=0;leapTo(best.px,best.up,best.on);cv.style.opacity=1}else{goFloor();if(ph()){cv.style.opacity=1;tuckTo=1}else cv.style.opacity=.35}
 }
 // іноді сам перестрибує на іншу вільну плашку
 if(!still)setInterval(()=>{const idle=performance.now()-active;if(dead||chat||asking||jump||document.hidden||idle<6000||idle>30000||performance.now()-busyT<20000)return;
  const a=allSpots(freeFn()).filter(c=>Math.hypot(c.px-x,c.up-base)>120);const c=a[Math.floor(Math.random()*a.length)];c&&leapTo(c.px,c.up,c.on)},22000);
 let avT=0;const later=()=>{clearTimeout(avT);avT=setTimeout(()=>{if(!home)avoid()},350)};
-addEventListener('scroll',()=>{if(ph()&&!perch&&!jump&&!chat)tuckTo=20*S-9;later()},{passive:true});addEventListener('resize',later);document.addEventListener('click',()=>{clearTimeout(avT);avT=setTimeout(()=>{if(!home)avoid()},1100)});setTimeout(avoid,1500);
+addEventListener('scroll',()=>{if(ph()&&!perch&&!jump&&!chat)tuckTo=1;later()},{passive:true});addEventListener('resize',later);document.addEventListener('click',()=>{clearTimeout(avT);avT=setTimeout(()=>{if(!home)avoid()},1100)});setTimeout(avoid,1500);
 // вибір героя
 css.textContent+=`
 .pet-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:6px;margin-top:6px}
@@ -326,7 +331,7 @@ function picker(){
  const gr=document.createElement('div');gr.className='pet-grid';
  HEROES.forEach((h,i)=>{const b=document.createElement('button');b.type='button';const nm=h.n==='кіт'?L3('котик','cat','gatto'):L3('крапелька','drop','goccia');b.title=nm;b.setAttribute('aria-label',nm);if(i===hero)b.className='sel';
   const c=document.createElement('canvas');c.width=18;c.height=20;sprite(c.getContext('2d'),h);b.append(c);
-  b.onclick=()=>{hero=i;try{localStorage.setItem('kamiHero',h.n)}catch(e){}gr.querySelectorAll('button').forEach(q=>q.className='');b.className='sel';burst(x+9*S,innerHeight-6-10*S-base)};gr.append(b)});
+  b.onclick=()=>{hero=i;try{localStorage.setItem('kamiHero',h.n)}catch(e){}gr.querySelectorAll('button').forEach(q=>q.className='');b.className='sel';burst(x+9*S,floorY()-10*S-base)};gr.append(b)});
  res.append(gr);
 }
 css.textContent+=`
@@ -349,14 +354,14 @@ css.textContent+=`
 .pet-tg.off{padding:0 12px;font-size:11.5px}
 @media(max-width:699px){
 .pet-say{font-size:11px;padding:5px 9px;max-width:160px}
-.pet-box{width:min(236px,calc(100vw - 20px));right:10px;bottom:54px;max-height:min(300px,46vh);padding:10px;gap:6px}
+.pet-box{width:min(236px,calc(100vw - 20px));right:10px;bottom:114px;max-height:min(300px,46vh);padding:10px;gap:6px}
 .pet-res small{display:none}
 .pet-box .hd{display:block}
 .pet-box .ft{gap:6px}
 .pet-box .ft a{padding:6px 9px;font-size:11px}
 .pet-box .sw{font-size:10.5px}
 .pet-tg:not(.off){display:none}
-.pet-tg.off{right:8px;bottom:8px;height:24px;padding:0 9px;font-size:10.5px;opacity:.75}
+.pet-tg.off{right:8px;bottom:64px;height:24px;padding:0 9px;font-size:10.5px;opacity:.75}
 }
 @media(pointer:coarse){.pet-box input{font-size:16px;padding:5px 12px}}`;
 addEventListener('resize',size);
