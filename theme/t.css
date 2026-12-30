@@ -49,6 +49,7 @@ html body .hero.hx>.hx-btns{grid-row:2!important;align-self:end!important;margin
 @media(max-width:900px){
 body>header.on::before{content:"";position:absolute;left:0;right:0;bottom:100%;height:140px;background:#000;pointer-events:none}
 html body .hero.hx>.hx-p{margin-top:52px}
+html body .hero.hx>.idc{transform:translate(-6.5%,15%) scale(.88)!important}
 html body .hx-nav .pill:not(.hl):not(:hover){border-color:rgba(255,255,255,.32)!important}
 body::before{background:url(m.webp?v=1) top/100% calc(var(--fy,560px)*1.17) no-repeat,linear-gradient(#000 calc(var(--fy,560px) + 460px),transparent calc(var(--fy,560px) + 760px)) no-repeat,url(pink.webp?v=1) top/100% 100% no-repeat}
 .mv{display:none}

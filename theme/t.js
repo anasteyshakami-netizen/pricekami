@@ -27,9 +27,9 @@ function grp(el){
  if(el.closest('#brand'))return'brand';
  const k=el.querySelector('h3,h4')?.dataset.t||'';return k[0]==='x'?'site':'sub';
 }
-const T={uk:{hi:'клацни на мене, допоможу',works:'тут кейси',digital:'тисни +, щоб побачити ціни',poly:'тисни +, щоб побачити ціни',brand:'обери послугу',terms:'тут оплата й терміни',end:'напиши мені',me:'тепер я '},
-en:{hi:'click me for help',works:'case studies',digital:'press + to see prices',poly:'press + to see prices',brand:'pick a service',terms:'payment and timing',end:'message me',me:'now I am a '},
-it:{hi:'clicca e ti aiuto',works:'qui i progetti',digital:'premi + per vedere i prezzi',poly:'premi + per vedere i prezzi',brand:'scegli un servizio',terms:'pagamento e tempi',end:'scrivimi',me:'ora sono '}};
+const T={uk:{hi:'клацни на мене, допоможу',works:'тисни на кейс, щоб відкрити',digital:'тисни +, щоб побачити ціни',poly:'тисни +, щоб побачити ціни',brand:'обери послугу',terms:'тут оплата й терміни',end:'напиши мені',me:'тепер я '},
+en:{hi:'click me for help',works:'open any case study',digital:'press + to see prices',poly:'press + to see prices',brand:'pick a service',terms:'payment and timing',end:'message me',me:'now I am a '},
+it:{hi:'clicca e ti aiuto',works:'apri un progetto',digital:'premi + per vedere i prezzi',poly:'premi + per vedere i prezzi',brand:'scegli un servizio',terms:'pagamento e tempi',end:'scrivimi',me:'ora sono '}};
 const t=()=>T[lg()];
 const css=document.createElement('style');css.textContent=`
 .pet{position:fixed;left:0;bottom:6px;z-index:60;pointer-events:none;will-change:transform}
@@ -54,9 +54,15 @@ let asking=false,asked=false;
 let sayF=null,saidAt=0;const hush=()=>{clearTimeout(sayT);sayT=setTimeout(()=>say.classList.remove('on'),ph()?3600:4500)};
 let pendS=null,pendT=0;
 const speak=(m,must)=>{if(ph()||scrollY<50){pendS=[m,must];waitSay();return}say0(m)};
-const waitSay=()=>{clearTimeout(pendT);pendT=setTimeout(()=>{if(!pendS||chat||dead)return;if(jump)return waitSay();const[m,must]=pendS;pendS=null;
- if(tuckTo||sayBlocked(m)){const s=saySpot(m);if(s){tuckTo=0;leapTo(s.px,s.up,s.on);setTimeout(()=>{if(!chat&&!dead&&!sayBlocked(m))say0(m)},still?60:850);return}if(!must){if(!m.short){const f=()=>(ph()?L3('торкнись мене','tap me','toccami'):L3('клацни на мене','click me','cliccami'));f.short=1;pendS=[f,0];pendT=setTimeout(()=>{waitSay()},50)}return}}say0(m)},1000)};
-addEventListener('scroll',()=>{if(!ph())return;if(!asking)say.classList.remove('on');if(pendS)waitSay()},{passive:true});
+const SHORT=()=>ph()?L3('торкнись мене','tap me','toccami'):L3('клацни на мене','click me','cliccami');
+const waitSay=()=>{clearTimeout(pendT);pendT=setTimeout(()=>{if(!pendS||chat||dead||asking)return;if(jump)return waitSay();const m=pendS[0];pendS=null;
+ const now=placeFor(m,[{px:x,up:base,on:perch}]);
+ if(now&&(!ph()||(perch&&!gone(perch)&&freeFn()(x,base)))){sayPl=now.pl;say0(m);return}
+ const s=placeFor(m);
+ if(s){leapTo(s.px,s.up,s.on);setTimeout(()=>{if(chat||dead||asking||jump)return;const z=placeFor(m,[{px:x,up:base,on:perch}]);if(z){sayPl=z.pl;say0(m)}},still?80:800);return}
+ if(!m.short){const f=()=>SHORT();f.short=1;pendS=[f];waitSay()}},ph()?700:1000)};
+let sayPl='above';
+addEventListener('scroll',()=>{if(ph()&&pendS)waitSay()},{passive:true});
 const say0=m=>{if(asking)return;sayF=typeof m==='function'?m:()=>m;say.textContent=sayF();say.classList.add('on');saidAt=performance.now();hush()};
 function draw(now){
  const h=HEROES[hero],run=Math.abs(tx-x)>2,sleep=now-active>14000&&!run&&!jump;
@@ -87,15 +93,16 @@ function leapTo(px,up,on,apex,pt){
 function goFloor(){if(base>4||perch||jump)leapTo(corner(),0,null);else tx=corner()}
 function loop(now){
  if(dead)return;const dt=Math.min(.05,(now-last)/1000);last=now;
- if(jump){const j=jump;j.t+=dt/j.d;const p=Math.min(1,j.t),u1=j.on?upOf(j.on):j.u1;x=j.x0+(j.x1-j.x0)*p;base=j.u0+(u1-j.u0)*p+j.h*4*p*(1-p);
+ const J0=jump;if(jump){const j=jump;j.t+=dt/j.d;const p=Math.min(1,j.t),u1=j.on?upOf(j.on):j.u1;x=j.x0+(j.x1-j.x0)*p;base=j.u0+(u1-j.u0)*p+j.h*4*p*(1-p);
   if(j.pt&&p>=.5){burst(j.pt[0],j.pt[1]);j.pt=null}if(p===1){jump=null;perch=j.on;base=u1;tx=x}}
- else if(perch){if(gone(perch))leapTo(x,0,null);else{base=upOf(perch);x=tx=clampX(perch.el.getBoundingClientRect().left+perch.dx)}}
+ sV=sV*.8+Math.abs(scrollY-sY)/Math.max(dt,.004)*.2;sY=scrollY;
+ if(J0);else if(perch){if(gone(perch)&&ph()){base=upOf(perch);if(sV<700&&!chat&&!asking)land()}else if(gone(perch))leapTo(x,0,null);else{base=upOf(perch);x=tx=clampX(perch.el.getBoundingClientRect().left+perch.dx)}}
  else{base=0;const d=tx-x;if(Math.abs(d)>2){dir=d>0?1:-1;x+=dir*Math.min(Math.abs(d),(still?1e5:520)*dt)}}
  const walk=!jump&&!perch&&Math.abs(tx-x)>2,nd=now-nod,bob=walk?(Math.floor(now/110)%2)*S:nd<360&&!jump&&!still?Math.round(Math.sin(nd/360*Math.PI)*2)*S:0;
  if(jump||perch||chat||base>1||!ph())tuckTo=0;tuck+=(tuckTo-tuck)*Math.min(1,dt*10);if(Math.abs(tuckTo-tuck)<.01)tuck=tuckTo;
- const W=18*S,px=x+(innerWidth-13-x)*tuck,cx=Math.min(px,innerWidth-W),off=px-cx;if(tuck>.5)dir=-1;
+ const W=18*S,px=x+(innerWidth-24-x)*tuck,cx=Math.min(px,innerWidth-W),off=px-cx;if(tuck>.5)dir=-1;
  el.style.overflow=off>0?'hidden':'';el.style.transform=`translate3d(${Math.round(cx)}px,${Math.round(-LF()-base-bob)}px,0)`;cv.style.transform=`translateX(${Math.round(off)}px) scaleX(${dir})`;
- const w=say.offsetWidth;say.style.transform=`translate3d(${Math.max(8,Math.min(innerWidth-w-8,x+9*S-w/2))}px,${-Math.round(Math.min(LF()+base+20*S+12,innerHeight-say.offsetHeight-12))}px,0)`;
+ const w=say.offsetWidth;if(ph()&&!asking){const h=say.offsetHeight,b=bub(sayPl,px,base,w,h);say.style.transform=`translate3d(${Math.round(b[0])}px,${Math.round(b[1]+h-innerHeight)}px,0)`}else say.style.transform=`translate3d(${Math.max(8,Math.min(innerWidth-w-8,x+9*S-w/2))}px,${-Math.round(Math.min(LF()+base+20*S+12,innerHeight-say.offsetHeight-12))}px,0)`;
  cv.style.pointerEvents=jump||walk?'none':'auto';
  if(!jump&&!chat&&home&&now-home>(ph()?1300:3500)){home=0;avoid()}
  draw(now);requestAnimationFrame(loop);
@@ -114,7 +121,7 @@ addEventListener('pointermove',e=>{mx=e.clientX;my=e.clientY;active=performance.
 addEventListener('scroll',()=>{active=performance.now();
  let id='';for(const k of['works','digital','poly','brand','terms']){const s=document.getElementById(k);if(s&&s.getBoundingClientRect().top<innerHeight*.5)id=k}
  if(scrollY+innerHeight>document.documentElement.scrollHeight-300)id='end';
- if(id!==sec&&!CASE){sec=id;if(id&&!chat&&!seen[id]){seen[id]=1;speak(()=>t()[id])}}},{passive:true});
+ if(id!==sec&&!CASE&&!ph()){sec=id;if(id&&!chat&&!seen[id]){seen[id]=1;speak(()=>t()[id])}}},{passive:true});
 el.addEventListener('click',()=>{active=performance.now();openChat(!chat)});
 const seen={},corner=()=>innerWidth-18*S-(ph()?10:64),en=()=>localStorage.getItem('kamiLang')==='en';
 css.textContent+=`
@@ -152,21 +159,99 @@ function index(){
  document.querySelectorAll('a.nc').forEach(c=>{const h=c.querySelector('h3,h4');add(c,h?.dataset.t,h?.textContent,c.textContent,c.querySelector('p')?.textContent)});
  document.querySelectorAll('.accb .r').forEach(r=>{const d=r.closest('details'),n=r.querySelector('.nm'),h=n?.firstElementChild;add(r,h?.dataset.t,h?.textContent||n?.childNodes[0]?.textContent,(d?.querySelector('summary h3')?.textContent||'')+' '+r.textContent,n?.querySelector('p')?.textContent)});
  document.querySelectorAll('details.acc').forEach(d=>{const h=d.querySelector('summary h3');d.id&&!d.id.startsWith('terms')&&add(d,h?.dataset.t,h?.textContent,d.textContent,'')});
- return out.filter(o=>o.el.closest('details')||o.el.getClientRects().length);
+ document.querySelectorAll('#terms details details').forEach(d=>{const h=d.querySelector('summary h3,summary h4');add(d,h?.dataset.t,h?.textContent,d.textContent,'')});
+ return out.filter(o=>!/^x[2468]$/.test(o.id||'')&&(o.el.closest('details')||o.el.getClientRects().length));
 }
 window.petIndex=index;
-const INTENT=[
- [/напис|звяз|контакт|замов|телеграм|telegram|contact|order/,{uk:'написати в telegram',en:'message on Telegram'},'https://t.me/designkami'],
- [/резюме|\bcv\b|resume/,{uk:'відкрити резюме',en:'open CV'},()=>document.querySelector('[data-cv]')?.href],
- [/кейс|робот|портфол|work|case/,{uk:'усі кейси',en:'all case studies'},'#works'],
- [/прайс|цін|скільки|вартіст|price|cost/,{uk:'увесь прайс',en:'full price list'},'#price'],
- [/умов|оплат|передоплат|термін|правк|строк|terms|pay/,{uk:'умови роботи',en:'terms'},'#terms']];
+// теми: слова, якими це можуть назвати (укр, рос, англ, італ) і позиції прайсу
+const TOPICS=[
+ ['лого logo логотип logotyp logotipo знак емблема эмблема emblem marchio симв значок','406 433 349'],
+ ['бренд brand brend брендинг branding айдентик identity identita стиль style фірмов фирмен корпоративн corporate ребренд rebrand','447 406 440 314'],
+ ['брендбук brandbook','447 433 440'],['логобук logobook','433 447'],['гайдлайн гайд guideline guide правила','440 447'],
+ ['неймінг нейминг naming назв назва название name nome слоган slogan','415 406'],
+ ['маскот mascot mascotte персонаж character герой талісман','423 390'],
+ ['сайт site sito website web вебсайт веб лендинг лендінг landing тільда tilda wordpress сторінк страниц page pagina візитівк домен хостинг','x22 x32 x43 x12'],
+ ['магазин shop store negozio ecommerce інтернетмагазин корзин кошик каталог catalog catalogo','x43 95 295'],
+ ['курс course corso школа навчан вебінар webinar','x12 89 197'],
+ ['інстаграм инстаграм instagram інста инста insta inst соцмереж соцсет social smm смм facebook фейсбук тікток тикток tiktok оформлен профіл профиль ведення контент content','29 31 35 43 120 129'],
+ ['сторіс сторис stories story storis історі истори','31 s1 35'],
+ ['допис пост post публікац публикац креатив creative реклам таргет ads advert pubblicita','35 39 103 260'],
+ ['карусель carousel carosello слайдер','43 39'],['хайлайт highlight актуальн іконк иконк icon icona','51 113'],
+ ['рілс рилс reels reel обкладинк обложк cover copertina','47 110 239'],
+ ['відео видео video монтаж montage montaggio ролик змонтув кліп','s5 s9 s1'],
+ ['анімац анимац animation animazione motion моушн gif гіф','s1 s9 s5 85'],
+ ['ютуб youtube прев превю превью preview подкаст podcast шапк header','110 55'],['телеграмканал канал channel','55 35'],
+ ['презентац presentation presentazione слайд slide powerpoint поверпоінт pitch пітч дек deck','71 85 89'],
+ ['чекліст чеклист checklist лідмагніт лидмагнит гайд pdf пдф ebook електронн','89 67'],
+ ['картк карточк товар product prodotto маркетплейс marketplace amazon амазон розетк rozetka prom пром etsy wildberries інфографік инфографик infographic infografica','95 99 103'],
+ ['банер баннер banner білборд билборд billboard сітілайт штендер розтяжк','251 103 260 257'],
+ ['візитк визитк biglietto businesscard visit card візитівка','161 209'],['бірк бирк tag cartellino','167 349'],
+ ['листівк открытк postcard cartolina подяк благодарн thank grazie','173 179'],['флаєр флаер flyer flaer volantino листовк буклет booklet брошур brochure opuscolo pieghevole','185 292 289'],
+ ['запрошен приглашен invit invito','191 324'],['сертифікат сертификат certificate certificato ваучер voucher gift подарунков подарочн buono','197'],['диплом diplom грамот','203'],
+ ['дисконт знижк скидк discount sconto клубн лояльн loyalty','209'],['квиток билет ticket biglietti','215'],['бейдж бейджик badge','218'],
+ ['наклейк наліпк стікер стикер sticker adesiv етикетк этикетк label etichett','228 231 349 351 354'],
+ ['qr кьюар код','225'],['бланк letterhead','314 317 319'],['конверт envelope busta','317'],['папк folder cartella','319'],
+ ['плакат постер poster афіш афиш manifesto locandina','245 251'],['ролап ролл rollup стенд stand виставк выставк expo fiera','257 278'],['фотозон пресвол presswall photozone','263'],
+ ['вітрин витрин window vetrina вікн окн','266 272'],['вивіск вывеск sign insegna','275 260 344'],['авто машин car auto vehicle обклейк','281 284'],
+ ['календар календарь calendar','303 306'],['блокнот планер planner notebook щоденник ежедневник agenda','309'],['журнал книг magazine book rivista libro видан издан','295 289 239'],
+ ['меню menu ресторан restaurant ristorante кафе cafe каф кавярн кофейн coffee bar бар їж еда food піц pizza суші пітс пицц','299 67 362 275 330'],
+ ['весілл весіль свадьб свадеб wedding matrimonio nozze гост розсадк','324 191 328 330 335'],['подія событ event evento вечірк день народження birthday','322 191 263'],
+ ['навігац навигац navigation табличк plate targa','341 344'],
+ ['пакуван упаков packag pack confezione коробк box scatola пакунок','371 374 377 368'],['пакет bag sacchett borsa шопер шоппер','356 359 382'],['стакан cup bicchiere чашк кружк mug','362 382'],['патерн паттерн pattern папір бумаг paper','365'],['пляшк бутылк bottle банк jar vasetto','354 351'],
+ ['мерч merch футболк tshirt shirt худі hoodie одяг одежд кепк','382 385 388'],['ілюстрац иллюстрац illustration illustrazione малюн рисун draw disegn арт','390 423'],
+ ['друк печат print stampa поліграф полиграф типограф макет layout підготовк','395 398 161 185'],
+ ['терміново срочно urgent urgente швидко быстро fast асап asap','530'],['правк edits revision modific переробит змінит','533'],['постійн постоянн підписк подписк щомісяч monthly abbonament абонемент smmdesign','120 129 536'],['співпрац сотруднич part парттайм вакансі job lavoro collab','538'],
+ ['салон барбер beauty косметик cosmetic манікюр маникюр nails nail estetista','161 197 35 209'],['нерухом недвиж real estate immobiliar готел hotel','71 295 275'],['лікар клінік clinic медиц doctor','161 344 x22'],['юрист адвокат lawyer avvocato','161 314 x22']];
+const cu=s=>CASE?(nx=>'../'+nx+'/index.html')(s):document.querySelector(`a.case[href*="cases/${s}"]`)?.href,TGM='https://t.me/designkami';
+const LINKS=[
+ ['behance беханс біханс бехенс','behance ↗','https://www.behance.net/nastyakaminska'],
+ ['instagram інстаграм инстаграм інста инста insta','instagram ↗','https://instagram.com/nastyakami.design'],
+ ['linkedin лінкедін линкедин','linkedin ↗','https://www.linkedin.com/in/nastyakami'],
+ ['канал channel телеграмканал','telegram-канал ↗','https://t.me/nastyakamiportfolio'],
+ ['telegram телеграм телега тг tg напис написа писат write scriv звяз связ контакт contact contatt замов заказ order ordin телефон phone номер пошт почт mail email зателефон позвон call менеджер анастас настя nastya anastasiia привіт привет hello ciao hi',()=>L3('написати в telegram','message on Telegram','scrivi su Telegram')+' ↗',TGM],
+ ['резюме resume curriculum cv сіві досвід опыт experience esperienza біограф хто about про себе освіт',()=>L3('резюме','CV','curriculum')+' ↗',()=>document.querySelector('[data-cv]')?.href||'https://nastyakami.work/cv.pdf'],
+ ['кейс case робот работ work lavor портфол portfolio приклад пример example esempi проєкт проект project progett',()=>L3('усі кейси','all case studies','tutti i progetti')+' →','#works'],
+ ['прайс price prezz listino цін цен вартіст стоимост скільки сколько cost costo quanto кошту стоит дорог дешев бюджет budget',()=>L3('увесь прайс','full price list','listino completo')+' →','#price'],
+ ['умов услов terms condizion оплат payment pagament передоплат предоплат аванс термін срок строк deadline tempi коли когда when правк повернен возврат refund договір договор contract contratt валют карт iban гаранті бриф brief права ліценз файл исходник сирц source графік график вихідн скасуван пауз спілкуван',()=>L3('умови: оплата, терміни, правки','terms: payment, timing, edits','condizioni: pagamento, tempi')+' →','#terms'],
+ ['olve олве ольве добавк supplement вітамін косметик cosmetic beauty','olvè',()=>cu('olve')],
+ ['maison мезон мейсон fuzzle фазл собак dog cane pet корм тварин','maison fuzzle',()=>cu('maison-fuzzle')],
+ ['dose доза дозе матча matcha кавярн кофейн coffee кафе cafe','DOSE',()=>cu('dose')],
+ ['mountea маунті маунти чай tea','MOUNTEA',()=>cu('mountea')],
+ ['cities future місто город city фонд foundation','Cities of Future Foundation',()=>cu('cities-of-future')],
+ ['portmone портмоне смартсіті смартсити smartcity застосунк приложен додаток app','Portmone / СмартСіті',()=>cu('portmone')],
+ ['krgroup group груп будівн строител ремонт інтер','KR Group',()=>cu('kr-group')],
+ ['visar візар визар dlab длаб детейлінг детейлинг detailing авто плівк','VISAR × DLAB',()=>cu('visar')],
+ ['ringel рінгель рингель','Ringel',()=>cu('ringel')],
+ ['гра игра game gioco 404 пограт поиграт',()=>L3('пограти зі мною','play with me','gioca con me')+' →',()=>(CASE?'../../':'')+'404.html']];
+const EN_K="`qwertyuiop[]asdfghjkl;'zxcvbnm,.",UA_K="ґйцукенгшщзхїфівапролджєячсмитьбю";
+const swap=(s,a,b)=>[...s].map(c=>{const i=a.indexOf(c);return i<0?c:b[i]}).join('');
+const flat=v=>norm(v).replace(/[ъ]/g,'').replace(/[^\p{L}\p{N}\s]/gu,'').trim();
+function lev(a,b,m){if(Math.abs(a.length-b.length)>m)return 9;let p=[...Array(b.length+1).keys()];for(let i=1;i<=a.length;i++){const c=[i];for(let j=1;j<=b.length;j++)c[j]=Math.min(p[j]+1,c[j-1]+1,p[j-1]+(a[i-1]===b[j-1]?0:1));p=c}return p[b.length]}
+// 3: точний початок, 2: частина слова, 1: схоже з помилкою
+let FZ=5;
+function hit(w,k){if(w===k)return 4;if(k.length>2&&w.startsWith(k))return 3;if(w.length>2&&k.startsWith(w))return 3-(w.length<4?.5:0);
+ const n=Math.min(w.length,k.length);if(n<FZ||w[0]!==k[0])return 0;const m=n>7?2:1,a=w.length>k.length?w.slice(0,k.length):w;return lev(a,k,m)<=m||lev(w,k,m)<=m||(k.length>5&&lev(w.slice(0,k.length-1),k,1)<=1)?1:0}
+const STOP=/^(і|й|та|а|в|у|з|із|на|для|як|де|по|до|чи|це|що|шо|мені|мне|мій|моя|треба|нужн\p{L}*|надо|потріб\p{L}*|хочу|хотів|хотіла|хотел\p{L}*|можна|можно|можете|зроби\p{L}*|сдела\p{L}*|робит\p{L}*|допомож\p{L}*|будь|ласка|ваш\p{L}*|дизайн\p{L}*|the|a|an|for|to|my|me|i|want|need|please|make|do|you|design|di|il|la|un|una|per|vorrei|mi|serve|voglio|fare)$/u;
+function find1(q){
+ const all=flat(q).split(/\s+/).filter(Boolean),ws=all.filter(w=>w.length>1&&!STOP.test(w)),W=ws.length?ws:[];
+ const pt=new Map(),links=[],ix=index();let lt=0;if(!W.length)return{list:[],intents:[],top:0};
+ const joined=W.length>1?W.concat(W.join('')):W;let top=0;
+ for(const[k,ids]of TOPICS){const ks=k.split(' ');const s=Math.max(...joined.map(w=>Math.max(...ks.map(x=>hit(w,x)))));if(s>0){top=Math.max(top,s);lt=Math.max(lt,s);ids.split(' ').forEach((id,i)=>pt.set(id,Math.max(pt.get(id)||0,s*4-i)))}}
+ for(const[k,label,u]of LINKS){const ks=k.split(' '),s=Math.max(...joined.map(w=>Math.max(...ks.map(x=>hit(w,x)))));if(s>0){top=Math.max(top,s);links.push({s,label,u})}}
+ const list=ix.map(o=>{let s=pt.get(o.id)||0;const tw=flat(o.t).split(' '),bw=o._b=o._b||new Set(flat(o.b).split(' '));
+  for(const w of W){const t=Math.max(0,...tw.map(x=>x.length>1?hit(w,x):0));if(t){s+=t*3.4/(1+.12*(tw.length-1));top=Math.max(top,t);lt=Math.max(lt,t)}else if(w.length>3&&[...bw].some(x=>x.startsWith(w.slice(0,Math.max(4,w.length-2))))){s+=2.2;top=Math.max(top,1.5)}}
+  return{o,s}}).filter(h=>h.s>0).sort((a,b)=>b.s-a.s);
+ const mx=list[0]?.s||0,ls=Math.max(0,...links.map(l=>l.s));
+ const drop=ls>=3&&(lt<2.6||mx<4);
+ return{top,list:drop?[]:list.filter(h=>h.s>=mx*.45&&(mx>4||h.s===mx||list.length<7)).map(h=>h.o),intents:links.filter(l=>l.s>=Math.min(ls,3)&&l.s>=ls-1).sort((a,b)=>b.s-a.s).slice(0,3)}
+}
 function search(q){
- q=norm(q);const words=q.split(' ').filter(w=>w.length>1&&!/^(скільки|коштує|ціна|мені|треба|потрібен|потрібна|потрібно|хочу|для|як|де|на|зробити)$/.test(w));
- const st=words.map(w=>{const s=w.length>4?w.slice(0,Math.max(4,w.length-2)):w,k=Object.keys(SYN).find(k=>w.startsWith(k));return[s].concat(k?SYN[k].split(' '):[])});
- const seenT=new Set(),hits=index().map(o=>({o,s:st.reduce((n,v)=>n+(v.some(w=>o.t.includes(w))?5:v.some(w=>o.b.includes(w))?1:0),0)+(st.some(v=>v.some(w=>o.t===w))?6:st.some(v=>v.some(w=>o.t.startsWith(w)))?3:0)+(o.el.matches('a.nc,.case')&&st.some(v=>v.some(w=>o.t.includes(w)))?3:0)})).filter(h=>h.s>0).sort((a,b)=>b.s-a.s);
- const top=hits.length&&hits[0].s>=5?hits.filter(h=>h.s>=5):hits;
- return{list:top.map(h=>h.o).filter(o=>!seenT.has(o.g+o.title)&&seenT.add(o.g+o.title)).slice(0,6),intents:INTENT.filter(i=>i[0].test(q))};
+ const low=norm(q),v=[q,swap(low,EN_K,UA_K),swap(low,UA_K,EN_K)];let best=null;
+ for(const z of[5,4]){FZ=z;if(best)break;
+ v.forEach((x,i)=>{if(i&&x===low)return;const r=find1(x);r.p=r.top-(i?.6:0);if(r.top&&(!best||r.p>best.p))best=r})}
+ FZ=5;
+ best=best||{list:[],intents:[]};const seenT=new Set();
+ return{list:best.list.filter(o=>o.g!=='work'||!best.intents.length).filter(o=>!seenT.has(o.g+o.title)&&seenT.add(o.g+o.title)).slice(0,6),intents:best.intents};
 }
 function go(el){
  if(innerWidth<700)openChat(false);for(let d=el.closest('details');d;d=d.parentElement.closest('details'))d.open=true;
@@ -201,10 +286,13 @@ function show(q){
   res.append(head(L3('часто питають','popular','i più richiesti')));
   grouped(res,POP.map(find).filter(Boolean));
   res.append(head(L3('перейти','go to','vai a')),link(L3('усі кейси','all case studies','tutti i progetti'),'#works'),link(L3('умови й оплата','terms and payment','condizioni e pagamento'),'#terms'));return}
- const{list,intents}=search(q);
- intents.forEach(([,label,href])=>{const u=typeof href==='function'?href():href;u&&res.append(link(label[L]+' →',u))});
+const{list,intents}=search(q);
+ intents.forEach(({label,u})=>{const h=typeof u==='function'?u():u;h&&res.append(link(typeof label==='function'?label():label,h))});
  grouped(res,list,true);
- if(!res.children.length)res.append(head(L3('нічого не знайшов','nothing found','nessun risultato')),link(L3('спитати Настю в telegram →','ask Anastasiia on Telegram →','chiedi ad Anastasiia su Telegram →'),'https://t.me/designkami'));
+ const ask=TGM+'?text='+encodeURIComponent(L3('Вітаю! Мене цікавить: ','Hi! I am interested in: ','Ciao! Mi interessa: ')+q.trim());
+ if(!res.children.length){const p=document.createElement('p');p.textContent=L3('Такого в прайсі не бачу, але ось що є найближче','I do not see this in the price list, here is the closest','Non lo vedo nel listino, ecco le cose più vicine');res.append(p,link(L3('спитати про це Настю','ask Anastasiia about it','chiedi ad Anastasiia')+' ↗',ask));
+  const all=index(),f=id=>all.find(o=>o.id===id);grouped(res,['406','29','x22','161','71'].map(f).filter(Boolean))}
+ else if(!intents.some(l=>l.u===TGM)){res.append(head(L3('не те?','not it?','non è questo?')),link(L3('спитати про це Настю','ask Anastasiia about it','chiedi ad Anastasiia')+' ↗',ask))}
 }
 let lastQ='';
 function openChat(v){
@@ -221,7 +309,7 @@ addEventListener('keydown',e=>{if(e.key==='Escape'&&chat)openChat(false)});
 const tg=document.createElement('button');tg.className='pet-tg';tg.type='button';document.body.append(tg);
 function face(v){tg.textContent=v?(ph()?'?':''):'×';if(v&&!ph()){const c=document.createElement('canvas');c.width=18;c.height=20;sprite(c.getContext('2d'),HEROES[hero]);tg.append(c)}}
 function setHidden(v,save){
- if(v&&chat)openChat(false);if(v)endAsk();dead=v;el.style.display=say.style.display=v?'none':'';say.classList.remove('on');
+ if(v&&chat)openChat(false);if(v)endAsk();dead=v;el.style.display=say.style.display=v?'none':'';document.documentElement.classList.toggle('pet-off',v);say.classList.remove('on');
  tg.classList.toggle('off',v);face(v);
  tg.setAttribute('aria-label',v?L3('повернути помічника','show helper','mostra assistente'):L3('сховати помічника','hide helper','nascondi assistente'));tg.title=v?'':L3('сховати','hide','nascondi');
  if(save)try{localStorage.setItem('kamiPet',v?'0':'1')}catch(e){}
@@ -236,11 +324,14 @@ css.textContent+=`
 .pet-say .g button{border:0;border-radius:99px;padding:8px 4px;background:#0e0b0c;color:#fff;font:11.5px/1.3 Manrope,sans-serif;white-space:nowrap;cursor:pointer}
 .pet-say .g button:hover{background:#ff2d8f}`;
 function endAsk(){asking=false;say.classList.remove('ask','on')}
+const slot=()=>{const c=document.querySelector('.cats.pcat');if(!c)return null;let s=document.querySelector('.pet-slot');if(!s){s=document.createElement('div');s.className='pet-slot';s.setAttribute('aria-hidden','true');c.before(s)}return s};
+css.textContent+=`.pet-slot{display:none}@media(max-width:699px){.pet-slot{display:block;height:178px}.pet-slot+.cats{margin-top:12px!important}html.pet-off .pet-slot{display:none}}`;setTimeout(slot,0);
 function guide(){
- const c=document.querySelector('.cats.pcat');if(!c)return;const r=c.getBoundingClientRect(),vis=r.height&&r.top<innerHeight*.8&&r.bottom>120;
+ const c=document.querySelector('.cats.pcat');if(!c)return;const r=c.getBoundingClientRect(),P=ph()&&slot(),R=P&&P.getBoundingClientRect(),vis=P?R.bottom<innerHeight+6&&R.top>70:r.height&&r.top<innerHeight*.8&&r.bottom>120;
+ if(HT.classList.contains('pet-wait'))return;if(P&&asking&&(R.top<62||R.bottom>innerHeight+60)){endAsk();return}if(P&&asking)return;
  if(vis&&!asking&&!asked&&!chat&&!dead){
-  if(innerWidth<600){asked=true;speak(()=>L3('обери, що вам потрібно','pick what you need','scegli cosa ti serve'));return}
-  clearTimeout(sayT);asking=true;goFloor();home=0;
+  clearTimeout(sayT);clearTimeout(pendT);pendS=null;asking=true;home=0;
+  if(P){say.classList.remove('on');tuckTo=0;const dx=R.width/2-9*S,on={el:P,edge:'bottom',dx};leapTo(R.left+dx,upOf(on),on)}else goFloor();
   say.innerHTML=`<div class="q"><span>${L3('Що вам потрібно?','What do you need?','Di cosa hai bisogno?')}</span><button type="button" aria-label="${L3('закрити','close','chiudi')}">×</button></div><div class="g"></div>`;
   say.querySelector('.q button').onclick=()=>{asked=true;endAsk()};
   c.querySelectorAll('a.nc').forEach(a=>{const b=document.createElement('button');b.type='button';const k=a.querySelector('h3')?.dataset.t,i=[...c.querySelectorAll('a.nc')].indexOf(a);b.textContent=(({uk:['Для соцмереж','Зробити сайт','На друк','Логотип і бренд'],en:['Social media','Build a website','Print','Logo and brand'],it:['Social','Creare un sito','Stampa','Logo e brand']})[lg()])[i];
@@ -280,17 +371,34 @@ function caseTalk(){
 addEventListener('scroll',caseTalk,{passive:true});
 // не закривати текст
 function textRects(){
- const out=[],w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT),r=document.createRange(),seenP=new Map();
+ const out=[],w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT),r=document.createRange(),seenP=new Map(),chip=new Map();
  for(let n;(n=w.nextNode());){const p=n.parentElement;if(!p||!n.data.trim()||el.contains(p)||say.contains(p)||box.contains(p)||p===tg||/SCRIPT|STYLE/.test(p.tagName)||p.closest('.mark'))continue;
   let ok=seenP.get(p);if(ok===undefined){const b=p.getBoundingClientRect();ok=b.bottom>0&&b.top<innerHeight&&b.width>0&&(p.checkVisibility?p.checkVisibility({visibilityProperty:true,opacityProperty:true,contentVisibilityAuto:true}):getComputedStyle(p).visibility!=='hidden');seenP.set(p,ok)}
-  if(!ok)continue;r.selectNodeContents(n);for(const q of r.getClientRects())q.width&&out.push(q)}
+  if(!ok)continue;let cb=chip.get(p);if(cb===undefined){const b=p.getBoundingClientRect();cb=b.height<56&&b.width<260&&parseFloat(getComputedStyle(p).borderTopLeftRadius)>8?b:null;chip.set(p,cb)}if(cb){out.push(cb);continue}r.selectNodeContents(n);for(const q of r.getClientRects())q.width&&out.push(q)}
+ document.querySelectorAll('.hero.hx img').forEach(e=>{const q=e.getBoundingClientRect();if(!q.width||q.bottom<0||q.top>innerHeight)return;const c=(getComputedStyle(e).clipPath.match(/inset\(([^)]*)\)/)||[])[1],v=c?c.split(' ').map(parseFloat):[0];const[a,b=a,d=a,f=b]=v;out.push({left:q.left+q.width*f/100,right:q.right-q.width*b/100,top:q.top+q.height*a/100,bottom:q.bottom-q.height*d/100,width:1})});
  document.querySelectorAll('a.pill,.chips a,.arr,.plus,input').forEach(e=>{if(e.checkVisibility&&!e.checkVisibility({visibilityProperty:true,contentVisibilityAuto:true}))return;const q=e.getBoundingClientRect();q.width&&q.bottom>0&&q.top<innerHeight&&out.push(q)});
  return out;
 }
-function sayBlocked(m,X=x,B0=base,rs){const was=say.textContent;say.textContent=typeof m==='function'?m():m;const w=say.offsetWidth,h=say.offsetHeight;say.textContent=was;
- const L=Math.max(8,Math.min(innerWidth-w-8,X+9*S-w/2)),B=innerHeight-(LF()+B0+20*S+12),T=B-h;return T<76||(rs||textRects()).some(r=>r.right>L&&r.left<L+w&&r.bottom>T&&r.top<B)}
-function saySpot(m){const free=freeFn(),rs=textRects(),c=allSpots(free);for(let px=corner();px>=8;px-=32)if(free(px,0))c.push({px,up:0,on:null});
- return c.filter(p=>!sayBlocked(m,p.px,p.up,rs)).sort((a,b)=>Math.hypot(a.px-x,a.up-base)-Math.hypot(b.px-x,b.up-base))[0]}
+function bub(pl,px,up,w,h){const W=18*S,H=20*S,feet=floorY()-up,mid=Math.max(8,Math.min(innerWidth-w-8,px+W/2-w/2));
+ return pl==='below'?[mid,feet+9]:pl==='left'?[px-w-5,feet-H*.55-h/2]:pl==='right'?[px+W+5,feet-H*.55-h/2]:[mid,feet-H-6-h]}
+const shuffle=a=>{for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+// точка сторінки, до якої герой прив'язаний: скролиться разом із нею
+const pin=(px,up)=>{const Y=floorY()-up-3+scrollY;return{edge:'top',dx:px,el:{getBoundingClientRect:()=>({top:Y-scrollY,bottom:Y-scrollY,left:0,width:innerWidth,height:1})}}};
+function cands(){const free=freeFn();
+ if(!ph()){const c=allSpots(free);for(let px=corner();px>=8;px-=32)if(free(px,0))c.push({px,up:0,on:null});return c.sort((a,b)=>Math.hypot(a.px-x,a.up-base)-Math.hypot(b.px-x,b.up-base))}
+ const W=18*S,H=20*S,ms=[...document.querySelectorAll('img,video,canvas,svg')].filter(e=>!el.contains(e)&&!box.contains(e)&&!tg.contains(e)).map(e=>e.getBoundingClientRect()).filter(r=>r.width>30&&r.height>30&&r.bottom>70&&r.top<innerHeight);
+ const pl=allSpots(free),gr=[],over=[];
+ for(let f=132;f<=floorY();f+=22)for(let px=8;px<=innerWidth-W-8;px+=24){const up=floorY()-f;if(!free(px,up))continue;const c={px,up,on:pin(px,up)};(ms.some(r=>r.right>px&&r.left<px+W&&r.bottom>f-H&&r.top<f)?over:gr).push(c)}
+ const far=a=>shuffle(a).sort((p,q)=>(Math.hypot(p.px-x,p.up-base)<90?1:0)-(Math.hypot(q.px-x,q.up-base)<90?1:0));
+ return[...far([...shuffle(pl).slice(0,14),...shuffle(gr).slice(0,26)]),...far(gr),...far(over)]}
+function placeFor(m,list){const was=say.innerHTML,ask=say.classList.contains('ask');if(ask)return null;say.textContent=typeof m==='function'?m():m;const w=say.offsetWidth,h=say.offsetHeight;say.innerHTML=was;
+ const rs=textRects(),bot=ph()?innerHeight-34:innerHeight-6;
+ for(const c of(list||cands()))for(const pl of ph()?['above','right','left','below']:['above']){const[L,T]=bub(pl,c.px,c.up,w,h);
+  if(L<7||L+w>innerWidth-7||T<78||T+h>bot)continue;if(!rs.some(r=>r.right>L-4&&r.left<L+w+4&&r.bottom>T-3&&r.top<T+h+3))return{...c,pl}}
+ return null}
+let landT=0,sY=0,sV=0;
+function land(){const n=performance.now();if(n-landT<550)return;landT=n;say.classList.remove('on');const c=cands()[0];cv.style.opacity=1;
+ if(c){tuckTo=0;leapTo(c.px,c.up,c.on)}else{perch=null;leapTo(corner(),0,null);tuckTo=1}}
 function freeFn(){
  const rs=textRects(),W=18*S,H=20*S,m=5;
  return(px,up)=>{const feet=floorY()-up,L=px-m,R=px+W+m,T=feet-H-m,B=feet-3;return T>70&&feet<=(LF()?floorY()+1:innerHeight)&&!rs.some(q=>q.right>L&&q.left<R&&q.bottom>T&&q.top<B)};
@@ -304,21 +412,37 @@ function spots(pl,free){
 function spotOn(pl,prefX){const a=spots(pl,freeFn());a.sort((p,q)=>Math.abs(p.px-prefX)-Math.abs(q.px-prefX));return a[0]}
 const allSpots=free=>[...document.querySelectorAll(PL)].flatMap(p=>spots(p,free));
 function avoid(){ if(dead||chat||asking||jump)return;
+ if(ph()){if(perch&&!gone(perch)&&freeFn()(x,base)){cv.style.opacity=1;return}land();return}
  const free=freeFn();
  if((perch||base<1)&&free(x,base)){cv.style.opacity=1;tuckTo=0;return}
  let best=null;const take=(c,cost)=>{if(!best||cost<best.cost)best={...c,cost}};
  allSpots(free).forEach(c=>take(c,Math.hypot(c.px-x,c.up-base)));
  for(let px=corner();px>=8;px-=32)if(free(px,0))take({px,up:0,on:null},Math.abs(px-x)+base+160);
- if(best){tuckTo=0;leapTo(best.px,best.up,best.on);cv.style.opacity=1}else{goFloor();if(ph()){cv.style.opacity=1;tuckTo=1}else cv.style.opacity=.35}
+ if(best){leapTo(best.px,best.up,best.on);cv.style.opacity=1}else{goFloor();if(ph()){cv.style.opacity=1;tuckTo=1}else cv.style.opacity=.35}
 }
 // іноді сам перестрибує на іншу вільну плашку
 const TIPS=[()=>L3('шукаєш щось? напиши мені','looking for something? ask me','cerchi qualcosa? chiedimi'),()=>L3('не знаєш, що обрати? торкнись мене','not sure what to pick? tap me','non sai cosa scegliere? toccami'),()=>L3('підкажу, скільки що коштує','I can show you the prices','ti mostro i prezzi'),()=>L3('є питання? напиши Насті','got a question? message Anastasiia','hai domande? scrivi ad Anastasiia')];
+const HINT=[['.cases-grid',['гортай вбік і тисни на кейс','swipe and tap a case','scorri e tocca un progetto']],
+ ['#works a.nc',['тут ще більше робіт','even more work here','qui altri lavori']],
+ ['#digital details.acc',['тисни +, побачиш ціни','tap + to see prices','tocca + per i prezzi']],
+ ['#poly details.acc',['обери формат і тисни +','pick a format and tap +','scegli il formato e tocca +']],
+ ['#ident a.nc',['тисни +, там що входить','tap + to see what is included','tocca + per i dettagli']],
+ ['#packs .cmp',['порівняй пакети тут','compare the packages here','confronta i pacchetti qui']],
+ ['#packs a.nc',['тисни на пакет, він відкриється','tap a package to open it','tocca un pacchetto per aprirlo']],
+ ['#terms details.acc',['тисни +, тут оплата й терміни','tap + for payment and timing','tocca + per pagamenti e tempi']],
+ ['.sh-links,footer',['напиши мені, я на звʼязку','message me, I am here','scrivimi, ci sono']]];
+setInterval(()=>{if(ph()&&perch&&!jump&&!chat&&!asking&&!dead&&!gone(perch)&&sV<60&&!freeFn()(x,base))land();else if(ph()&&say.classList.contains('on')&&!asking&&!jump){const b=say.getBoundingClientRect();if(textRects().some(r=>r.right>b.left&&r.left<b.right&&r.bottom>b.top+2&&r.top<b.bottom-2))say.classList.remove('on')}},700);
+const hinted={};let hT=0;
+function hint(){if(!ph()||CASE||dead||chat||asking||HT.classList.contains('pet-wait')||scrollY<200)return;const c=innerHeight*.5;
+ for(const[s,l]of HINT){if(performance.now()-(hinted[s]||-1e6)<60000)continue;
+  if([...document.querySelectorAll(s)].some(e=>{const r=e.getBoundingClientRect();return r.height&&r.top<c+90&&r.bottom>c-90})){hinted[s]=performance.now();const f=()=>L3(...l);speak(f);return}}}
+addEventListener('scroll',()=>{clearTimeout(hT);hT=setTimeout(hint,350)},{passive:true});
 let tipN=0,stopped=0;addEventListener('scroll',()=>{stopped=0},{passive:true});
 setInterval(()=>{if(!ph()||dead||chat||asking||document.hidden)return;if(++stopped===9)speak(TIPS[tipN++%TIPS.length])},1000);
 if(!still)setInterval(()=>{if(ph())return;const idle=performance.now()-active;if(dead||chat||asking||jump||document.hidden||idle<6000||idle>30000||performance.now()-busyT<20000)return;
  const a=allSpots(freeFn()).filter(c=>Math.hypot(c.px-x,c.up-base)>120);const c=a[Math.floor(Math.random()*a.length)];c&&leapTo(c.px,c.up,c.on)},22000);
 let avT=0;const later=()=>{clearTimeout(avT);avT=setTimeout(()=>{if(!home)avoid()},350)};
-addEventListener('scroll',()=>{if(ph()&&!perch&&!jump&&!chat)tuckTo=1;later()},{passive:true});addEventListener('resize',later);document.addEventListener('click',()=>{clearTimeout(avT);avT=setTimeout(()=>{if(!home)avoid()},1100)});setTimeout(avoid,1500);
+addEventListener('scroll',()=>{later()},{passive:true});addEventListener('resize',later);document.addEventListener('click',()=>{clearTimeout(avT);avT=setTimeout(()=>{if(!home)avoid()},1100)});setTimeout(avoid,1500);
 // вибір героя
 css.textContent+=`
 .pet-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:6px;margin-top:6px}
@@ -361,6 +485,9 @@ css.textContent+=`
 .pet-tg canvas{width:36px;height:40px;image-rendering:pixelated;display:block}
 @media(max-width:699px){
 .pet-say{font-size:12px;padding:6px 10px;border-radius:12px;max-width:170px}
+.pet-say.ask{width:250px;max-width:none;padding:11px;border-radius:17px}
+.pet-say .q{font-size:13.5px;margin-bottom:7px}
+.pet-say .g button{font-size:12px;padding:8px 3px}
 .pet-box{width:min(300px,calc(100vw - 24px));right:12px;bottom:114px;max-height:min(420px,58vh);padding:14px;gap:9px;border-radius:20px}
 .pet-box strong{font-size:15px}
 .pet-res button,.pet-res a{font-size:14px;padding:10px 13px;margin-top:4px}
