@@ -51,10 +51,11 @@ const ph=()=>innerWidth<700,LF=()=>ph()?60:0;let tuck=0,tuckTo=0;
 const size=()=>{S=ph()?2:3;cv.style.width=18*S+'px';cv.style.height=20*S+'px';x=Math.min(x,innerWidth-18*S);tx=Math.min(tx,innerWidth-18*S)};
 x=tx=innerWidth;size();x=tx=innerWidth-18*S-(ph()?10:64);
 let asking=false,asked=false;
-let sayF=null,saidAt=0;const hush=()=>{clearTimeout(sayT);sayT=setTimeout(()=>say.classList.remove('on'),ph()?2600:4500)};
+let sayF=null,saidAt=0;const hush=()=>{clearTimeout(sayT);sayT=setTimeout(()=>say.classList.remove('on'),ph()?3600:4500)};
 let pendS=null,pendT=0;
-const speak=(m,must)=>{if(ph()){pendS=[m,must];waitSay();return}say0(m)};
-const waitSay=()=>{clearTimeout(pendT);pendT=setTimeout(()=>{if(!pendS||chat||dead)return;if(jump)return waitSay();const[m,must]=pendS;pendS=null;if(must||!sayBlocked(m))say0(m)},1000)};
+const speak=(m,must)=>{if(ph()||scrollY<50){pendS=[m,must];waitSay();return}say0(m)};
+const waitSay=()=>{clearTimeout(pendT);pendT=setTimeout(()=>{if(!pendS||chat||dead)return;if(jump)return waitSay();const[m,must]=pendS;pendS=null;
+ if(tuckTo||sayBlocked(m)){const s=saySpot(m);if(s){tuckTo=0;leapTo(s.px,s.up,s.on);setTimeout(()=>{if(!chat&&!dead&&!sayBlocked(m))say0(m)},still?60:850);return}if(!must){if(!m.short){const f=()=>(ph()?L3('торкнись мене','tap me','toccami'):L3('клацни на мене','click me','cliccami'));f.short=1;pendS=[f,0];pendT=setTimeout(()=>{waitSay()},50)}return}}say0(m)},1000)};
 addEventListener('scroll',()=>{if(!ph())return;if(!asking)say.classList.remove('on');if(pendS)waitSay()},{passive:true});
 const say0=m=>{if(asking)return;sayF=typeof m==='function'?m:()=>m;say.textContent=sayF();say.classList.add('on');saidAt=performance.now();hush()};
 function draw(now){
@@ -78,7 +79,7 @@ const PL='.case,a.nc .nb,.qp,.step,details.acc,figure,.card';
 const floorY=()=>innerHeight-6-LF(),clampX=v=>Math.max(4,Math.min(innerWidth-18*S-4,v));
 const upOf=p=>{const r=p.el.getBoundingClientRect();return floorY()-(p.edge==='top'?r.top+3:r.bottom-8)};
 const gone=p=>{const r=p.el.getBoundingClientRect(),f=floorY()-upOf(p);return!r.height||f<72+20*S||f>floorY()+(LF()?30:6)};
-function leapTo(px,up,on,apex,pt){if(ph())return;
+function leapTo(px,up,on,apex,pt){
  const u0=base;x=clampX(x);px=clampX(px);if(Math.abs(px-x)>3)dir=px>x?1:-1;perch=null;tx=px;
  const h=apex!=null?Math.max(40,apex-(u0+up)/2):60+Math.abs(up-u0)*.15;
  jump={t:0,d:still?.001:.7,x0:x,x1:px,u0,u1:up,on,h,pt};
@@ -86,7 +87,6 @@ function leapTo(px,up,on,apex,pt){if(ph())return;
 function goFloor(){if(base>4||perch||jump)leapTo(corner(),0,null);else tx=corner()}
 function loop(now){
  if(dead)return;const dt=Math.min(.05,(now-last)/1000);last=now;
- if(ph()){jump=perch=null;base=tuck=tuckTo=home=0;nod=-1e4;dir=1;x=tx=innerWidth-18*S-18}
  if(jump){const j=jump;j.t+=dt/j.d;const p=Math.min(1,j.t),u1=j.on?upOf(j.on):j.u1;x=j.x0+(j.x1-j.x0)*p;base=j.u0+(u1-j.u0)*p+j.h*4*p*(1-p);
   if(j.pt&&p>=.5){burst(j.pt[0],j.pt[1]);j.pt=null}if(p===1){jump=null;perch=j.on;base=u1;tx=x}}
  else if(perch){if(gone(perch))leapTo(x,0,null);else{base=upOf(perch);x=tx=clampX(perch.el.getBoundingClientRect().left+perch.dx)}}
@@ -287,8 +287,10 @@ function textRects(){
  document.querySelectorAll('a.pill,.chips a,.arr,.plus,input').forEach(e=>{if(e.checkVisibility&&!e.checkVisibility({visibilityProperty:true,contentVisibilityAuto:true}))return;const q=e.getBoundingClientRect();q.width&&q.bottom>0&&q.top<innerHeight&&out.push(q)});
  return out;
 }
-function sayBlocked(m){const was=say.textContent;say.textContent=typeof m==='function'?m():m;const w=say.offsetWidth,h=say.offsetHeight;say.textContent=was;
- const L=Math.max(8,Math.min(innerWidth-w-8,x+9*S-w/2)),B=innerHeight-(LF()+base+20*S+12),T=B-h;return textRects().some(r=>r.right>L&&r.left<L+w&&r.bottom>T&&r.top<B)}
+function sayBlocked(m,X=x,B0=base,rs){const was=say.textContent;say.textContent=typeof m==='function'?m():m;const w=say.offsetWidth,h=say.offsetHeight;say.textContent=was;
+ const L=Math.max(8,Math.min(innerWidth-w-8,X+9*S-w/2)),B=innerHeight-(LF()+B0+20*S+12),T=B-h;return T<76||(rs||textRects()).some(r=>r.right>L&&r.left<L+w&&r.bottom>T&&r.top<B)}
+function saySpot(m){const free=freeFn(),rs=textRects(),c=allSpots(free);for(let px=corner();px>=8;px-=32)if(free(px,0))c.push({px,up:0,on:null});
+ return c.filter(p=>!sayBlocked(m,p.px,p.up,rs)).sort((a,b)=>Math.hypot(a.px-x,a.up-base)-Math.hypot(b.px-x,b.up-base))[0]}
 function freeFn(){
  const rs=textRects(),W=18*S,H=20*S,m=5;
  return(px,up)=>{const feet=floorY()-up,L=px-m,R=px+W+m,T=feet-H-m,B=feet-3;return T>70&&feet<=(LF()?floorY()+1:innerHeight)&&!rs.some(q=>q.right>L&&q.left<R&&q.bottom>T&&q.top<B)};
@@ -301,8 +303,7 @@ function spots(pl,free){
 }
 function spotOn(pl,prefX){const a=spots(pl,freeFn());a.sort((p,q)=>Math.abs(p.px-prefX)-Math.abs(q.px-prefX));return a[0]}
 const allSpots=free=>[...document.querySelectorAll(PL)].flatMap(p=>spots(p,free));
-function avoid(){if(ph()){cv.style.opacity=1;return}
- if(dead||chat||asking||jump)return;
+function avoid(){ if(dead||chat||asking||jump)return;
  const free=freeFn();
  if((perch||base<1)&&free(x,base)){cv.style.opacity=1;tuckTo=0;return}
  let best=null;const take=(c,cost)=>{if(!best||cost<best.cost)best={...c,cost}};
@@ -311,10 +312,13 @@ function avoid(){if(ph()){cv.style.opacity=1;return}
  if(best){tuckTo=0;leapTo(best.px,best.up,best.on);cv.style.opacity=1}else{goFloor();if(ph()){cv.style.opacity=1;tuckTo=1}else cv.style.opacity=.35}
 }
 // іноді сам перестрибує на іншу вільну плашку
-if(!still)setInterval(()=>{const idle=performance.now()-active;if(dead||chat||asking||jump||document.hidden||idle<6000||idle>30000||performance.now()-busyT<20000)return;
+const TIPS=[()=>L3('шукаєш щось? напиши мені','looking for something? ask me','cerchi qualcosa? chiedimi'),()=>L3('не знаєш, що обрати? торкнись мене','not sure what to pick? tap me','non sai cosa scegliere? toccami'),()=>L3('підкажу, скільки що коштує','I can show you the prices','ti mostro i prezzi'),()=>L3('є питання? напиши Насті','got a question? message Anastasiia','hai domande? scrivi ad Anastasiia')];
+let tipN=0,stopped=0;addEventListener('scroll',()=>{stopped=0},{passive:true});
+setInterval(()=>{if(!ph()||dead||chat||asking||document.hidden)return;if(++stopped===9)speak(TIPS[tipN++%TIPS.length])},1000);
+if(!still)setInterval(()=>{if(ph())return;const idle=performance.now()-active;if(dead||chat||asking||jump||document.hidden||idle<6000||idle>30000||performance.now()-busyT<20000)return;
  const a=allSpots(freeFn()).filter(c=>Math.hypot(c.px-x,c.up-base)>120);const c=a[Math.floor(Math.random()*a.length)];c&&leapTo(c.px,c.up,c.on)},22000);
 let avT=0;const later=()=>{clearTimeout(avT);avT=setTimeout(()=>{if(!home)avoid()},350)};
-addEventListener('scroll',()=>{if(ph()&&!perch&&!jump&&!chat)tuckTo=0;later()},{passive:true});addEventListener('resize',later);document.addEventListener('click',()=>{clearTimeout(avT);avT=setTimeout(()=>{if(!home)avoid()},1100)});setTimeout(avoid,1500);
+addEventListener('scroll',()=>{if(ph()&&!perch&&!jump&&!chat)tuckTo=1;later()},{passive:true});addEventListener('resize',later);document.addEventListener('click',()=>{clearTimeout(avT);avT=setTimeout(()=>{if(!home)avoid()},1100)});setTimeout(avoid,1500);
 // вибір героя
 css.textContent+=`
 .pet-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:6px;margin-top:6px}
@@ -357,13 +361,8 @@ css.textContent+=`
 .pet-tg canvas{width:36px;height:40px;image-rendering:pixelated;display:block}
 @media(max-width:699px){
 .pet-say{font-size:12px;padding:6px 10px;border-radius:12px;max-width:170px}
-.pet{left:auto;right:12px;bottom:56px;width:48px;height:48px;box-sizing:border-box;border-radius:50%;background:#0e0b0c;border:1px solid rgba(255,255,255,.35);box-shadow:0 6px 20px rgba(0,0,0,.45);transform:none!important;overflow:hidden!important;pointer-events:auto;cursor:pointer;-webkit-tap-highlight-color:transparent}
-.pet canvas{position:absolute;left:5px;top:1px;transform:none!important;pointer-events:none!important}
-.pet.open canvas{display:none}
-.pet.open::after{content:"×";position:absolute;inset:0;display:grid;place-items:center;color:#fff;font:24px/1 Manrope,sans-serif}
 .pet-box{width:min(300px,calc(100vw - 24px));right:12px;bottom:114px;max-height:min(420px,58vh);padding:14px;gap:9px;border-radius:20px}
 .pet-box strong{font-size:15px}
-.pet-box .cl{display:none}
 .pet-res button,.pet-res a{font-size:14px;padding:10px 13px;margin-top:4px}
 .pet-res small{font-size:11.5px}
 .pet-res h5{font-size:12px}
