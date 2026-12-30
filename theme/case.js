@@ -1,0 +1,330 @@
+window.PETCAT=[{"id":"x2","g":"site","uk":["Діджитал","Instagram, презентації, маркетплейси і підписка на візуал."],"en":["Digital","Instagram, presentations, marketplaces and a visual subscription."],"it":["Digital","Instagram, presentazioni, marketplace e abbonamento alla grafica."]},{"id":"x4","g":"site","uk":["Створення сайту","Від простої сторінки до інтернет-магазину."],"en":["Website design","From a simple page to an online store."],"it":["Creazione di siti","Da una pagina semplice a un negozio online."]},{"id":"x6","g":"site","uk":["Поліграфія","Візитки, банери, видання, пакування, мерч."],"en":["Print","Business cards, banners, publications, packaging, merch."],"it":["Stampa","Biglietti da visita, banner, pubblicazioni, packaging, merch."]},{"id":"x8","g":"site","uk":["Побудова бренду","Логотип, неймінг, брендбук і пакети під ключ."],"en":["Branding","Logo, naming, brand book and turnkey packages."],"it":["Branding","Logo, naming, brand book e pacchetti chiavi in mano."]},{"id":"120","g":"social","uk":["Базова","Підійде, якщо ви тільки починаєте вести інстаграм або публікуєтесь пару разів на тиждень."],"en":["Basic","Good for you if you’re just starting on Instagram or post a couple of times a week."],"it":["Base","Fa per te se hai appena iniziato con Instagram o pubblichi un paio di volte a settimana."]},{"id":"129","g":"social","uk":["Повна","Підійде, якщо ви публікуєтесь майже щодня і хочете, щоб профіль виглядав цілісно без щотижневих пошуків дизайнера."],"en":["Full","Good for you if you post almost daily and want a consistent profile without hunting for a designer every week."],"it":["Completo","Fa per te se pubblichi quasi ogni giorno e vuoi un profilo coerente senza cercare un designer ogni settimana."]},{"id":"x12","g":"site","uk":["Сторінка-заглушка для продажу курсу","Підійде, якщо потрібна одна проста сторінка, щоб швидко почати продавати курс чи послугу."],"en":["Holding page to sell a course","Good for you if you need one simple page to start selling a course or service quickly."],"it":["Pagina semplice per vendere un corso","Fa per te se ti serve una pagina semplice per iniziare subito a vendere un corso o un servizio."]},{"id":"x22","g":"site","uk":["Сайт-візитівка або лендінг","Підійде, якщо вам потрібна одна сторінка про вас, послугу чи продукт з кнопками для зв’язку."],"en":["Business card website or landing page","Good for you if you need one page about you, your service or product with contact buttons."],"it":["Sito vetrina o landing page","Fa per te se ti serve una pagina su di te, sul tuo servizio o prodotto con i pulsanti di contatto."]},{"id":"x32","g":"site","uk":["Кілька сторінок і додаткові функції","Підійде, якщо потрібні окремі сторінки, форма заявки чи запису, кілька мов або нестандартні блоки."],"en":["Several pages and extra features","Good for you if you need separate pages, a request or booking form, several languages or custom sections."],"it":["Più pagine e funzioni aggiuntive","Fa per te se ti servono pagine separate, un modulo di richiesta o prenotazione, più lingue o sezioni personalizzate."]},{"id":"x43","g":"site","uk":["Сайт-магазин","Підійде, якщо ви продаєте товари й потрібен каталог з оформленням замовлення."],"en":["Online store","Good for you if you sell products and need a catalogue with checkout."],"it":["Negozio online","Fa per te se vendi prodotti e ti serve un catalogo con l’invio dell’ordine."]},{"id":"406","g":"brand","uk":["Логотип","Підійде: новим брендам і тим, хто переріс старий логотип."],"en":["Logo","For: new brands and those who’ve outgrown their old logo."],"it":["Logo","Per: nuovi brand e chi ha superato il vecchio logo."]},{"id":"415","g":"brand","uk":["Неймінг","Підійде: якщо бренд ще без назви або нинішня не працює."],"en":["Naming","For: brands without a name yet, or whose name isn’t working."],"it":["Naming","Per: brand ancora senza nome o con un nome che non funziona."]},{"id":"423","g":"brand","uk":["Маскот","Підійде: брендам для дітей, їжі, сервісів — де важливі емоції."],"en":["Mascot","For: brands for kids, food and services, where emotions matter."],"it":["Mascotte","Per: brand per bambini, cibo e servizi, dove contano le emozioni."]},{"id":"433","g":"brand","uk":["Логобук","Підійде: якщо кожен підрядник використовує логотип по-своєму."],"en":["Logo book","For: when every contractor uses your logo their own way."],"it":["Logobook","Per: quando ogni fornitore usa il logo a modo suo."]},{"id":"440","g":"brand","uk":["Гайдлайн","Підійде: бізнесу, якому потрібен єдиний стиль у соцмережах і друці."],"en":["Guideline","For: businesses that need one consistent style across social media and print."],"it":["Guideline","Per: aziende che vogliono uno stile unico sui social e nella stampa."]},{"id":"447","g":"brand","uk":["Брендбук","Підійде: брендам, які ростуть, наймають команду чи готують франшизу."],"en":["Brand book","For: growing brands that are hiring a team or preparing a franchise."],"it":["Brand book","Per: brand in crescita che assumono un team o preparano un franchising."]},{"id":"31","g":"social","uk":["Сторіс","Звичайна текстова: анонс, акція чи інформація. Складна, з колажем чи ефектами, рахується як допис."],"en":["Story","A simple text story: announcement, promo or info. A complex one with collage or effects counts as a post."],"it":["Story","Story semplice di testo: annuncio, promo o informazione. Se complessa, con collage o effetti, vale come un post."]},{"id":"s1","g":"social","uk":["Сторіс з анімацією","Текстова сторіс з рухом тексту й елементів."],"en":["Animated story","A text story with moving text and elements."],"it":["Story animata","Story di testo con testi ed elementi in movimento."]},{"id":"35","g":"social","uk":["Допис","Пост для стрічки: композиція, текст, обробка фото."],"en":["Post","A feed post: composition, copy layout, photo editing."],"it":["Post","Post per il feed: composizione, testo, ritocco foto."]},{"id":"39","g":"social","uk":["Складний креатив","Колаж, 3D-ефекти, ретуш, багатошарова композиція. Для реклами — плюс ресайз під потрібні формати."],"en":["Complex creative","Collage, 3D effects, retouching, layered composition. For ads, resizing to the formats you need is included."],"it":["Creatività complessa","Collage, effetti 3D, ritocco, composizione a più livelli. Per le ads include il ridimensionamento nei formati necessari."]},{"id":"43","g":"social","uk":["Карусель","Гайд, підбірка або кейс у кількох слайдах."],"en":["Carousel","A guide, list or case study across several slides."],"it":["Carosello","Una guida, una selezione o un caso studio in più slide."]},{"id":"47","g":"social","uk":["Обкладинка для Reels","Щоб стрічка виглядала цілісно."],"en":["Reels cover","So your feed looks consistent."],"it":["Copertina Reels","Per un feed coerente."]},{"id":"51","g":"social","uk":["Хайлайтс","Іконки для актуальних сторіс у стилі бренду."],"en":["Highlights","Highlight icons in your brand style."],"it":["Highlights","Icone per le storie in evidenza nello stile del brand."]},{"id":"55","g":"social","uk":["Шапка для Telegram, YouTube, Facebook","Обкладинка каналу чи сторінки з урахуванням безпечних зон."],"en":["Header for Telegram, YouTube, Facebook","Channel or page cover that respects safe areas."],"it":["Header per Telegram, YouTube, Facebook","Copertina di canale o pagina nel rispetto delle aree sicure."]},{"id":"s5","g":"social","uk":["Монтаж відео","Відео до 30 секунд з простою анімацією."],"en":["Video editing","A video up to 30 seconds with simple animation."],"it":["Montaggio video","Video fino a 30 secondi con animazione semplice."]},{"id":"s9","g":"social","uk":["Складна анімація","Відео зі складною анімацією."],"en":["Complex animation","A video with complex animation."],"it":["Animazione complessa","Video con animazione complessa."]},{"id":"63","g":"social","uk":["Ресайз креативу","Адаптація готового макета під інший формат."],"en":["Creative resize","Adapting a finished layout to another format."],"it":["Ridimensionamento","Adattamento di un layout pronto a un altro formato."]},{"id":"67","g":"social","uk":["Меню, прайс-лист (електронний)","Для Instagram, Telegram або сайту."],"en":["Menu, price list (digital)","For Instagram, Telegram or a website."],"it":["Menu, listino prezzi (digitale)","Per Instagram, Telegram o il sito."]},{"id":"85","g":"pres","uk":["Анімація слайдів","До будь-якого тарифу: переходи та рух елементів."],"en":["Slide animation","Add to any plan: transitions and moving elements."],"it":["Animazione delle slide","Per qualsiasi tariffa: transizioni e movimento degli elementi."]},{"id":"89","g":"pres","uk":["Чекліст / лід-магніт (PDF)","Корисний файл для розсилки чи обміну на контакт."],"en":["Checklist / lead magnet (PDF)","A useful file for your newsletter or to exchange for a contact."],"it":["Checklist / lead magnet (PDF)","Un file utile per la newsletter o da offrire in cambio di un contatto."]},{"id":"95","g":"web","uk":["Картка товару","Головне фото з акцентами для Rozetka, Prom, Etsy, Amazon."],"en":["Product card","Main image with highlights for Rozetka, Prom, Etsy, Amazon."],"it":["Scheda prodotto","Immagine principale con dettagli in evidenza per Rozetka, Prom, Etsy, Amazon."]},{"id":"99","g":"web","uk":["Інфографіка для картки","Переваги, розміри, склад — щоб купували без зайвих питань."],"en":["Product card infographics","Benefits, sizes, materials, so people buy without extra questions."],"it":["Infografica per la scheda","Vantaggi, misure, composizione: così si compra senza domande inutili."]},{"id":"103","g":"web","uk":["Банер для сайту","Головний екран, акція, розділ каталогу."],"en":["Website banner","Hero section, promotion, catalogue section."],"it":["Banner per il sito","Hero, promozione, sezione del catalogo."]},{"id":"110","g":"web","uk":["Прев’ю YouTube / обкладинка подкасту",""],"en":["YouTube thumbnail / podcast cover",""],"it":["Miniatura YouTube / copertina podcast",""]},{"id":"113","g":"web","uk":["Набір іконок","Іконки в стилі бренду для сайту, хайлайтс або упаковки. SVG + PNG."],"en":["Icon set","Brand-style icons for your website, highlights or packaging. SVG + PNG."],"it":["Set di icone","Icone nello stile del brand per sito, highlights o packaging. SVG + PNG."]},{"id":"161","g":"print","uk":["Візитка","Розробка з нуля або у вашому фірмовому стилі."],"en":["Business card","Designed from scratch or in your brand style."],"it":["Biglietto da visita","Da zero o nel tuo stile di brand."]},{"id":"167","g":"print","uk":["Бірка","Для одягу, аксесуарів, хендмейду."],"en":["Tag","For clothing, accessories, handmade goods."],"it":["Cartellino","Per abbigliamento, accessori, prodotti artigianali."]},{"id":"173","g":"print","uk":["Листівка","Вітальна, рекламна або подарункова."],"en":["Postcard","Greeting, promotional or gift."],"it":["Cartolina","D’auguri, promozionale o regalo."]},{"id":"179","g":"print","uk":["Листівка-подяка для замовлень","Вкладається в посилку — клієнти частіше повертаються."],"en":["Thank-you card for orders","Goes into the parcel, and customers come back more often."],"it":["Biglietto di ringraziamento per gli ordini","Si mette nel pacco: i clienti tornano più spesso."]},{"id":"185","g":"print","uk":["Флаєр","Роздатковий рекламний матеріал А6–А5."],"en":["Flyer","A6–A5 handout."],"it":["Volantino","Materiale promozionale A6–A5."]},{"id":"191","g":"print","uk":["Запрошення","На подію, відкриття, свято."],"en":["Invitation","For an event, opening or celebration."],"it":["Invito","Per un evento, un’inaugurazione, una festa."]},{"id":"197","g":"print","uk":["Сертифікат","Подарунковий сертифікат на товар або послугу."],"en":["Gift voucher","A gift voucher for a product or service."],"it":["Buono regalo","Buono regalo per un prodotto o un servizio."]},{"id":"203","g":"print","uk":["Диплом / подяка","Для курсів, конкурсів, партнерів."],"en":["Diploma / certificate of thanks","For courses, contests, partners."],"it":["Diploma / attestato di ringraziamento","Per corsi, concorsi, partner."]},{"id":"209","g":"print","uk":["Дисконтна / клубна картка","Картка лояльності для постійних клієнтів."],"en":["Discount / loyalty card","A loyalty card for regular customers."],"it":["Carta sconto / fedeltà","Carta fedeltà per i clienti abituali."]},{"id":"215","g":"print","uk":["Квиток","З нумерацією та захисними елементами."],"en":["Ticket","With numbering and security features."],"it":["Biglietto","Con numerazione ed elementi di sicurezza."]},{"id":"218","g":"print","uk":["Бейдж","Для подій і персоналу. Іменні бейджі в тому самому дизайні — +100 грн за кожне ім’я."],"en":["Badge","For events and staff. Name badges in the same design: +$4 per name."],"it":["Badge","Per eventi e personale. Badge nominativi nello stesso design: +3 € per nome."]},{"id":"222","g":"print","uk":["Рекламні матеріали для точки продажу","Цінник, воблер, тейбл-тент, вкладиш у замовлення."],"en":["Point-of-sale materials","Price tag, shelf wobbler, table tent, order insert."],"it":["Materiali per il punto vendita","Cartellino prezzi, wobbler, segnatavolo, inserto per ordini."]},{"id":"225","g":"print","uk":["Табличка з QR-кодом","Меню, відгуки, Wi-Fi, Instagram."],"en":["QR code sign","Menu, reviews, Wi-Fi, Instagram."],"it":["Cartello con QR code","Menu, recensioni, Wi-Fi, Instagram."]},{"id":"228","g":"print","uk":["Наклейка","Кругла, квадратна або фігурна."],"en":["Sticker","Round, square or custom shape."],"it":["Adesivo","Rotondo, quadrato o sagomato."]},{"id":"231","g":"print","uk":["Стікери","Стікерпак з плотерною порізкою."],"en":["Sticker sheet","Kiss-cut sticker pack."],"it":["Sticker","Sticker pack con taglio plotter."]},{"id":"314","g":"print","uk":["Фірмовий бланк","Для листів, договорів, комерційних пропозицій."],"en":["Letterhead","For letters, contracts, business proposals."],"it":["Carta intestata","Per lettere, contratti, offerte commerciali."]},{"id":"317","g":"print","uk":["Конверт",""],"en":["Envelope",""],"it":["Busta",""]},{"id":"319","g":"print","uk":["Папка","Презентаційна папка для документів."],"en":["Folder","A presentation folder for documents."],"it":["Cartellina","Cartellina di presentazione per documenti."]},{"id":"239","g":"print","uk":["Обкладинка","Книга, зошит, каталог, альбом."],"en":["Cover","Book, notebook, catalogue, album."],"it":["Copertina","Libro, quaderno, catalogo, album."]},{"id":"245","g":"print","uk":["Афіша / постер","Для подій, концертів, акцій."],"en":["Poster","For events, concerts, promotions."],"it":["Locandina / poster","Per eventi, concerti, promozioni."]},{"id":"251","g":"print","uk":["Банер","Вуличний або для заходу, будь-який розмір."],"en":["Banner","Outdoor or for an event, any size."],"it":["Banner","Da esterno o per eventi, qualsiasi misura."]},{"id":"257","g":"print","uk":["Ролл-ап","Мобільний стенд 85×200 см для виставок і подій."],"en":["Roll-up","Portable 85×200 cm stand for exhibitions and events."],"it":["Roll-up","Espositore portatile 85×200 cm per fiere ed eventi."]},{"id":"260","g":"print","uk":["Зовнішня реклама","Білборд, сітілайт, лайтбокс, штендер, розтяжка, прапор."],"en":["Outdoor advertising","Billboard, city light, lightbox, A-frame, street banner, flag."],"it":["Pubblicità esterna","Cartellone, city light, cassonetto luminoso, cavalletto, striscione, bandiera."]},{"id":"263","g":"print","uk":["Фотозона / пресвол","Для івентів, відкриттів, конференцій."],"en":["Photo wall / press wall","For events, openings, conferences."],"it":["Photo wall / press wall","Per eventi, inaugurazioni, conferenze."]},{"id":"266","g":"print","uk":["Брендування вітрини","Графіка, режим роботи, акції на склі."],"en":["Shop window branding","Graphics, opening hours, promotions on the glass."],"it":["Allestimento vetrina","Grafica, orari di apertura, promozioni sul vetro."]},{"id":"269","g":"print","uk":["Наклейка на підлогу","Навігація або реклама в залі."],"en":["Floor sticker","Wayfinding or in-store advertising."],"it":["Adesivo da pavimento","Segnaletica o pubblicità nel locale."]},{"id":"272","g":"print","uk":["Наклейки на вікна (складні)","Великі площі, ілюстрації, складна вирубка."],"en":["Window stickers (complex)","Large areas, illustrations, complex die-cuts."],"it":["Vetrofanie (complesse)","Grandi superfici, illustrazioni, fustellatura complessa."]},{"id":"275","g":"print","uk":["Вивіска","Фасадна вивіска з логотипом і назвою."],"en":["Shop sign","Façade sign with logo and name."],"it":["Insegna","Insegna in facciata con logo e nome."]},{"id":"278","g":"print","uk":["Виставковий стенд","Повне оформлення стенду під ваші розміри."],"en":["Exhibition stand","Full stand design to your dimensions."],"it":["Stand fieristico","Progettazione completa dello stand sulle tue misure."]},{"id":"281","g":"print","uk":["Наліпка на автомобіль","Логотип або номер телефону з контактами на авто."],"en":["Car decal","Logo or phone number and contacts on a car."],"it":["Adesivo per auto","Logo o numero di telefono e contatti sull’auto."]},{"id":"284","g":"print","uk":["Повний дизайн автомобіля","Брендування всього авто. Не входить в айдентику та пакети — оплачується окремо як носій."],"en":["Full vehicle wrap design","Branding of the whole vehicle. Not included in identity or packages; billed separately as an item."],"it":["Design completo del veicolo","Branding dell’intero veicolo. Non incluso nell’identità e nei pacchetti: si paga a parte."]},{"id":"289","g":"print","uk":["Брошура","Розповідь про компанію, продукт або послугу."],"en":["Brochure","About your company, product or service."],"it":["Brochure","Presenta l’azienda, un prodotto o un servizio."]},{"id":"292","g":"print","uk":["Євробуклет","Аркуш А4 з двома згинами, 6 панелей."],"en":["Tri-fold leaflet","An A4 sheet with two folds, 6 panels."],"it":["Pieghevole a tre ante","Foglio A4 con due pieghe, 6 facciate."]},{"id":"295","g":"print","uk":["Багатосторінкове видання","Каталог, журнал, лукбук, портфоліо, верстка книги. Обкладинка — окремо."],"en":["Multi-page publication","Catalogue, magazine, lookbook, portfolio, book layout. Cover billed separately."],"it":["Pubblicazione multipagina","Catalogo, rivista, lookbook, portfolio, impaginazione di libri. Copertina a parte."]},{"id":"299","g":"print","uk":["Меню друковане (альбомне)","Для кафе й ресторанів."],"en":["Printed menu (landscape)","For cafés and restaurants."],"it":["Menu stampato (orizzontale)","Per bar e ristoranti."]},{"id":"303","g":"print","uk":["Календар настінний","12 сторінок + обкладинка."],"en":["Wall calendar","12 pages + cover."],"it":["Calendario da parete","12 pagine + copertina."]},{"id":"306","g":"print","uk":["Календар настільний перекидний","Для подарунків клієнтам і партнерам."],"en":["Desk flip calendar","A gift for clients and partners."],"it":["Calendario da tavolo","Un regalo per clienti e partner."]},{"id":"309","g":"print","uk":["Блокнот / планер","Обкладинка + сторінки блоку."],"en":["Notebook / planner","Cover + inner pages."],"it":["Taccuino / planner","Copertina + pagine interne."]},{"id":"324","g":"print","uk":["Весільна поліграфія — набір","Запрошення, меню, план розсадки, номерки на столи та картки гостей в одному стилі. У ціну входять іменні запрошення й картки для 50 гостей; якщо гостей менше, ціна не змінюється."],"en":["Wedding stationery set","Invitations, menu, seating plan, table numbers and place cards in one style. The price includes named invitations and cards for 50 guests; with fewer guests, the price stays the same."],"it":["Set di stampati per il matrimonio","Inviti, menu, tableau, numeri dei tavoli e segnaposto in un unico stile. Il prezzo include inviti e segnaposto nominativi per 50 ospiti; con meno ospiti il prezzo non cambia."]},{"id":"328","g":"print","uk":["План розсадки гостей",""],"en":["Seating plan",""],"it":["Tableau de mariage",""]},{"id":"330","g":"print","uk":["Банкетне меню",""],"en":["Banquet menu",""],"it":["Menu del ricevimento",""]},{"id":"332","g":"print","uk":["Номерки на столи",""],"en":["Table numbers",""],"it":["Numeri dei tavoli",""]},{"id":"335","g":"print","uk":["Картки гостей (плейскарти)","Іменна картка для кожного гостя."],"en":["Place cards","A named card for each guest."],"it":["Segnaposto","Un cartoncino nominativo per ogni ospite."]},{"id":"341","g":"print","uk":["Навігаційна система","Набір табличок і покажчиків для приміщення."],"en":["Wayfinding system","A set of signs and directions for a space."],"it":["Sistema di segnaletica","Un set di cartelli e indicazioni per gli spazi."]},{"id":"344","g":"print","uk":["Табличка","Вхідна, режим роботи, номер кабінету."],"en":["Sign","Entrance, opening hours, room number."],"it":["Targa","Ingresso, orari, numero dell’ufficio."]},{"id":"349","g":"print","uk":["Етикетка: лого + назва",""],"en":["Label: logo + name",""],"it":["Etichetta: logo + nome",""]},{"id":"351","g":"print","uk":["Етикетка складна","Зі складом, вирубкою або кількома мовами."],"en":["Complex label","With ingredients, die-cut or several languages."],"it":["Etichetta complessa","Con ingredienti, fustella o più lingue."]},{"id":"354","g":"print","uk":["Етикетка для пляшки / банки",""],"en":["Bottle / jar label",""],"it":["Etichetta per bottiglia / barattolo",""]},{"id":"356","g":"print","uk":["Пакет з логотипом","Паперовий або крафтовий пакет з логотипом без додаткового дизайну."],"en":["Bag with logo","Paper or kraft bag with a logo, no extra design."],"it":["Shopper con logo","Shopper in carta o kraft con logo, senza grafica aggiuntiva."]},{"id":"359","g":"print","uk":["Пакет з креативним дизайном","Графіка, паттерн або ілюстрація на всю поверхню пакета."],"en":["Bag with creative design","Graphics, pattern or illustration across the whole bag."],"it":["Shopper con design creativo","Grafica, pattern o illustrazione su tutta la superficie."]},{"id":"362","g":"print","uk":["Стаканчик","Для кав’ярень і точок take away."],"en":["Cup","For coffee shops and takeaway spots."],"it":["Bicchiere","Per caffetterie e take away."]},{"id":"365","g":"print","uk":["Паттерн / обгортковий папір","Безшовний візерунок у стилі бренду."],"en":["Pattern / wrapping paper","A seamless pattern in your brand style."],"it":["Pattern / carta da regalo","Un motivo continuo nello stile del brand."]},{"id":"368","g":"print","uk":["Макет коробки","Розгортка під ваш розмір."],"en":["Box layout","A dieline to your size."],"it":["Layout della scatola","Fustella sulle tue misure."]},{"id":"371","g":"print","uk":["Пакування мінімалістичне","Лого, кольори, мінімум графіки."],"en":["Minimalist packaging","Logo, colours, minimal graphics."],"it":["Packaging minimal","Logo, colori, grafica essenziale."]},{"id":"374","g":"print","uk":["Пакування складне","Ілюстрації, ефекти, кілька сторін і текстів."],"en":["Complex packaging","Illustrations, effects, multiple sides and texts."],"it":["Packaging complesso","Illustrazioni, effetti, più lati e testi."]},{"id":"377","g":"print","uk":["Серія пакувань (3 продукти)","Лінійка в єдиному стилі."],"en":["Packaging series (3 products)","A product line in one style."],"it":["Linea di packaging (3 prodotti)","Una linea in un unico stile."]},{"id":"382","g":"print","uk":["Мерч мінімалістичний","Футболка, худі, шопер, чашка, кепка: логотип або напис."],"en":["Minimalist merch","T-shirt, hoodie, tote bag, mug, cap: logo or lettering."],"it":["Merchandising minimal","T-shirt, felpa, shopper, tazza, cappellino: logo o scritta."]},{"id":"385","g":"print","uk":["Мерч складний","З ілюстраціями та ефектами."],"en":["Complex merch","With illustrations and effects."],"it":["Merchandising complesso","Con illustrazioni ed effetti."]},{"id":"388","g":"print","uk":["Мерч-пак (4 одиниці)","Набір мерчу в єдиному стилі."],"en":["Merch pack (4 items)","A merch set in one style."],"it":["Merch pack (4 articoli)","Un set di merchandising in un unico stile."]},{"id":"390","g":"print","uk":["Ілюстрація","Авторська ілюстрація під вашу задачу."],"en":["Illustration","An original illustration for your brief."],"it":["Illustrazione","Un’illustrazione originale per il tuo progetto."]},{"id":"395","g":"print","uk":["Простий макет","Якщо дизайн не мій: перевірка, вильоти, кольори, експорт для друкарні."],"en":["Simple file","If the design isn’t mine: checking, bleed, colours, export for the print shop."],"it":["File semplice","Se il design non è mio: controllo, abbondanze, colori, esportazione per la tipografia."]},{"id":"398","g":"print","uk":["Складний макет","Багатосторінкові файли, вирубка, спецефекти."],"en":["Complex file","Multi-page files, die-cuts, special finishes."],"it":["File complesso","File multipagina, fustelle, finiture speciali."]},{"id":"530","g":"extra","uk":["Терміново — 24–48 годин","Якщо дозволяє обсяг задачі. Узгоджується до старту."],"en":["Rush: 24–48 hours","If the scope allows. Agreed before we start."],"it":["Urgente: 24–48 ore","Se il volume lo permette. Da concordare prima di iniziare."]},{"id":"533","g":"extra","uk":["Додаткові правки або нові варіанти","Понад кола правок, включені в послугу."],"en":["Extra revisions or new options","Beyond the revision rounds included in the service."],"it":["Revisioni extra o nuove proposte","Oltre ai giri di revisione inclusi nel servizio."]},{"id":"536","g":"extra","uk":["Постійним клієнтам","Знижка діє з третього замовлення."],"en":["Returning clients","The discount applies from your third order."],"it":["Clienti abituali","Lo sconto vale dal terzo ordine."]},{"id":"538","g":"extra","uk":["Part-time співпраця","Погодинна робота на постійній основі: дизайнер у вашій команді на частину дня чи тижня."],"en":["Part-time collaboration","Ongoing hourly work: a designer on your team for part of the day or week."],"it":["Collaborazione part-time","Lavoro a ore continuativo: una designer nel tuo team per parte della giornata o della settimana."]},{"id":"29","g":"social","uk":["Інстаграм",""],"en":["Instagram",""],"it":["Instagram",""]},{"id":"71","g":"pres","uk":["Презентації",""],"en":["Presentations",""],"it":["Presentazioni",""]},{"id":"93","g":"web","uk":["Сайт і маркетплейси",""],"en":["Website & marketplaces",""],"it":["Sito e marketplace",""]},{"id":"157","g":"print","uk":["Малий формат",""],"en":["Small format",""],"it":["Piccolo formato",""]},{"id":"235","g":"print","uk":["Великий формат",""],"en":["Large format",""],"it":["Grande formato",""]},{"id":"287","g":"print","uk":["Видання",""],"en":["Publications",""],"it":["Editoria",""]},{"id":"322","g":"print","uk":["Події та весілля",""],"en":["Events & weddings",""],"it":["Eventi e matrimoni",""]},{"id":"339","g":"print","uk":["Навігація",""],"en":["Signage",""],"it":["Segnaletica",""]},{"id":"347","g":"print","uk":["Пакування та етикетки",""],"en":["Packaging & labels",""],"it":["Packaging ed etichette",""]},{"id":"380","g":"print","uk":["Мерч та ілюстрація",""],"en":["Merch & illustration",""],"it":["Merchandising e illustrazione",""]},{"id":"393","g":"print","uk":["Підготовка до друку",""],"en":["Prepress",""],"it":["Prestampa",""]},{"id":"528","g":"extra","uk":["Опції",""],"en":["Options",""],"it":["Opzioni",""]}];
+;(()=>{
+const HEROES=[{"n":"кіт","o":"#fff","eye":"#0e0b0c","pupil":1,"ew":2,"eh":2,"ey":[[3,5],[8,5]],"c":{"k":"#0e0b0c","p":"#ff3c9e","w":"#fff"},"b":[".k.........k..",".kk.......kk..",".kpk.....kpk..",".kkkkkkkkkkk..","kkkkkkkkkkkkk.","kkkkkkkkkkkkk.","kkkkkkkkkkkkk.","kkkkkkpkkkkkk.",".kkkkkkkkkkk.k","..kkkkkkkkk..k","..kkkkkkkkkkk.","..kkkkkkkkk..."],"l":[["..kk.....kk...","..kk.....kk..."],["...kk...kk....","...kk...kk...."]]},{"n":"крапелька","o":"#fff","eye":"#0e0b0c","pupil":1,"ew":2,"eh":2,"ey":[[3,5],[8,5]],"c":{"k":"#ff1f8a","p":"#ff9dcb","w":"#fff"},"b":["......k.......",".....kkk......","....kkkkk.....","..kkppkkkkk...",".kkppkkkkkkk..",".kpkkkkkkkkk..","kkkkkkkkkkkkk.","kkkkkkkkkkkkk.","kkkkkkkkkkkkk.","kkkkkkkkkkkkk.",".kkkkkkkkkkk..","..kkkkkkkkk..."],"l":[["...kk...kk....","...kk...kk...."],["....kk.kk.....","....kk.kk....."]]}];
+const CASE=(location.pathname.match(/cases\/([\w-]+)/)||[])[1]||null,CAT=window.PETCAT||[],ROOT=CASE?'/':'';
+const lg=()=>{const l=document.documentElement.lang||localStorage.getItem('kamiLang');return l==='en'||l==='it'?l:'uk'};
+const L3=(uk,en,it)=>({en,it})[lg()]||uk;
+const GN={social:{uk:'для соцмереж',en:'for social media',it:'per i social'},web:{uk:'картинки для сайту й маркетплейсу',en:'images for a website or marketplace',it:'immagini per sito e marketplace'},site:{uk:'зробити сам сайт',en:'build a website',it:'creare il sito'},print:{uk:'на друк',en:'for print',it:'per la stampa'},pres:{uk:'презентації та PDF',en:'presentations and PDF',it:'presentazioni e PDF'},brand:{uk:'логотип і бренд',en:'logo and brand',it:'logo e brand'},sub:{uk:'дизайн щомісяця',en:'monthly design',it:'design mensile'},work:{uk:'кейси',en:'case studies',it:'progetti'},extra:{uk:'додатково',en:'extras',it:'extra'}};
+function grp(el){
+ if(el.matches('.case')||el.closest('#works'))return'work';
+ if((el.querySelector('h3,h4')?.dataset.t||'')[0]==='x'&&el.matches('a.nc'))return'site';
+ const d=el.closest('details.acc');
+ if(d){const id=d.id;return id.startsWith('pl-')?'print':id==='dg-0'?'social':id==='dg-1'?'pres':id==='dg-2'?'web':'extra'}
+ if(el.closest('#brand'))return'brand';
+ const k=el.querySelector('h3,h4')?.dataset.t||'';return k[0]==='x'?'site':'sub';
+}
+const T={uk:{hi:'клацни на мене, допоможу',works:'тут кейси',digital:'тисни +, щоб побачити ціни',poly:'тисни +, щоб побачити ціни',brand:'обери послугу',terms:'тут оплата й терміни',end:'напиши мені',me:'тепер я '},
+en:{hi:'click me for help',works:'case studies',digital:'press + to see prices',poly:'press + to see prices',brand:'pick a service',terms:'payment and timing',end:'message me',me:'now I am a '},
+it:{hi:'clicca e ti aiuto',works:'qui i progetti',digital:'premi + per vedere i prezzi',poly:'premi + per vedere i prezzi',brand:'scegli un servizio',terms:'pagamento e tempi',end:'scrivimi',me:'ora sono '}};
+const t=()=>T[lg()];
+const css=document.createElement('style');css.textContent=`
+.pet{position:fixed;left:0;bottom:6px;z-index:60;pointer-events:none;will-change:transform}
+.pet canvas{display:block;image-rendering:pixelated;pointer-events:auto;cursor:pointer}
+.pet-x{position:absolute;top:-6px;right:-10px;width:20px;height:20px;border-radius:50%;border:0;background:#fff;color:#000;font:14px/20px sans-serif;padding:0;cursor:pointer;pointer-events:auto;opacity:0}
+.pet:hover .pet-x,.pet-x:focus-visible{opacity:1}
+.pet-say{position:fixed;left:0;bottom:0;z-index:60;max-width:230px;padding:8px 14px;border-radius:14px;background:#fff;color:#0e0b0c;font:14px/1.35 Manrope,sans-serif;pointer-events:none;opacity:0;transition:opacity .2s}
+.pet-say.on{opacity:1}
+.pet-fx{position:fixed;z-index:59;pointer-events:none;width:5px;height:5px;margin:-2px}`;
+document.head.append(css);
+const el=document.createElement('div');el.className='pet';
+const cv=document.createElement('canvas'),x2=cv.getContext('2d');cv.width=18;cv.height=20;cv.setAttribute('aria-label','піксельний помічник');
+const say=document.createElement('div');say.className='pet-say';
+el.append(cv);document.body.append(el,say);
+const still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+let chat=false,home=0,S=3,hero=0,base=0,tbase=0,x=0,y=0,tx=0,dir=1,jump=null,pend=null,mx=0,my=0,last=performance.now(),active=last,sayT=0,sec='',dead=false;
+try{const i=HEROES.findIndex(h=>h.n===localStorage.getItem('kamiHero'));if(i>=0)hero=i}catch(e){}
+const size=()=>{S=3;cv.style.width=18*S+'px';cv.style.height=20*S+'px';x=Math.min(x,innerWidth-18*S);tx=Math.min(tx,innerWidth-18*S)};
+x=tx=innerWidth;size();x=tx=innerWidth-18*S-64;
+let asking=false,asked=false;
+let sayF=null,saidAt=0;const hush=()=>{clearTimeout(sayT);sayT=setTimeout(()=>say.classList.remove('on'),4500)};
+const speak=m=>{if(asking)return;sayF=typeof m==='function'?m:()=>m;say.textContent=sayF();say.classList.add('on');saidAt=performance.now();hush()};
+function draw(now){
+ const h=HEROES[hero],run=Math.abs(tx-x)>2,sleep=now-active>14000&&!run&&!jump;
+ const L=h.l[run||jump?Math.floor(now/110)%2:0],rows=h.b.concat(L),g={},oy=19-rows.length;
+ rows.forEach((r,j)=>[...r].forEach((ch,i)=>{if(ch!=='.')g[(i+1)+','+(j+oy)]=h.c[ch]}));
+ x2.clearRect(0,0,18,20);
+ if(h.o){x2.fillStyle=h.o;for(const k in g){const[a,b]=k.split(',').map(Number);for(const[dx,dy]of[[1,0],[-1,0],[0,1],[0,-1]])if(!g[(a+dx)+','+(b+dy)])x2.fillRect(a+dx,b+dy,1,1)}}
+ for(const k in g){const[a,b]=k.split(',').map(Number);x2.fillStyle=g[k];x2.fillRect(a,b,1,1)}
+ const r=cv.getBoundingClientRect(),dx=(mx-(r.left+r.width/2))*dir,lx=dx>60?1:dx<-60?-1:0,ly=my-(r.top+r.height/2)>60?1:0;
+ const blink=sleep||now%3600<130;
+ h.ey.forEach(([ex,ey])=>{ex++;ey+=oy;
+  if(h.pupil){x2.fillStyle='#fff';if(blink)x2.fillRect(ex,ey+1,2,1);else{x2.fillRect(ex,ey,2,2);x2.fillStyle=h.eye;x2.fillRect(ex+(lx>0?1:0),ey+ly,1,1)}return}
+  x2.fillStyle=h.eye;if(blink){x2.fillRect(ex,ey+h.eh-1,h.ew,1);return}x2.fillRect(ex+(h.glint?0:lx),ey+(h.glint?0:ly),h.ew,h.eh);if(h.glint){x2.fillStyle='#fff';x2.fillRect(ex+(lx>0?1:0),ey+ly,1,1)}});
+ if(sleep){x2.fillStyle='#fff';const q=Math.floor(now/600)%2;[[14,q],[15,q],[16,q],[15,q+1],[14,q+2],[15,q+2],[16,q+2]].forEach(([a,b])=>x2.fillRect(a,b,1,1))}
+}
+function burst(px,py){if(still)return;for(let i=0;i<12;i++){const s=document.createElement('i');s.className='pet-fx';s.style.cssText=`left:${px}px;top:${py}px;background:${i%2?'#fff':'#ff3c9e'}`;document.body.append(s);const a=i/12*6.283,d=28+i%3*12;
+ s.animate([{transform:'translate(0,0)',opacity:1},{transform:`translate(${Math.cos(a)*d}px,${Math.sin(a)*d}px)`,opacity:0}],{duration:550,easing:'steps(7)'}).onfinish=()=>s.remove()}}
+let perch=null;
+const PL='.case,a.nc .nb,.qp,.step,details.acc,figure,.card';
+const floorY=()=>innerHeight-6,clampX=v=>Math.max(4,Math.min(innerWidth-18*S-4,v));
+const upOf=p=>{const r=p.el.getBoundingClientRect();return floorY()-(p.edge==='top'?r.top+3:r.bottom-8)};
+const gone=p=>{const r=p.el.getBoundingClientRect(),f=floorY()-upOf(p);return!r.height||f<72+20*S||f>innerHeight};
+function leapTo(px,up,on,apex,pt){
+ const u0=base;x=clampX(x);px=clampX(px);if(Math.abs(px-x)>3)dir=px>x?1:-1;perch=null;tx=px;
+ const h=apex!=null?Math.max(40,apex-(u0+up)/2):60+Math.abs(up-u0)*.15;
+ jump={t:0,d:still?.001:.7,x0:x,x1:px,u0,u1:up,on,h,pt};
+}
+function goFloor(){if(base>4||perch||jump)leapTo(corner(),0,null);else tx=corner()}
+function loop(now){
+ if(dead)return;const dt=Math.min(.05,(now-last)/1000);last=now;
+ if(jump){const j=jump;j.t+=dt/j.d;const p=Math.min(1,j.t),u1=j.on?upOf(j.on):j.u1;x=j.x0+(j.x1-j.x0)*p;base=j.u0+(u1-j.u0)*p+j.h*4*p*(1-p);
+  if(j.pt&&p>=.5){burst(j.pt[0],j.pt[1]);j.pt=null}if(p===1){jump=null;perch=j.on;base=u1;tx=x}}
+ else if(perch){if(gone(perch))leapTo(x,0,null);else{base=upOf(perch);x=tx=clampX(perch.el.getBoundingClientRect().left+perch.dx)}}
+ else{base=0;const d=tx-x;if(Math.abs(d)>2){dir=d>0?1:-1;x+=dir*Math.min(Math.abs(d),(still?1e5:520)*dt)}}
+ const walk=!jump&&!perch&&Math.abs(tx-x)>2,bob=walk?(Math.floor(now/110)%2)*S:0;
+ el.style.transform=`translate3d(${Math.round(x)}px,${-Math.round(base+bob)}px,0)`;cv.style.transform=`scaleX(${dir})`;
+ const w=say.offsetWidth;say.style.transform=`translate3d(${Math.max(8,Math.min(innerWidth-w-8,x+9*S-w/2))}px,${-Math.round(Math.min(base+20*S+14,innerHeight-say.offsetHeight-12))}px,0)`;
+ cv.style.pointerEvents=jump||walk?'none':'auto';
+ if(!jump&&!chat&&home&&now-home>3500){home=0;avoid()}
+ draw(now);requestAnimationFrame(loop);
+}
+addEventListener('pointerdown',e=>{if(dead||el.contains(e.target)||e.target===tg||say.contains(e.target))return;if(chat){if(!box.contains(e.target)&&innerWidth<700)openChat(false);return}if(box.contains(e.target))return;active=performance.now();
+ if(still){burst(e.clientX,e.clientY);return}
+ home=performance.now();const pt=[e.clientX,e.clientY],pl=e.target.closest&&e.target.closest(PL),spot=pl&&spotOn(pl,e.clientX-9*S);
+ if(spot)leapTo(spot.px,spot.up,spot.on,null,pt);
+ else leapTo(e.clientX-9*S,0,null,Math.max(0,floorY()-e.clientY-7*S),pt)},{capture:true,passive:true});
+addEventListener('pointermove',e=>{mx=e.clientX;my=e.clientY;active=performance.now()},{passive:true});
+addEventListener('scroll',()=>{active=performance.now();
+ let id='';for(const k of['works','digital','poly','brand','terms']){const s=document.getElementById(k);if(s&&s.getBoundingClientRect().top<innerHeight*.5)id=k}
+ if(scrollY+innerHeight>document.documentElement.scrollHeight-300)id='end';
+ if(id!==sec&&!CASE){sec=id;if(id&&!chat&&!seen[id]){seen[id]=1;speak(()=>t()[id])}}},{passive:true});
+cv.addEventListener('click',()=>{active=performance.now();openChat(!chat)});
+const seen={},corner=()=>innerWidth-18*S-64,en=()=>localStorage.getItem('kamiLang')==='en';
+css.textContent+=`
+.pet-box{position:fixed;right:16px;bottom:88px;z-index:61;width:min(340px,calc(100vw - 32px));max-height:min(520px,calc(100vh - 180px));box-sizing:border-box;padding:16px;border-radius:24px;background:#0e0b0c;border:1px solid rgba(255,255,255,.18);color:#fff;font:14px/1.35 Manrope,sans-serif;box-shadow:0 16px 48px rgba(0,0,0,.55);display:none;flex-direction:column;gap:10px}
+.pet-box.on{display:flex}
+.pet-box .top,.pet-box .ft{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.pet-box strong{font-weight:600;font-size:16px}
+.pet-box .cl{width:32px;height:32px;border-radius:50%;border:0;background:#221c1f;color:#fff;font:18px/1 sans-serif;cursor:pointer}
+.pet-box input{width:100%;box-sizing:border-box;padding:12px 16px;border-radius:99px;border:0;background:#fff;color:#0e0b0c;font:16px Manrope,sans-serif}
+.pet-res{overflow-y:auto;overflow-x:hidden;min-height:0;flex:1}
+.pet-res h5{margin:10px 0 2px;font:400 12px Manrope,sans-serif;color:#9d9499}
+.pet-res button,.pet-res a{display:flex;justify-content:space-between;gap:10px;width:100%;box-sizing:border-box;text-align:left;margin-top:4px;padding:11px 14px;border:0;border-radius:14px;background:#1b1618;color:#fff;font:14px/1.3 Manrope,sans-serif;text-decoration:none;cursor:pointer}
+.pet-res button:hover,.pet-res a:hover{background:#fff;color:#0e0b0c}
+.pet-res b{font-weight:600;white-space:nowrap;flex:none}
+.pet-res span{min-width:0;overflow-wrap:anywhere}
+.pet-box .ft a,.pet-box .sw{white-space:nowrap;flex:none}
+.pet-box .ft a{padding:9px 16px;border-radius:99px;background:#fff;color:#0e0b0c;text-decoration:none;font-size:13px}
+.pet-box .sw{border:0;background:none;padding:0;color:#9d9499;font:12px Manrope,sans-serif;text-decoration:underline;cursor:pointer}
+.pet-tg{position:fixed;right:14px;bottom:14px;z-index:62;height:38px;min-width:38px;padding:0;border-radius:99px;border:1px solid rgba(255,255,255,.3);background:#0e0b0c;color:#fff;font:18px/1 Manrope,sans-serif;cursor:pointer}
+.pet-tg.off{padding:0 16px;font-size:13px}
+.pet-res small{display:block;margin-top:2px;font-size:12px;color:#9d9499;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.pet-res button:hover small{color:#5d5559}
+.pet-res p{margin:4px 0;font-weight:600}
+.pet-res span{flex:1}
+.pet-res b{align-self:center}
+.pet-box input,.pet-box{font-family:Manrope,sans-serif}
+.pet-hit{outline:3px solid #ff3c9e!important;outline-offset:4px;border-radius:14px}`;
+const box=document.createElement('div');box.className='pet-box';box.setAttribute('role','dialog');box.setAttribute('aria-label','пошук по сайту');document.body.append(box);
+const norm=v=>(v||'').toLowerCase().replace(/[’'ʼ]/g,'').replace(/\s+/g,' ').trim();
+const SYN={'лого':'логотип','інста':'instagram інстаграм','інстаграм':'instagram','візитк':'візитки','упаков':'пакування','коробк':'пакування коробк','етикет':'етикет','лендинг':'сайт лендінг','лендінг':'сайт','презент':'презентац','меню':'меню','банер':'банер','мерч':'мерч','назв':'неймінг','фірмов':'айдентика','logo':'логотип','price':'прайс'};
+function index(){
+ if(CASE)return CAT.map(c=>{const l=lg(),v=c[l]||c.uk;return{el:null,id:c.id,g:c.g,title:v[0],t:norm(v[0]+' '+c.uk[0]),b:norm(v[1]+' '+c.uk[1]),d:v[1]}});
+ const out=[],add=(el,key,title,body,desc)=>{title&&out.push({el,id:key,g:grp(el),title:title.trim(),t:norm(title),b:norm(body),d:(desc||'').trim()})};
+ document.querySelectorAll('.case').forEach(c=>{const h=c.querySelector('h3');add(c,h?.dataset.t,h?.textContent,'кейс '+c.textContent,'')});
+ document.querySelectorAll('a.nc').forEach(c=>{const h=c.querySelector('h3,h4');add(c,h?.dataset.t,h?.textContent,c.textContent,c.querySelector('p')?.textContent)});
+ document.querySelectorAll('.accb .r').forEach(r=>{const d=r.closest('details'),n=r.querySelector('.nm'),h=n?.firstElementChild;add(r,h?.dataset.t,h?.textContent||n?.childNodes[0]?.textContent,(d?.querySelector('summary h3')?.textContent||'')+' '+r.textContent,n?.querySelector('p')?.textContent)});
+ document.querySelectorAll('details.acc').forEach(d=>{const h=d.querySelector('summary h3');d.id&&!d.id.startsWith('terms')&&add(d,h?.dataset.t,h?.textContent,d.textContent,'')});
+ return out.filter(o=>o.el.closest('details')||o.el.getClientRects().length);
+}
+window.petIndex=index;
+const INTENT=[
+ [/напис|звяз|контакт|замов|телеграм|telegram|contact|order/,{uk:'написати в telegram',en:'message on Telegram'},'https://t.me/designkami'],
+ [/резюме|\bcv\b|resume/,{uk:'відкрити резюме',en:'open CV'},()=>document.querySelector('[data-cv]')?.href],
+ [/кейс|робот|портфол|work|case/,{uk:'усі кейси',en:'all case studies'},'#works'],
+ [/прайс|цін|скільки|вартіст|price|cost/,{uk:'увесь прайс',en:'full price list'},'#price'],
+ [/умов|оплат|передоплат|термін|правк|строк|terms|pay/,{uk:'умови роботи',en:'terms'},'#terms']];
+function search(q){
+ q=norm(q);const words=q.split(' ').filter(w=>w.length>1&&!/^(скільки|коштує|ціна|мені|треба|потрібен|потрібна|потрібно|хочу|для|як|де|на|зробити)$/.test(w));
+ const st=words.map(w=>{const s=w.length>4?w.slice(0,Math.max(4,w.length-2)):w,k=Object.keys(SYN).find(k=>w.startsWith(k));return[s].concat(k?SYN[k].split(' '):[])});
+ const seenT=new Set(),hits=index().map(o=>({o,s:st.reduce((n,v)=>n+(v.some(w=>o.t.includes(w))?5:v.some(w=>o.b.includes(w))?1:0),0)+(st.some(v=>v.some(w=>o.t===w))?6:st.some(v=>v.some(w=>o.t.startsWith(w)))?3:0)+(o.el.matches('a.nc,.case')&&st.some(v=>v.some(w=>o.t.includes(w)))?3:0)})).filter(h=>h.s>0).sort((a,b)=>b.s-a.s);
+ const top=hits.length&&hits[0].s>=5?hits.filter(h=>h.s>=5):hits;
+ return{list:top.map(h=>h.o).filter(o=>!seenT.has(o.g+o.title)&&seenT.add(o.g+o.title)).slice(0,6),intents:INTENT.filter(i=>i[0].test(q))};
+}
+function go(el){
+ if(innerWidth<700)openChat(false);for(let d=el.closest('details');d;d=d.parentElement.closest('details'))d.open=true;
+ el.scrollIntoView({behavior:still?'auto':'smooth',block:'center'});
+ setTimeout(()=>{document.querySelectorAll('.pet-hit').forEach(e=>e.classList.remove('pet-hit'));const r=el.getBoundingClientRect();el.classList.add('pet-hit');setTimeout(()=>el.classList.remove('pet-hit'),3000);
+  if(!chat){home=performance.now();const sp=spotOn(el.querySelector('.nb')||el,r.left);if(sp)leapTo(sp.px,sp.up,sp.on,null,[sp.px+9*S,floorY()-sp.up]);else leapTo(r.left-9*S,0,null,floorY()-r.top,[Math.max(12,r.left),r.top]);speak(()=>L3('ось. ще варіанти: клацни на мене','here. tap me for more','eccolo. clicca per altro'))}},still?50:800);
+}
+const POP=['406','447','x22','161','31','s1','s5'];
+function row(o){const btn=document.createElement('button');btn.type='button';const n=document.createElement('span');n.textContent=o.title;btn.append(n);
+ if(o.d){const s=document.createElement('small');s.textContent=o.d;n.append(s)}
+ const a=document.createElement('b');a.textContent='→';btn.append(a);btn.onclick=()=>o.el?go(o.el):location.href=ROOT+'#go-'+o.id;return btn}
+function grouped(res,list,ask){const m=new Map();list.forEach(o=>(m.get(o.g)||m.set(o.g,[]).get(o.g)).push(o));
+ if(ask&&m.has('print')&&(m.has('web')||m.has('social'))){const p=document.createElement('p');p.textContent=({uk:'Є різні варіанти. Де це буде?',en:'There are different options. Where will it be used?',it:'Ci sono opzioni diverse. Dove verrà usato?'})[lg()];res.append(p)}
+ m.forEach((a,g)=>{res.append(head(GN[g][lg()]));a.forEach(o=>res.append(row(o)))})}
+function link(label,u){const a=document.createElement('a');a.textContent=label;a.href=u[0]==='#'?ROOT+u:u;
+ if(u[0]==='#'&&CASE){}else if(u[0]==='#')a.onclick=e=>{e.preventDefault();if(innerWidth<700)openChat(false);document.querySelector(u).scrollIntoView({behavior:still?'auto':'smooth'})};else{a.target='_blank';a.rel='noopener'}return a}
+function head(txt){const h=document.createElement('h5');h.textContent=txt;return h}
+const ORDER=['cities-of-future','dose','kr-group','maison-fuzzle','mountea','olve','portmone','ringel','visar'];
+const WANT={'olve':['406','374','377','447'],'maison-fuzzle':['406','359','377','423'],'ringel':['447','406','35','161'],'visar':['406','356','161','284'],'dose':['406','362','231','266'],'mountea':['406','374','377','362'],'cities-of-future':['447','406','289','251'],'kr-group':['406','43','51','31'],'portmone':['103','251','35','31']};
+function caseHome(res,find){
+ const L=lg(),w={uk:['хочу так само','у цьому кейсі','далі','наступний кейс','усі кейси','весь прайс'],en:['I want something like this','in this case study','next','next case study','all case studies','full price list'],it:['voglio qualcosa di simile','in questo progetto','avanti','prossimo progetto','tutti i progetti','listino completo']}[L];
+ res.append(head(w[0]));(WANT[CASE]||[]).map(find).filter(Boolean).forEach(o=>{const b=row(o);b.querySelector('small').textContent=GN[o.g][L];res.append(b)});
+ const hs=[...document.querySelectorAll('section h2')].filter(h=>h.textContent.trim()&&h.getClientRects().length);
+ if(hs.length){res.append(head(w[1]));hs.forEach(h=>{const b=document.createElement('button');b.type='button';const n=document.createElement('span');n.textContent=h.textContent.replace(/\s+/g,' ').trim();b.append(n);b.onclick=()=>{if(innerWidth<700)openChat(false);h.scrollIntoView({behavior:still?'auto':'smooth',block:'start'})};res.append(b)})}
+ const nx=ORDER[(ORDER.indexOf(CASE)+1)%ORDER.length];
+ res.append(head(w[2]),link(w[3]+' →','../'+nx+'/'),link(w[4],'#works'),link(w[5],'#digital'));
+}
+function show(q){
+ const res=box.querySelector('.pet-res'),L=lg();res.textContent='';res.scrollTop=0;
+ if(!q.trim()){const all=index(),find=id=>all.find(o=>o.id===id&&o.g!=='work');
+  if(CASE){caseHome(res,find);return}
+  res.append(head(L3('часто питають','popular','i più richiesti')));
+  grouped(res,POP.map(find).filter(Boolean));
+  res.append(head(L3('перейти','go to','vai a')),link(L3('усі кейси','all case studies','tutti i progetti'),'#works'),link(L3('умови й оплата','terms and payment','condizioni e pagamento'),'#terms'));return}
+ const{list,intents}=search(q);
+ intents.forEach(([,label,href])=>{const u=typeof href==='function'?href():href;u&&res.append(link(label[L]+' →',u))});
+ grouped(res,list,true);
+ if(!res.children.length)res.append(head(L3('нічого не знайшов','nothing found','nessun risultato')),link(L3('спитати Настю в telegram →','ask Anastasiia on Telegram →','chiedi ad Anastasiia su Telegram →'),'https://t.me/designkami'));
+}
+let lastQ='';
+function openChat(v){
+ chat=v;if(v){endAsk();cv.style.opacity=1}box.classList.toggle('on',v);say.classList.remove('on');if(!v)return;
+ goFloor();home=0;
+ box.innerHTML=`<div class="top"><strong>${L3('Чим допомогти?','How can I help?','Come posso aiutarti?')}</strong><button type="button" class="cl" aria-label="${L3('закрити','close','chiudi')}">×</button></div><form><input type="text" autocomplete="off" enterkeyhint="search" placeholder="${L3('логотип, сайт, меню…','logo, website, menu…','logo, sito, menu…')}" aria-label="${L3('Пошук','Search','Cerca')}"></form><div class="pet-res" aria-live="polite"></div><div class="ft"><a href="https://t.me/designkami" target="_blank" rel="noopener">${L3('написати Насті','message Anastasiia','scrivi ad Anastasiia')}</a><button type="button" class="sw">${L3('інший герой','change character','cambia personaggio')}</button></div>`;
+ const inp=box.querySelector('input');inp.value=lastQ;show(lastQ);inp.oninput=()=>{lastQ=inp.value;show(lastQ)};
+ box.querySelector('form').onsubmit=e=>{e.preventDefault();box.querySelector('.pet-res button,.pet-res a')?.click()};
+ box.querySelector('.cl').onclick=()=>openChat(false);
+ box.querySelector('.sw').onclick=picker;
+ if(matchMedia('(hover:hover)').matches)inp.focus({preventScroll:true});
+}
+addEventListener('keydown',e=>{if(e.key==='Escape'&&chat)openChat(false)});
+const tg=document.createElement('button');tg.className='pet-tg';tg.type='button';document.body.append(tg);
+function setHidden(v,save){
+ if(v&&chat)openChat(false);if(v)endAsk();dead=v;el.style.display=say.style.display=v?'none':'';say.classList.remove('on');
+ tg.classList.toggle('off',v);tg.textContent=v?L3('повернути помічника','show helper','mostra assistente'):'×';
+ tg.setAttribute('aria-label',v?L3('повернути помічника','show helper','mostra assistente'):L3('сховати помічника','hide helper','nascondi assistente'));tg.title=v?'':L3('сховати','hide','nascondi');
+ if(save)try{localStorage.setItem('kamiPet',v?'0':'1')}catch(e){}
+ if(!v){last=performance.now();active=last;requestAnimationFrame(loop)}
+}
+tg.onclick=()=>setHidden(!dead,true);
+css.textContent+=`
+.pet-say.ask{pointer-events:auto;width:256px;max-width:calc(100vw - 24px);padding:12px;border-radius:18px;box-sizing:border-box}
+.pet-say .q{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:8px;font-weight:600;font-size:13px}
+.pet-say .q button{border:0;background:none;color:#77777f;font:18px/1 sans-serif;padding:0;cursor:pointer}
+.pet-say .g{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.pet-say .g button{border:0;border-radius:99px;padding:8px 4px;background:#0e0b0c;color:#fff;font:11.5px/1.3 Manrope,sans-serif;white-space:nowrap;cursor:pointer}
+.pet-say .g button:hover{background:#ff2d8f}`;
+function endAsk(){asking=false;say.classList.remove('ask','on')}
+function guide(){
+ const c=document.querySelector('.cats.pcat');if(!c)return;const r=c.getBoundingClientRect(),vis=r.height&&r.top<innerHeight*.8&&r.bottom>120;
+ if(vis&&!asking&&!asked&&!chat&&!dead){
+  if(innerWidth<600){asked=true;speak(()=>L3('обери, що вам потрібно','pick what you need','scegli cosa ti serve'));return}
+  clearTimeout(sayT);asking=true;goFloor();home=0;
+  say.innerHTML=`<div class="q"><span>${L3('Що вам потрібно?','What do you need?','Di cosa hai bisogno?')}</span><button type="button" aria-label="${L3('закрити','close','chiudi')}">×</button></div><div class="g"></div>`;
+  say.querySelector('.q button').onclick=()=>{asked=true;endAsk()};
+  c.querySelectorAll('a.nc').forEach(a=>{const b=document.createElement('button');b.type='button';const k=a.querySelector('h3')?.dataset.t,i=[...c.querySelectorAll('a.nc')].indexOf(a);b.textContent=(({uk:['Для соцмереж','Зробити сайт','На друк','Логотип і бренд'],en:['Social media','Build a website','Print','Logo and brand'],it:['Social','Creare un sito','Stampa','Logo e brand']})[lg()])[i];
+   b.onclick=()=>{asked=true;endAsk();a.click()};say.querySelector('.g').append(b)});
+  say.classList.add('on','ask');
+ }else if(asking&&!vis)endAsk();
+}
+addEventListener('scroll',guide,{passive:true});
+// репліки в кейсах
+const SAY=[
+ [/^(about|task|why|name|idea|tasks)$/,['спершу коротко: що було треба','first, what the task was','prima, cosa serviva']],
+ [/^(logo|identity)$/,['а це знак. з нього все починається','the mark. it all starts here','il marchio. tutto parte da qui']],
+ [/^(build|draw|proc)$/,['гортай повільно, тут усе збирається','scroll slowly, watch it come together','scorri piano, si compone tutto']],
+ [/^(system|elements|gfx|forms|book|guide)$/,['фірмові елементи, які тримають стиль','the elements that hold the style','gli elementi che tengono lo stile']],
+ [/^colors$/,['кольори бренду, мій улюблений блок','brand colours, my favourite part','i colori del brand, la mia parte preferita']],
+ [/^type$/,['шрифти теж мають характер','type has a character too','anche i font hanno carattere']],
+ [/^(patterns|fold|tube|tabs)$/,['роздивись деталі зблизька','take a closer look at the details','guarda i dettagli da vicino']],
+ [/^(pack|teas|pouches|cans|boxes|line|cup)$/,['пакування. хочеться взяти в руки','packaging you want to hold','packaging da prendere in mano']],
+ [/^(spin|whole)$/,['це можна покрутити, спробуй','you can spin this, try it','questo si può ruotare, prova']],
+ [/^(print|cards|card|small|polaroids|stickers|every)$/,['а так це виглядає в друці','and this is how it looks printed','ed ecco come viene stampato']],
+ [/^(social|insta|instagram|serv|reels|hl|rubrics|case44|case64|stories|chan|links)$/,['тут візуал для соцмереж і реклами','visuals for social and ads','visual per social e pubblicità']],
+ [/^(voice)$/,['бренд ще й розмовляє','the brand has a voice too','il brand ha anche una voce']],
+ [/^(city|scm|truck|windows|studio|wall|kennel)$/,['а тут бренд уже в житті','the brand out in real life','il brand nella vita reale']],
+ [/^(sets|gift|toys|dogs)$/,['ось це я б собі забрала','I would take this one home','questo me lo porterei a casa']],
+ [/^(renders|real)$/,['майже як на полиці','almost like on the shelf','quasi come sullo scaffale']],
+ [/^result$/,['а це результат. подобається?','and that is the result. like it?','ed ecco il risultato. ti piace?']]];
+const MORE=[['гортай далі, там ще цікавіше','keep scrolling, it gets better','continua, il bello arriva'],['хочете так само? клацни на мене','want something like this? tap me','vuoi qualcosa di simile? clicca'],['тут теж було багато правок і любові','lots of love went into this bit','qui c’è tanto amore']];
+const TIP={"cities-of-future/system":["натискай кнопки: знак і кольори змінюються","tap the buttons to switch the mark and colours","tocca i pulsanti: cambiano marchio e colori"],"cities-of-future/patterns":["обери елемент і посунь повзунок","pick an element and move the slider","scegli un elemento e sposta il cursore"],"dose/idea":["потягни повзунок вбік і порівняй","drag the slider sideways to compare","trascina il cursore di lato e confronta"],"dose/logo":["перемкни кольори логотипа кнопками","switch the logo colours with the buttons","cambia i colori del logo con i pulsanti"],"dose/windows":["натискай номери на вітрині","tap the numbers on the window","tocca i numeri sulla vetrina"],"dose/stickers":["покрути наліпку мишкою або пальцем","spin the sticker with your mouse or finger","gira l’adesivo con il mouse o il dito"],"dose/print":["картку можна перевернути, а ще постав штамп","flip the card, and try stamping it","gira la carta e prova a timbrarla"],"dose/renders":["перетягни фото вбік, там наступне","drag the photo aside to see the next one","trascina la foto di lato per la prossima"],"kr-group/system":["натискай, щоб побачити інші версії знака","tap to see other versions of the mark","tocca per vedere le altre versioni"],"kr-group/case44":["гортай карусель стрілочками або пальцем","swipe the carousel or use the arrows","scorri il carosello o usa le frecce"],"kr-group/anat":["це карусель, гортай і дивись як вона з’єднана","it is a carousel, see how the slides connect","è un carosello, guarda come si collega"],"kr-group/kit":["наведи на деталь, покажу з чого зібраний пост","hover a part to see how a post is built","passa sopra un pezzo per vedere com’è fatto"],"maison-fuzzle/dogs":["обери смак, пакет складеться","pick a flavour and the pouch folds","scegli un gusto e la busta si piega"],"maison-fuzzle/fold":["покрути мене і подивись з іншого боку","spin it and look from the other side","giralo e guarda l’altro lato"],"maison-fuzzle/polaroids":["фото можна тягати, спробуй","you can drag these photos, try it","puoi trascinare le foto, prova"],"maison-fuzzle/toys":["натисни «поставити миску» і дивись","press the bowl button and watch","premi il pulsante della ciotola e guarda"],"maison-fuzzle/kennel":["дах у будиночка піднімається","the roof of the kennel lifts","il tetto della cuccia si solleva"],"maison-fuzzle/paper":["гортай стрілочками й переверни картку","use the arrows and flip the card","sfoglia con le frecce e gira la carta"],"mountea/system":["перемикай версії знака кнопками","switch between versions of the mark","passa tra le versioni del marchio"],"mountea/teas":["обери чай, у кожного свій характер","pick a tea, each has its own mood","scegli un tè, ognuno ha il suo carattere"],"mountea/cup":["покрути стаканчик і подивись з іншого боку","spin the cup to see the other side","gira il bicchiere per vedere l’altro lato"],"mountea/small":["натисни, щоб перевернути картку","tap to flip the card","tocca per girare la carta"],"mountea/sets":["покрути банки й обери набір","spin the jars and pick a set","gira i barattoli e scegli un set"],"olve/logo":["натисни, щоб побачити побудову знака","tap to see how the mark is built","tocca per vedere la costruzione del marchio"],"olve/forms":["перемикай три форми флакона","switch between the three bottle shapes","cambia tra le tre forme del flacone"],"olve/spin":["потягни, щоб покрутити й побачити боки та звороти","drag to spin it and see the sides and back","trascina per girarlo e vedere lati e retro"],"portmone/scm":["натисни на флаєр, щоб побачити іншу сторону","tap the flyer to see the other side","tocca il volantino per vedere l’altro lato"],"ringel/logo":["перемикай версії логотипа","switch between the logo versions","passa tra le versioni del logo"],"ringel/colors":["натисни на колір, і HEX скопіюється","tap a colour to copy its HEX","tocca un colore per copiare l’HEX"],"ringel/rubrics":["обери рубрику й подивись приклад","pick a rubric to see an example","scegli una rubrica per un esempio"],"visar/identity":["натисни, щоб перевернути й побачити зворот","tap to flip it and see the back","tocca per girarla e vedere il retro"],"visar/pack":["потягни, щоб покрутити упаковку","drag to spin the packaging","trascina per girare la confezione"],"visar/studio":["натисни на буклет або обери сторону","tap the booklet or pick a side","tocca il pieghevole o scegli il lato"]};
+const said=new Set();let more=0,saySec=0;
+function caseTalk(){
+ if(!CASE||dead||chat)return;let cur=null;
+ for(const s of document.querySelectorAll('section[id]')){const r=s.getBoundingClientRect();if(r.height&&r.top<innerHeight*.55&&r.bottom>innerHeight*.45)cur=s}
+ if(!cur||cur.id==='top'||said.has(cur.id))return;
+ const wait=1800-(performance.now()-saidAt);if(wait>0){clearTimeout(saySec);saySec=setTimeout(caseTalk,wait+20);return}
+ said.add(cur.id);const hit=SAY.find(x=>x[0].test(cur.id)),ph=TIP[CASE+'/'+cur.id]||(hit?hit[1]:MORE[more++%MORE.length]);speak(()=>L3(...ph));
+}
+addEventListener('scroll',caseTalk,{passive:true});
+// не закривати текст
+function textRects(){
+ const out=[],w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT),r=document.createRange(),seenP=new Map();
+ for(let n;(n=w.nextNode());){const p=n.parentElement;if(!p||!n.data.trim()||el.contains(p)||say.contains(p)||box.contains(p)||p===tg||/SCRIPT|STYLE/.test(p.tagName)||p.closest('.mark'))continue;
+  let ok=seenP.get(p);if(ok===undefined){const b=p.getBoundingClientRect();ok=b.bottom>0&&b.top<innerHeight&&b.width>0&&(p.checkVisibility?p.checkVisibility({visibilityProperty:true,opacityProperty:true,contentVisibilityAuto:true}):getComputedStyle(p).visibility!=='hidden');seenP.set(p,ok)}
+  if(!ok)continue;r.selectNodeContents(n);for(const q of r.getClientRects())q.width&&out.push(q)}
+ document.querySelectorAll('a.pill,.chips a,.arr,.plus,input').forEach(e=>{if(e.checkVisibility&&!e.checkVisibility({visibilityProperty:true,contentVisibilityAuto:true}))return;const q=e.getBoundingClientRect();q.width&&q.bottom>0&&q.top<innerHeight&&out.push(q)});
+ return out;
+}
+function freeFn(){
+ const rs=textRects(),W=18*S,H=20*S,m=5;
+ return(px,up)=>{const feet=floorY()-up,L=px-m,R=px+W+m,T=feet-H-m,B=feet-3;return T>70&&feet<=innerHeight&&!rs.some(q=>q.right>L&&q.left<R&&q.bottom>T&&q.top<B)};
+}
+function spots(pl,free){
+ const out=[],r=pl.getBoundingClientRect();if(!r.height||r.bottom<80||r.top>innerHeight||(pl.checkVisibility&&!pl.checkVisibility({visibilityProperty:true,opacityProperty:true,contentVisibilityAuto:true})))return out;
+ for(const edge of['top','bottom']){const on={el:pl,edge},up=upOf(on);
+  for(let dx=8;dx<=r.width-18*S-8;dx+=24){const px=r.left+dx;if(px>=4&&px<=innerWidth-18*S-4&&free(px,up))out.push({px,up,on:{el:pl,edge,dx}})}}
+ return out;
+}
+function spotOn(pl,prefX){const a=spots(pl,freeFn());a.sort((p,q)=>Math.abs(p.px-prefX)-Math.abs(q.px-prefX));return a[0]}
+const allSpots=free=>[...document.querySelectorAll(PL)].flatMap(p=>spots(p,free));
+function avoid(){
+ if(dead||chat||asking||jump)return;
+ const free=freeFn();
+ if((perch||base<1)&&free(x,base)){cv.style.opacity=1;return}
+ let best=null;const take=(c,cost)=>{if(!best||cost<best.cost)best={...c,cost}};
+ allSpots(free).forEach(c=>take(c,Math.hypot(c.px-x,c.up-base)));
+ for(let px=corner();px>=8;px-=32)if(free(px,0))take({px,up:0,on:null},Math.abs(px-x)+base+160);
+ if(best){leapTo(best.px,best.up,best.on);cv.style.opacity=1}else{goFloor();cv.style.opacity=.35}
+}
+// іноді сам перестрибує на іншу вільну плашку
+if(!still)setInterval(()=>{const idle=performance.now()-active;if(dead||chat||asking||jump||document.hidden||idle<4000||idle>14000)return;
+ const a=allSpots(freeFn()).filter(c=>Math.hypot(c.px-x,c.up-base)>120);const c=a[Math.floor(Math.random()*a.length)];c&&leapTo(c.px,c.up,c.on)},6000);
+let avT=0;const later=()=>{clearTimeout(avT);avT=setTimeout(()=>{if(!home)avoid()},350)};
+addEventListener('scroll',later,{passive:true});addEventListener('resize',later);document.addEventListener('click',later);setTimeout(avoid,1500);
+// вибір героя
+css.textContent+=`
+.pet-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:6px;margin-top:6px}
+.pet-res .pet-grid button{margin:0;padding:6px;justify-content:center;background:#1b1618}
+.pet-res .pet-grid button.sel{outline:2px solid #ff2d8f}
+.pet-grid canvas{width:36px;height:40px;image-rendering:pixelated}`;
+function sprite(c2,h,oy){
+ const g={},rows=h.b.concat(h.l[0]);oy=19-rows.length;
+ rows.forEach((r,j)=>[...r].forEach((ch,i)=>{if(ch!=='.')g[(i+1)+','+(j+oy)]=h.c[ch]}));
+ if(h.o){c2.fillStyle=h.o;for(const k in g){const[a,b]=k.split(',').map(Number);for(const[dx,dy]of[[1,0],[-1,0],[0,1],[0,-1]])if(!g[(a+dx)+','+(b+dy)])c2.fillRect(a+dx,b+dy,1,1)}}
+ for(const k in g){const[a,b]=k.split(',').map(Number);c2.fillStyle=g[k];c2.fillRect(a,b,1,1)}
+ h.ey.forEach(([a,b])=>{if(h.pupil){c2.fillStyle='#fff';c2.fillRect(a+1,b+oy,2,2);c2.fillStyle=h.eye;c2.fillRect(a+1,b+oy,1,1)}else{c2.fillStyle=h.eye;c2.fillRect(a+1,b+oy,h.ew,h.eh);if(h.glint){c2.fillStyle='#fff';c2.fillRect(a+1,b+oy,1,1)}}});
+}
+function picker(){
+ const res=box.querySelector('.pet-res');res.textContent='';res.scrollTop=0;res.append(head(L3('обери героя','choose a character','scegli il personaggio')));
+ const gr=document.createElement('div');gr.className='pet-grid';
+ HEROES.forEach((h,i)=>{const b=document.createElement('button');b.type='button';const nm=h.n==='кіт'?L3('котик','cat','gatto'):L3('крапелька','drop','goccia');b.title=nm;b.setAttribute('aria-label',nm);if(i===hero)b.className='sel';
+  const c=document.createElement('canvas');c.width=18;c.height=20;sprite(c.getContext('2d'),h);b.append(c);
+  b.onclick=()=>{hero=i;try{localStorage.setItem('kamiHero',h.n)}catch(e){}gr.querySelectorAll('button').forEach(q=>q.className='');b.className='sel';burst(x+9*S,innerHeight-6-10*S-base)};gr.append(b)});
+ res.append(gr);
+}
+addEventListener('resize',size);
+let off=false;try{off=localStorage.getItem('kamiPet')==='0'}catch(e){}
+function caseSpeech(){if(!CASE)return;const c={uk:['допоможу з кейсом, клацни','хочеш так само? клацни на мене'],en:['tap me, I can guide you','want something like this? tap me'],it:['clicca, ti guido','vuoi qualcosa di simile? clicca']}[lg()];T[lg()].hi=c[0];T[lg()].end=c[1]}
+caseSpeech();
+function greet(){const o=document.getElementById('rgOv');if(document.querySelector('#intro:not(.gone)')||(o&&!o.hidden))return setTimeout(greet,500);later();speak(()=>t().hi)}
+function fromHash(){const m=location.hash.match(/^#go-([\w-]+)$/);if(!m||CASE)return;const h=document.querySelector(`[data-t="${m[1]}"]:is(h3,h4)`),el=h&&(h.closest('.r,a.nc,summary')||h);el&&setTimeout(()=>go(el.matches('summary')?el.parentElement:el),700)}
+addEventListener('hashchange',fromHash);
+let curL=lg();
+new MutationObserver(()=>{if(lg()===curL)return;curL=lg();setTimeout(relang,120)}).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
+function relang(){
+ caseSpeech();
+ if(say.classList.contains('on')&&!asking&&sayF){say.textContent=sayF();hush()}
+ cv.setAttribute('aria-label',L3('піксельний помічник','pixel helper','assistente pixel'));
+ box.setAttribute('aria-label',L3('пошук по сайту','site search','cerca nel sito'));
+ tg.textContent=dead?L3('повернути помічника','show helper','mostra assistente'):'×';
+ tg.setAttribute('aria-label',dead?L3('повернути помічника','show helper','mostra assistente'):L3('сховати помічника','hide helper','nascondi assistente'));tg.title=dead?'':L3('сховати','hide','nascondi');
+ if(chat){lastQ='';openChat(true)}
+ if(asking){endAsk();guide()}
+}
+if(off)setHidden(true);else{setHidden(false);setTimeout(greet,900)}
+fromHash();
+})();

@@ -1,0 +1,36 @@
+
+html{background:#000}
+body{position:relative;isolation:isolate;background:#000!important;--card:#0e0b0c;--l:rgba(255,255,255,.12);--g:rgba(255,255,255,.7);--bg:#0e0b0c;--pk:#ec1470}
+body::before{content:"";position:absolute;inset:0;z-index:-1;background:url(pink.webp?v=1) top/100% 100% no-repeat;pointer-events:none}
+header{background:transparent!important;border-bottom-color:transparent!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important;transition:background .3s}
+header.on{background:rgba(6,0,3,.8)!important;backdrop-filter:blur(16px)!important;-webkit-backdrop-filter:blur(16px)!important}
+.hx{isolation:auto!important}
+.hx-bg,.hx-type{display:none!important}
+.gr{position:absolute;left:max(3.8vw,12px);width:calc(100% - 2*max(3.8vw,12px));height:auto;top:clamp(26px,3vw,44px);z-index:-1;mix-blend-mode:overlay;pointer-events:none}
+[class*=hx-t]:not(.hx-type){filter:none!important;opacity:1!important;mix-blend-mode:overlay}
+.case,.qp,.step{background:var(--card)!important;border-color:transparent!important}
+.nc .nb{background-color:var(--card)!important;border-color:transparent!important}
+.nc .arr{background:var(--card);border-color:transparent}
+.acc summary,.tacc details.t{border-color:rgba(255,255,255,.16)}
+/* виділені блоки білі */
+.nc.ac .nb,.nc.hl .nb{background:#fff!important;color:#0f0f11!important}
+.nc.ac .nb *,.nc.hl .nb *{color:#0f0f11!important}
+.nc.ac .nb .d,.nc.ac .nb small,.nc.hl .nb .d,.nc.hl .nb .lab,.nc.hl .nb small{color:#55555c!important}
+.nc.ac .nb .ls,.nc.ac .nb .ls *,.nc.hl .nb .ls,.nc.hl .nb .ls *{border-color:rgba(0,0,0,.12)!important}
+.nc.ac .arr,.nc.hl .arr{background:#0f0f11!important;color:#fff!important;border-color:#fff!important}
+/* hover: картка не змінюється, рухається тільки стрілка ↗ → */
+html body a.nc:hover .nb{background:var(--card)!important;border-color:transparent!important;color:inherit!important}
+html body a.nc.ac:hover .nb,html body a.nc.hl:hover .nb{background:#fff!important;color:#0f0f11!important}
+.nc .arr svg{transition:transform .35s cubic-bezier(.4,0,.2,1)}
+html body a.nc:hover .arr svg,html body a.nc.hl:hover .arr svg{transform:rotate(45deg)!important;animation:none!important}
+html body a.nc.ac:hover .arr,html body a.nc.hl:hover .arr{background:#0f0f11!important;color:#fff!important;border-color:#fff!important}
+@media(prefers-reduced-motion:reduce){.nc .arr svg{transition:none}}
+/* градієнт за словами рухається за мишкою */
+.mv{position:absolute;inset:0;z-index:-1;overflow:hidden;pointer-events:none;-webkit-mask-image:linear-gradient(transparent,#000 14%,#000 66%,transparent);mask-image:linear-gradient(transparent,#000 14%,#000 66%,transparent)}
+.mv i{position:absolute;width:70vw;height:70vw;margin:-35vw 0 0 -35vw;border-radius:50%;will-change:transform}
+.mv i:nth-child(1){left:28%;top:52%;background:radial-gradient(closest-side,rgba(255,62,156,.95),rgba(255,62,156,.6) 40%,rgba(255,62,156,0))}
+.mv i:nth-child(2){left:74%;top:34%;background:radial-gradient(closest-side,rgba(150,0,70,.8),rgba(150,0,70,.45) 45%,rgba(150,0,70,0))}
+.mv i:nth-child(3){left:58%;top:74%;background:radial-gradient(closest-side,rgba(255,0,75,.55),rgba(255,0,75,.25) 45%,rgba(255,0,75,0))}
+/* кнопки на першому екрані чорні */
+html body .pill.pr:not(:hover),html body .hx-nav .pill:not(.hl):not(:hover){background:#0e0b0c!important;border-color:#0e0b0c!important;color:#fff!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important}
+@media(max-width:900px){.gr{display:none}}
