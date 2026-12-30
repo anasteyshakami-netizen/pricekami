@@ -273,7 +273,7 @@ const said=new Set();let more=0,saySec=0;
 function caseTalk(){
  if(!CASE||dead||chat)return;let cur=null;
  for(const s of document.querySelectorAll('section[id]')){const r=s.getBoundingClientRect();if(r.height&&r.top<innerHeight*.55&&r.bottom>innerHeight*.45)cur=s}
- if(!cur||cur.id==='top'||said.has(cur.id))return;
+ if(HT.classList.contains('pet-wait')||!cur||cur.id==='top'||said.has(cur.id))return;
  const wait=1800-(performance.now()-saidAt);if(wait>0){clearTimeout(saySec);saySec=setTimeout(caseTalk,wait+20);return}
  said.add(cur.id);const hit=SAY.find(x=>x[0].test(cur.id)),line=TIP[CASE+'/'+cur.id]||(hit?hit[1]:MORE[more++%MORE.length]);speak(()=>L3(...line),!!TIP[CASE+'/'+cur.id]);
 }
@@ -379,7 +379,13 @@ addEventListener('resize',size);
 let off=false;try{off=localStorage.getItem('kamiPet')==='0'}catch(e){}
 function caseSpeech(){if(!CASE)return;const c={uk:['допоможу з кейсом, клацни','хочеш так само? клацни на мене'],en:['tap me, I can guide you','want something like this? tap me'],it:['clicca, ti guido','vuoi qualcosa di simile? clicca']}[lg()];T[lg()].hi=c[0];T[lg()].end=c[1]}
 caseSpeech();
-function greet(){const o=document.getElementById('rgOv');if(document.querySelector('#intro:not(.gone)')||(o&&!o.hidden))return setTimeout(greet,500);later();speak(()=>t().hi)}
+// поки сторінка вантажиться або грає заставка, помічника не видно
+css.textContent+=`html.pet-wait .pet,html.pet-wait .pet-say,html.pet-wait .pet-tg,html.pet-wait .pet-box{visibility:hidden!important;opacity:0!important;pointer-events:none!important}.pet,.pet-tg{transition:opacity .4s}`;
+const HT=document.documentElement;HT.classList.add('pet-wait');const t00=performance.now();
+(function ready(){const pr=document.getElementById('pre'),it=document.getElementById('intro'),rg=document.getElementById('rgOv');
+ const busy=(document.readyState!=='complete'&&performance.now()-t00<15000)||(pr&&!pr.classList.contains('out')&&pr.getClientRects().length&&getComputedStyle(pr).visibility!=='hidden')||(it&&!it.classList.contains('gone'))||(rg&&!rg.hidden);
+ if(busy)return setTimeout(ready,200);setTimeout(()=>{HT.classList.remove('pet-wait');avoid()},1100)})();
+function greet(){if(HT.classList.contains('pet-wait'))return setTimeout(greet,300);const o=document.getElementById('rgOv');if(document.querySelector('#intro:not(.gone)')||(o&&!o.hidden))return setTimeout(greet,500);later();speak(()=>t().hi)}
 function fromHash(){const m=location.hash.match(/^#go-([\w-]+)$/);if(!m||CASE)return;const h=document.querySelector(`[data-t="${m[1]}"]:is(h3,h4)`),el=h&&(h.closest('.r,a.nc,summary')||h);el&&setTimeout(()=>go(el.matches('summary')?el.parentElement:el),700)}
 addEventListener('hashchange',fromHash);
 let curL=lg();
